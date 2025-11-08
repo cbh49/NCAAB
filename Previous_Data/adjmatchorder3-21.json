@@ -1,0 +1,128 @@
+[
+    {
+        "Team1": "Oakland",
+        "Team2": "Kentucky",
+        "Total": 162.5,
+        "AdjTotal": 179.74697142857144,
+        "team1_offense_b": 72.93805714285713,
+        "team2_offense_b": 106.80891428571431,
+        "Difference": 17.24697142857144
+    },
+    {
+        "Team1": "Drake",
+        "Team2": "Washington State",
+        "Total": 138.5,
+        "AdjTotal": 155.7264,
+        "team1_offense_b": 90.87428571428572,
+        "team2_offense_b": 64.8521142857143,
+        "Difference": 17.226400000000012
+    },
+    {
+        "Team1": "Morehead State",
+        "Team2": "Illinois",
+        "Total": 146.0,
+        "AdjTotal": 161.14297142857146,
+        "team1_offense_b": 61.54537142857143,
+        "team2_offense_b": 99.59760000000001,
+        "Difference": 15.142971428571457
+    },
+    {
+        "Team1": "Long Beach State",
+        "Team2": "Arizona",
+        "Total": 163.5,
+        "AdjTotal": 178.49314285714286,
+        "team1_offense_b": 84.22457142857142,
+        "team2_offense_b": 94.26857142857145,
+        "Difference": 14.993142857142857
+    },
+    {
+        "Team1": "McNeese State",
+        "Team2": "Gonzaga",
+        "Total": 150.5,
+        "AdjTotal": 162.8542857142857,
+        "team1_offense_b": 71.03714285714285,
+        "team2_offense_b": 91.81714285714287,
+        "Difference": 12.354285714285709
+    },
+    {
+        "Team1": "Samford",
+        "Team2": "Kansas",
+        "Total": 154.0,
+        "AdjTotal": 165.72102857142858,
+        "team1_offense_b": 95.63245714285713,
+        "team2_offense_b": 70.08857142857143,
+        "Difference": 11.721028571428576
+    },
+    {
+        "Team1": "Michigan State",
+        "Team2": "Mississippi State",
+        "Total": 130.5,
+        "AdjTotal": 141.3482857142857,
+        "team1_offense_b": 59.57988571428571,
+        "team2_offense_b": 81.7684,
+        "Difference": 10.848285714285709
+    },
+    {
+        "Team1": "Saint Peter's",
+        "Team2": "Tennessee",
+        "Total": 130.5,
+        "AdjTotal": 138.53577142857145,
+        "team1_offense_b": 59.48982857142858,
+        "team2_offense_b": 79.04594285714286,
+        "Difference": 8.03577142857145
+    },
+    {
+        "Team1": "Oregon",
+        "Team2": "South Carolina",
+        "Total": 133.5,
+        "AdjTotal": 140.31405714285717,
+        "team1_offense_b": 71.9712,
+        "team2_offense_b": 68.34285714285716,
+        "Difference": 6.814057142857166
+    },
+    {
+        "Team1": "Nevada",
+        "Team2": "Dayton",
+        "Total": 137.0,
+        "AdjTotal": 142.4712,
+        "team1_offense_b": 66.99702857142857,
+        "team2_offense_b": 75.47417142857142,
+        "Difference": 5.47120000000001
+    },
+    {
+        "Team1": "Akron",
+        "Team2": "Creighton",
+        "Total": 142.5,
+        "AdjTotal": 144.82479999999998,
+        "team1_offense_b": 68.61999999999999,
+        "team2_offense_b": 76.20479999999999,
+        "Difference": 2.324799999999982
+    },
+    {
+        "Team1": "South Dakota State",
+        "Team2": "Iowa State",
+        "Total": 135.5,
+        "AdjTotal": 136.16845714285716,
+        "team1_offense_b": 76.66285714285715,
+        "team2_offense_b": 59.50560000000001,
+        "Difference": 0.6684571428571644
+    },
+    {
+        "Team1": "Wagner",
+        "Team2": "North Carolina",
+        "Total": 133.5,
+        "AdjTotal": 133.0601142857143,
+        "team1_offense_b": 52.960457142857145,
+        "team2_offense_b": 80.09965714285714,
+        "Difference": -0.4398857142857082
+    },
+    {
+        "Team1": "Colorado State",
+        "Team2": "Texas",
+        "Total": 144.0,
+        "AdjTotal": 139.64257142857144,
+        "team1_offense_b": 60.842171428571426,
+        "team2_offense_b": 78.80040000000001,
+        "Difference": -4.3574285714285566
+    }
+]

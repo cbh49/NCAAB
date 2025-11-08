@@ -1,0 +1,26 @@
+[
+    {
+        "Team1": "Florida",
+        "Team2": "Auburn",
+        "OriginalTotal": 160.5,
+        "Spread": "-2.5",
+        "AdjTotal": 191.45832126750003,
+        "Difference": 30.958321267500025,
+        "Favorite": "Florida",
+        "team1_adjusted_offense": 96.96777126750001,
+        "team2_adjusted_offense": 94.49055,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Duke",
+        "Team2": "Houston",
+        "OriginalTotal": 136.5,
+        "Spread": "-4.5",
+        "AdjTotal": 149.76189145828573,
+        "Difference": 13.261891458285731,
+        "Favorite": "Duke",
+        "team1_adjusted_offense": 87.36163547428573,
+        "team2_adjusted_offense": 62.400255984000005,
+        "Cover": "yes"
+    }
+]

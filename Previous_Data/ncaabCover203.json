@@ -1,0 +1,62 @@
+[
+    {
+        "Team1": "Wake Forest",
+        "Team2": "Duke",
+        "OriginalTotal": 144.5,
+        "Spread": "-20.5",
+        "AdjTotal": 167.88147608571427,
+        "Difference": 23.38147608571427,
+        "Favorite": "Duke",
+        "team1_adjusted_offense": 59.38195326171428,
+        "team2_adjusted_offense": 108.49952282399998,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Kansas",
+        "Team2": "Houston",
+        "OriginalTotal": 132.5,
+        "Spread": "-9.5",
+        "AdjTotal": 147.173496952,
+        "Difference": 14.673496951999994,
+        "Favorite": "Houston",
+        "team1_adjusted_offense": 63.00045515199999,
+        "team2_adjusted_offense": 84.17304180000002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "E Washington",
+        "Team2": "Montana",
+        "OriginalTotal": 145.5,
+        "Spread": "-9.5",
+        "AdjTotal": 153.494096,
+        "Difference": 7.994096000000013,
+        "Favorite": "Montana",
+        "team1_adjusted_offense": 70.417256,
+        "team2_adjusted_offense": 83.07684000000002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "UCLA",
+        "Team2": "Northwestern",
+        "OriginalTotal": 132.5,
+        "Spread": "-3.5",
+        "AdjTotal": 133.4144048448,
+        "Difference": 0.9144048448000035,
+        "Favorite": "UCLA",
+        "team1_adjusted_offense": 67.3212000448,
+        "team2_adjusted_offense": 66.09320480000001,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "E Kentucky",
+        "Team2": "Jacksonville",
+        "OriginalTotal": 142.5,
+        "Spread": "-2.5",
+        "AdjTotal": 142.41852088302858,
+        "Difference": -0.08147911697142263,
+        "Favorite": "Jacksonville",
+        "team1_adjusted_offense": 75.846028734,
+        "team2_adjusted_offense": 66.57249214902858,
+        "Cover": "Close game brotha!"
+    }
+]

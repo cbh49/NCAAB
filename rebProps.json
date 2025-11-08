@@ -1,0 +1,19 @@
+[
+    {
+        "name": "Milos Uzan",
+        "team": "Houston",
+        "position": "G",
+        "opponent": "Florida",
+        "points": [
+            3,
+            3,
+            3,
+            2,
+            3
+        ],
+        "line": 2.5,
+        "overUnder": "over",
+        "hitRate": "4/5",
+        "odds": null
+    }
+]

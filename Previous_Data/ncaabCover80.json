@@ -1,0 +1,74 @@
+[
+    {
+        "Team1": "Grambling State",
+        "Team2": "Texas Southern",
+        "OriginalTotal": 136.0,
+        "Spread": -4,
+        "AdjTotal": 149.22418623634286,
+        "Difference": 13.22418623634286,
+        "Favorite": "Texas Southern",
+        "team1_adjusted_offense": 78.51254617234287,
+        "team2_adjusted_offense": 70.71164006399998,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "South Florida",
+        "Team2": "Wichita State",
+        "OriginalTotal": 155.5,
+        "Spread": -8.5,
+        "AdjTotal": 167.72028652400002,
+        "Difference": 12.220286524000016,
+        "Favorite": "Wichita State",
+        "team1_adjusted_offense": 84.37566720240001,
+        "team2_adjusted_offense": 83.3446193216,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Ohio State",
+        "Team2": "Minnesota",
+        "OriginalTotal": 136.5,
+        "Spread": -6,
+        "AdjTotal": 147.33874689805714,
+        "Difference": 10.838746898057138,
+        "Favorite": "Ohio State",
+        "team1_adjusted_offense": 79.2312006024,
+        "team2_adjusted_offense": 68.10754629565714,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "TCU",
+        "Team2": "Houston",
+        "OriginalTotal": 128.5,
+        "Spread": -19,
+        "AdjTotal": 139.24466152457143,
+        "Difference": 10.744661524571427,
+        "Favorite": "Houston",
+        "team1_adjusted_offense": 57.567041136,
+        "team2_adjusted_offense": 81.67762038857141,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Norfolk State",
+        "Team2": "Delaware State",
+        "OriginalTotal": 146.5,
+        "Spread": -8,
+        "AdjTotal": 151.492514976,
+        "Difference": 4.992514975999995,
+        "Favorite": "Norfolk State",
+        "team1_adjusted_offense": 86.43345321599999,
+        "team2_adjusted_offense": 65.05906176,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Houston Christian",
+        "Team2": "Stephen F. Austin",
+        "OriginalTotal": 130.0,
+        "Spread": -8.5,
+        "AdjTotal": 104.41939474285715,
+        "Difference": -25.58060525714285,
+        "Favorite": "Stephen F. Austin",
+        "team1_adjusted_offense": 51.11191954285715,
+        "team2_adjusted_offense": 53.30747519999999,
+        "Cover": "Close game brotha!"
+    }
+]

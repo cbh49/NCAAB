@@ -1,0 +1,218 @@
+
+    {
+        "Team1": "Florida",
+        "Team2": "Alabama",
+        "Total": 174.0,
+        "AdjTotal": 208.11908571428575,
+        "team1_offense_b": 99.97714285714287,
+        "team2_offense_b": 108.14194285714287,
+        "Difference": 34.119085714285745
+    },
+    {
+        "Team1": "UTEP",
+        "Team2": "Sam Houston State",
+        "Total": 132.0,
+        "AdjTotal": 153.35897142857144,
+        "team1_offense_b": 83.5704,
+        "team2_offense_b": 69.78857142857143,
+        "Difference": 21.358971428571436
+    },
+    {
+        "Team1": "Providence",
+        "Team2": "Marquette",
+        "Total": 139.0,
+        "AdjTotal": 159.42914285714284,
+        "team1_offense_b": 72.12857142857142,
+        "team2_offense_b": 87.30057142857143,
+        "Difference": 20.429142857142836
+    },
+    {
+        "Team1": "South Carolina",
+        "Team2": "Auburn",
+        "Total": 143.5,
+        "AdjTotal": 162.8706285714286,
+        "team1_offense_b": 68.34285714285716,
+        "team2_offense_b": 94.52777142857143,
+        "Difference": 19.370628571428597
+    },
+    {
+        "Team1": "Mississippi State",
+        "Team2": "Tennessee",
+        "Total": 143.0,
+        "AdjTotal": 160.81434285714286,
+        "team1_offense_b": 81.7684,
+        "team2_offense_b": 79.04594285714286,
+        "Difference": 17.81434285714286
+    },
+    {
+        "Team1": "North Texas",
+        "Team2": "Florida Atlantic",
+        "Total": 136.5,
+        "AdjTotal": 150.9393142857143,
+        "team1_offense_b": 64.4736,
+        "team2_offense_b": 86.46571428571428,
+        "Difference": 14.439314285714289
+    },
+    {
+        "Team1": "Oregon",
+        "Team2": "Arizona",
+        "Total": 155.0,
+        "AdjTotal": 166.23977142857143,
+        "team1_offense_b": 71.9712,
+        "team2_offense_b": 94.26857142857145,
+        "Difference": 11.23977142857143
+    },
+    {
+        "Team1": "Ohio State",
+        "Team2": "Illinois",
+        "Total": 150.5,
+        "AdjTotal": 161.49257142857144,
+        "team1_offense_b": 61.89497142857142,
+        "team2_offense_b": 99.59760000000001,
+        "Difference": 10.992571428571438
+    },
+    {
+        "Team1": "Wichita State",
+        "Team2": "UAB",
+        "Total": 146.5,
+        "AdjTotal": 155.3658857142857,
+        "team1_offense_b": 70.9716,
+        "team2_offense_b": 84.39428571428572,
+        "Difference": 8.865885714285696
+    },
+    {
+        "Team1": "Howard",
+        "Team2": "Norfolk State",
+        "Total": 136.5,
+        "AdjTotal": 143.8790857142857,
+        "team1_offense_b": 75.28571428571429,
+        "team2_offense_b": 68.59337142857142,
+        "Difference": 7.379085714285708
+    },
+    {
+        "Team1": "Pittsburgh",
+        "Team2": "North Carolina",
+        "Total": 147.0,
+        "AdjTotal": 153.1510857142857,
+        "team1_offense_b": 73.05142857142856,
+        "team2_offense_b": 80.09965714285714,
+        "Difference": 6.151085714285699
+    },
+    {
+        "Team1": "Texas Tech",
+        "Team2": "Houston",
+        "Total": 132.0,
+        "AdjTotal": 137.30880000000002,
+        "team1_offense_b": 72.74057142857143,
+        "team2_offense_b": 64.56822857142858,
+        "Difference": 5.308800000000019
+    },
+    {
+        "Team1": "San Diego State",
+        "Team2": "Utah State",
+        "Total": 137.5,
+        "AdjTotal": 140.12057142857142,
+        "team1_offense_b": 62.454857142857136,
+        "team2_offense_b": 77.66571428571429,
+        "Difference": 2.6205714285714237
+    },
+    {
+        "Team1": "Baylor",
+        "Team2": "Iowa State",
+        "Total": 135.0,
+        "AdjTotal": 137.22480000000002,
+        "team1_offense_b": 77.7192,
+        "team2_offense_b": 59.50560000000001,
+        "Difference": 2.224800000000016
+    },
+    {
+        "Team1": "Temple",
+        "Team2": "Charlotte",
+        "Total": 133.0,
+        "AdjTotal": 133.69782857142857,
+        "team1_offense_b": 72.8832,
+        "team2_offense_b": 60.81462857142858,
+        "Difference": 0.6978285714285732
+    },
+    {
+        "Team1": "Wisconsin",
+        "Team2": "Northwestern",
+        "Total": 134.0,
+        "AdjTotal": 134.68857142857144,
+        "team1_offense_b": 73.04068571428571,
+        "team2_offense_b": 61.647885714285714,
+        "Difference": 0.6885714285714357
+    },
+    {
+        "Team1": "East Carolina",
+        "Team2": "South Florida",
+        "Total": 137.0,
+        "AdjTotal": 137.04194285714286,
+        "team1_offense_b": 65.19908571428572,
+        "team2_offense_b": 71.84285714285714,
+        "Difference": 0.04194285714285684
+    },
+    {
+        "Team1": "Michigan State",
+        "Team2": "Purdue",
+        "Total": 141.5,
+        "AdjTotal": 140.69028571428572,
+        "team1_offense_b": 59.57988571428571,
+        "team2_offense_b": 81.1104,
+        "Difference": -0.8097142857142785
+    },
+    {
+        "Team1": "Hawaii",
+        "Team2": "UC Davis",
+        "Total": 134.0,
+        "AdjTotal": 131.4733714285714,
+        "team1_offense_b": 65.61737142857142,
+        "team2_offense_b": 65.856,
+        "Difference": -2.5266285714286028
+    },
+    {
+        "Team1": "Colorado State",
+        "Team2": "New Mexico",
+        "Total": 153.0,
+        "AdjTotal": 149.31885714285715,
+        "team1_offense_b": 60.842171428571426,
+        "team2_offense_b": 88.47668571428574,
+        "Difference": -3.681142857142845
+    },
+    {
+        "Team1": "Indiana",
+        "Team2": "Nebraska",
+        "Total": 145.5,
+        "AdjTotal": 140.38697142857143,
+        "team1_offense_b": 75.5033142857143,
+        "team2_offense_b": 64.88365714285715,
+        "Difference": -5.113028571428572
+    },
+    {
+        "Team1": "Ohio",
+        "Team2": "Akron",
+        "Total": 140.5,
+        "AdjTotal": 135.08079999999998,
+        "team1_offense_b": 66.46079999999999,
+        "team2_offense_b": 68.61999999999999,
+        "Difference": -5.419200000000018
+    },
+    {
+        "Team1": "Kent State",
+        "Team2": "Bowling Green",
+        "Total": 136.5,
+        "AdjTotal": 130.71794285714284,
+        "team1_offense_b": 68.1408,
+        "team2_offense_b": 62.57714285714285,
+        "Difference": -5.782057142857155
+    },
+    {
+        "Team1": "Seattle",
+        "Team2": "Grand Canyon",
+        "Total": 138.0,
+        "AdjTotal": 129.27839999999998,
+        "team1_offense_b": 61.06697142857142,
+        "team2_offense_b": 68.21142857142857,
+        "Difference": -8.721600000000024
+    }
+]

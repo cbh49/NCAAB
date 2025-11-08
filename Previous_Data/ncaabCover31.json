@@ -1,0 +1,86 @@
+[
+    {
+        "Team1": "Bryant",
+        "Team2": "Saint Joseph's",
+        "OriginalTotal": 159.5,
+        "Spread": -23.5,
+        "AdjTotal": 174.24251621074288,
+        "Difference": 14.742516210742878,
+        "Favorite": "Saint Joseph's",
+        "team1_adjusted_offense": 82.61352687908571,
+        "team2_adjusted_offense": 91.62898933165717,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Norfolk State",
+        "Team2": "Baylor",
+        "OriginalTotal": 144.5,
+        "Spread": -26.5,
+        "AdjTotal": 157.54333123565712,
+        "Difference": 13.04333123565712,
+        "Favorite": "Baylor",
+        "team1_adjusted_offense": 61.92167009279998,
+        "team2_adjusted_offense": 95.62166114285715,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Colgate",
+        "Team2": "Kentucky",
+        "OriginalTotal": 157.0,
+        "Spread": -32,
+        "AdjTotal": 167.23732608,
+        "Difference": 10.237326080000003,
+        "Favorite": "Kentucky",
+        "team1_adjusted_offense": 66.9575808,
+        "team2_adjusted_offense": 100.27974528000001,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "South Dakota State",
+        "Team2": "Nevada",
+        "OriginalTotal": 140.5,
+        "Spread": -10.5,
+        "AdjTotal": 149.01656768194286,
+        "Difference": 8.51656768194286,
+        "Favorite": "Nevada",
+        "team1_adjusted_offense": 65.93908063817142,
+        "team2_adjusted_offense": 83.07748704377144,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "North Dakota",
+        "Team2": "Utah Valley",
+        "OriginalTotal": 146.5,
+        "Spread": -9,
+        "AdjTotal": 153.333664,
+        "Difference": 6.833663999999999,
+        "Favorite": "Utah Valley",
+        "team1_adjusted_offense": 75.32784000000001,
+        "team2_adjusted_offense": 78.00582399999999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Eastern Kentucky",
+        "Team2": "Pittsburgh",
+        "OriginalTotal": 149.5,
+        "Spread": -20.5,
+        "AdjTotal": 153.01585246919996,
+        "Difference": 3.515852469199956,
+        "Favorite": "Pittsburgh",
+        "team1_adjusted_offense": 71.32778446919998,
+        "team2_adjusted_offense": 81.68806799999999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "UTEP",
+        "Team2": "Louisville",
+        "OriginalTotal": 144.5,
+        "Spread": -15,
+        "AdjTotal": 145.8533529106286,
+        "Difference": 1.3533529106285869,
+        "Favorite": "Louisville",
+        "team1_adjusted_offense": 60.887635200000005,
+        "team2_adjusted_offense": 84.96571771062857,
+        "Cover": "Close game brotha!"
+    }
+]

@@ -1,0 +1,47 @@
+[
+    {
+        "Team1": "Brigham Young",
+        "Team2": "Alabama",
+        "OriginalTotal": 175.5,
+        "spread": "-5.5",
+        "AdjTotal": 198.79504684800003,
+        "Difference": 23.295046848000027,
+        "Favorite": "Alabama",
+        "team1_adjusted_offense": 101.04878284800002,
+        "team2_adjusted_offense": 97.746264,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ]
+    }
+]

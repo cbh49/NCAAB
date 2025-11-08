@@ -1,0 +1,98 @@
+[
+    {
+        "Team1": "Memphis",
+        "Team2": "UAB",
+        "OriginalTotal": 160.5,
+        "Spread": "-1",
+        "AdjTotal": 190.82324053371428,
+        "Difference": 30.323240533714284,
+        "Favorite": "Memphis",
+        "team1_adjusted_offense": 97.48671454971428,
+        "team2_adjusted_offense": 93.336525984,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "FL Atlantic",
+        "Team2": "South Florida",
+        "OriginalTotal": 155.5,
+        "Spread": "-2.5",
+        "AdjTotal": 178.408318014,
+        "Difference": 22.908318014000002,
+        "Favorite": "FL Atlantic",
+        "team1_adjusted_offense": 95.384593854,
+        "team2_adjusted_offense": 83.02372416,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Illinois",
+        "Team2": "Michigan",
+        "OriginalTotal": 161.5,
+        "Spread": "-3.5",
+        "AdjTotal": 182.46936647085715,
+        "Difference": 20.969366470857153,
+        "Favorite": "Michigan",
+        "team1_adjusted_offense": 92.4480908,
+        "team2_adjusted_offense": 90.02127567085716,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Charlotte",
+        "Team2": "East Carolina",
+        "OriginalTotal": 142.5,
+        "Spread": "-9.5",
+        "AdjTotal": 162.9332928,
+        "Difference": 20.433292800000004,
+        "Favorite": "East Carolina",
+        "team1_adjusted_offense": 72.9171072,
+        "team2_adjusted_offense": 90.01618559999999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Manhattan",
+        "Team2": "Niagara",
+        "OriginalTotal": 142.5,
+        "Spread": "-1.5",
+        "AdjTotal": 142.15243841857142,
+        "Difference": -0.34756158142857885,
+        "Favorite": "Manhattan",
+        "team1_adjusted_offense": 72.67144397857142,
+        "team2_adjusted_offense": 69.48099443999999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "N Iowa",
+        "Team2": "Bradley",
+        "OriginalTotal": 141.5,
+        "Spread": "-4.5",
+        "AdjTotal": 137.9291311542857,
+        "Difference": -3.570868845714301,
+        "Favorite": "Bradley",
+        "team1_adjusted_offense": 72.77337599999998,
+        "team2_adjusted_offense": 65.1557551542857,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Princeton",
+        "Team2": "Cornell",
+        "OriginalTotal": 155.5,
+        "Spread": "-4.5",
+        "AdjTotal": 151.7206400310857,
+        "Difference": -3.7793599689142923,
+        "Favorite": "Cornell",
+        "team1_adjusted_offense": 73.81820859428571,
+        "team2_adjusted_offense": 77.9024314368,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Fairfield",
+        "Team2": "Sacred Heart",
+        "OriginalTotal": 148.5,
+        "Spread": "-6.5",
+        "AdjTotal": 139.37544749134287,
+        "Difference": -9.124552508657132,
+        "Favorite": "Sacred Heart",
+        "team1_adjusted_offense": 67.36864135634286,
+        "team2_adjusted_offense": 72.00680613499999,
+        "Cover": "Close game brotha!"
+    }
+]

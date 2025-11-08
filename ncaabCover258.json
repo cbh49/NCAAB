@@ -1,0 +1,110 @@
+[
+    {
+        "Team1": "Arizona",
+        "Team2": "Duke",
+        "OriginalTotal": 153.5,
+        "Spread": "-9.5",
+        "AdjTotal": 183.670413552,
+        "Difference": 30.170413552000014,
+        "Favorite": "Duke",
+        "team1_adjusted_offense": 73.663029936,
+        "team2_adjusted_offense": 110.00738361600001,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Kentucky",
+        "Team2": "Tennessee",
+        "OriginalTotal": 145.5,
+        "Spread": "-4.5",
+        "AdjTotal": 165.27423222000002,
+        "Difference": 19.774232220000016,
+        "Favorite": "Tennessee",
+        "team1_adjusted_offense": 79.32783168000002,
+        "team2_adjusted_offense": 85.94640054,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Michigan",
+        "Team2": "Auburn",
+        "OriginalTotal": 152.5,
+        "Spread": "-8.5",
+        "AdjTotal": 167.354870112,
+        "Difference": 14.854870111999986,
+        "Favorite": "Auburn",
+        "team1_adjusted_offense": 70.974509112,
+        "team2_adjusted_offense": 96.38036099999998,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Maryland",
+        "Team2": "Florida",
+        "OriginalTotal": 156.5,
+        "Spread": "-6.5",
+        "AdjTotal": 170.62189007142854,
+        "Difference": 14.121890071428538,
+        "Favorite": "Florida",
+        "team1_adjusted_offense": 82.24230857142855,
+        "team2_adjusted_offense": 88.3795815,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Arkansas",
+        "Team2": "Texas Tech",
+        "OriginalTotal": 147.5,
+        "Spread": "-5.5",
+        "AdjTotal": 156.59124162,
+        "Difference": 9.091241620000005,
+        "Favorite": "Texas Tech",
+        "team1_adjusted_offense": 68.25982182000001,
+        "team2_adjusted_offense": 88.33141979999999,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Purdue",
+        "Team2": "Houston",
+        "OriginalTotal": 132.5,
+        "Spread": "-8.5",
+        "AdjTotal": 140.75875386000004,
+        "Difference": 8.258753860000041,
+        "Favorite": "Houston",
+        "team1_adjusted_offense": 69.54107040000001,
+        "team2_adjusted_offense": 71.21768346000003,
+        "Cover": "no"
+    },
+    {
+        "Team1": "North Texas",
+        "Team2": "Oklahoma ST",
+        "OriginalTotal": 138.5,
+        "Spread": "-1.5",
+        "AdjTotal": 135.0480544192,
+        "Difference": -3.451945580799986,
+        "Favorite": "Oklahoma ST",
+        "team1_adjusted_offense": 73.93786608,
+        "team2_adjusted_offense": 61.11018833920001,
+        "Cover": "no"
+    },
+    {
+        "Team1": "FL Gulf Coast",
+        "Team2": "Cleveland ST",
+        "OriginalTotal": 138.5,
+        "Spread": "-4.5",
+        "AdjTotal": 130.16646444480003,
+        "Difference": -8.333535555199973,
+        "Favorite": "Cleveland ST",
+        "team1_adjusted_offense": 66.56342784000002,
+        "team2_adjusted_offense": 63.60303660480001,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Chattanooga",
+        "Team2": "Bradley",
+        "OriginalTotal": 152.5,
+        "Spread": "-3.5",
+        "AdjTotal": 144.073146324,
+        "Difference": -8.426853676000007,
+        "Favorite": "Bradley",
+        "team1_adjusted_offense": 73.114952724,
+        "team2_adjusted_offense": 70.95819359999999,
+        "Cover": "no"
+    }
+]

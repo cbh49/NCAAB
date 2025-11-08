@@ -1,0 +1,137 @@
+[
+    {
+        "Team1": "Oregon",
+        "Team2": "Colorado",
+        "Total": 140.0,
+        "AdjTotal": 266.54262857142857,
+        "team1_offense_b": 71.9712,
+        "team2_offense_b": 194.57142857142858,
+        "Difference": 126.54262857142857
+    },
+    {
+        "Team1": "Mississippi State",
+        "Team2": "Auburn",
+        "Total": 141.5,
+        "AdjTotal": 176.29617142857143,
+        "team1_offense_b": 81.7684,
+        "team2_offense_b": 94.52777142857143,
+        "Difference": 34.79617142857143
+    },
+    {
+        "Team1": "UTEP",
+        "Team2": "Western Kentucky",
+        "Total": 144.5,
+        "AdjTotal": 171.82182857142857,
+        "team1_offense_b": 83.5704,
+        "team2_offense_b": 88.25142857142858,
+        "Difference": 27.32182857142857
+    },
+    {
+        "Team1": "Texas A&M",
+        "Team2": "Florida",
+        "Total": 151.5,
+        "AdjTotal": 169.24708571428573,
+        "team1_offense_b": 69.26994285714285,
+        "team2_offense_b": 99.97714285714287,
+        "Difference": 17.74708571428573
+    },
+    {
+        "Team1": "Temple",
+        "Team2": "Florida Atlantic",
+        "Total": 142.0,
+        "AdjTotal": 159.34891428571427,
+        "team1_offense_b": 72.8832,
+        "team2_offense_b": 86.46571428571428,
+        "Difference": 17.348914285714272
+    },
+    {
+        "Team1": "UMass Lowell",
+        "Team2": "Vermont",
+        "Total": 137.0,
+        "AdjTotal": 151.19365714285715,
+        "team1_offense_b": 89.40645714285715,
+        "team2_offense_b": 61.7872,
+        "Difference": 14.193657142857148
+    },
+    {
+        "Team1": "UAB",
+        "Team2": "South Florida",
+        "Total": 142.5,
+        "AdjTotal": 156.23714285714286,
+        "team1_offense_b": 84.39428571428572,
+        "team2_offense_b": 71.84285714285714,
+        "Difference": 13.737142857142857
+    },
+    {
+        "Team1": "Wisconsin",
+        "Team2": "Purdue",
+        "Total": 141.0,
+        "AdjTotal": 154.15108571428573,
+        "team1_offense_b": 73.04068571428571,
+        "team2_offense_b": 81.1104,
+        "Difference": 13.151085714285728
+    },
+    {
+        "Team1": "Nebraska",
+        "Team2": "Illinois",
+        "Total": 153.5,
+        "AdjTotal": 164.48125714285715,
+        "team1_offense_b": 64.88365714285715,
+        "team2_offense_b": 99.59760000000001,
+        "Difference": 10.981257142857146
+    },
+    {
+        "Team1": "New Mexico",
+        "Team2": "San Diego State",
+        "Total": 142.5,
+        "AdjTotal": 150.93154285714286,
+        "team1_offense_b": 88.47668571428574,
+        "team2_offense_b": 62.454857142857136,
+        "Difference": 8.431542857142858
+    },
+    {
+        "Team1": "Saint Joseph's",
+        "Team2": "VCU",
+        "Total": 140.0,
+        "AdjTotal": 146.69937142857142,
+        "team1_offense_b": 71.4,
+        "team2_offense_b": 75.29937142857142,
+        "Difference": 6.699371428571425
+    },
+    {
+        "Team1": "Kent State",
+        "Team2": "Akron",
+        "Total": 131.5,
+        "AdjTotal": 136.7608,
+        "team1_offense_b": 68.1408,
+        "team2_offense_b": 68.61999999999999,
+        "Difference": 5.260799999999989
+    },
+    {
+        "Team1": "Iowa State",
+        "Team2": "Houston",
+        "Total": 122.5,
+        "AdjTotal": 124.07382857142858,
+        "team1_offense_b": 59.50560000000001,
+        "team2_offense_b": 64.56822857142858,
+        "Difference": 1.573828571428578
+    },
+    {
+        "Team1": "Cornell",
+        "Team2": "Yale",
+        "Total": 153.5,
+        "AdjTotal": 153.77485714285714,
+        "team1_offense_b": 88.91485714285714,
+        "team2_offense_b": 64.86,
+        "Difference": 0.2748571428571438
+    },
+    {
+        "Team1": "St. Bonaventure",
+        "Team2": "Duquesne",
+        "Total": 134.0,
+        "AdjTotal": 132.15514285714283,
+        "team1_offense_b": 71.08817142857141,
+        "team2_offense_b": 61.06697142857142,
+        "Difference": -1.8448571428571654
+    }
+]

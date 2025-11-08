@@ -1,0 +1,50 @@
+[
+    {
+        "Team1": "Oakland",
+        "Team2": "Hawaii",
+        "OriginalTotal": 133.5,
+        "Spread": -2.5,
+        "AdjTotal": 133.48288555885713,
+        "Difference": -0.017114441142865644,
+        "Favorite": "Hawaii",
+        "team1_adjusted_offense": 70.796630016,
+        "team2_adjusted_offense": 62.68625554285714,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Charleston",
+        "Team2": "Charlotte",
+        "OriginalTotal": 145.5,
+        "Spread": -5.5,
+        "AdjTotal": 145.13389501885712,
+        "Difference": -0.3661049811428825,
+        "Favorite": "Charleston",
+        "team1_adjusted_offense": 71.09240043599999,
+        "team2_adjusted_offense": 74.04149458285714,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Murray State",
+        "Team2": "Loyola Chicago",
+        "OriginalTotal": 139.5,
+        "Spread": -1.5,
+        "AdjTotal": 138.6033029485714,
+        "Difference": -0.896697051428589,
+        "Favorite": "Loyola Chicago",
+        "team1_adjusted_offense": 72.08353151999998,
+        "team2_adjusted_offense": 66.51977142857142,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Oregon State",
+        "Team2": "Nebraska",
+        "OriginalTotal": 137.5,
+        "Spread": -3.5,
+        "AdjTotal": 122.75418545005715,
+        "Difference": -14.74581454994285,
+        "Favorite": "Nebraska",
+        "team1_adjusted_offense": 68.95869954925716,
+        "team2_adjusted_offense": 53.79548590079999,
+        "Cover": "no"
+    }
+]

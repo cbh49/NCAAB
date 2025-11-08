@@ -1,0 +1,110 @@
+[
+    {
+        "Team1": "Penn State",
+        "Team2": "Michigan",
+        "OriginalTotal": 160.0,
+        "Spread": -9,
+        "AdjTotal": 207.8612314416,
+        "Difference": 47.86123144160001,
+        "Favorite": "Michigan",
+        "team1_adjusted_offense": 90.37557048960001,
+        "team2_adjusted_offense": 117.485660952,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Iowa",
+        "Team2": "Ohio State",
+        "OriginalTotal": 157.5,
+        "Spread": -8,
+        "AdjTotal": 196.90684122971433,
+        "Difference": 39.40684122971433,
+        "Favorite": "Ohio State",
+        "team1_adjusted_offense": 90.45169952,
+        "team2_adjusted_offense": 106.45514170971433,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "UCLA",
+        "Team2": "USC",
+        "OriginalTotal": 139.5,
+        "Spread": -1,
+        "AdjTotal": 161.2417300208,
+        "Difference": 21.74173002079999,
+        "Favorite": "UCLA",
+        "team1_adjusted_offense": 84.52282696,
+        "team2_adjusted_offense": 76.71890306079999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Iowa State",
+        "Team2": "Arizona",
+        "OriginalTotal": 152.0,
+        "Spread": -1.5,
+        "AdjTotal": 173.1800926573714,
+        "Difference": 21.180092657371404,
+        "Favorite": "Arizona",
+        "team1_adjusted_offense": 90.8421516288,
+        "team2_adjusted_offense": 82.33794102857142,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Florida A&M",
+        "Team2": "Jackson State",
+        "OriginalTotal": 143.5,
+        "Spread": -9,
+        "AdjTotal": 153.62281385022857,
+        "Difference": 10.122813850228567,
+        "Favorite": "Jackson State",
+        "team1_adjusted_offense": 70.49912677302858,
+        "team2_adjusted_offense": 83.1236870772,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Texas Southern",
+        "Team2": "Alabama State",
+        "OriginalTotal": 146.0,
+        "Spread": -2,
+        "AdjTotal": 145.58925446857143,
+        "Difference": -0.4107455314285744,
+        "Favorite": "Alabama State",
+        "team1_adjusted_offense": 74.8797,
+        "team2_adjusted_offense": 70.70955446857143,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Towson",
+        "Team2": "Northeastern",
+        "OriginalTotal": 133.0,
+        "Spread": -1,
+        "AdjTotal": 125.70214698857141,
+        "Difference": -7.297853011428586,
+        "Favorite": "Northeastern",
+        "team1_adjusted_offense": 68.21714285714285,
+        "team2_adjusted_offense": 57.48500413142857,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Eastern Illinois",
+        "Team2": "Little Rock",
+        "OriginalTotal": 130.5,
+        "Spread": -12,
+        "AdjTotal": 112.026917184,
+        "Difference": -18.473082816,
+        "Favorite": "Little Rock",
+        "team1_adjusted_offense": 51.190527024000005,
+        "team2_adjusted_offense": 60.83639015999999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Holy Cross",
+        "Team2": "Boston University",
+        "OriginalTotal": 130.5,
+        "Spread": -4,
+        "AdjTotal": 111.96722826548569,
+        "Difference": -18.532771734514313,
+        "Favorite": "Boston University",
+        "team1_adjusted_offense": 55.063047104571424,
+        "team2_adjusted_offense": 56.90418116091427,
+        "Cover": "Close game brotha!"
+    }
+]

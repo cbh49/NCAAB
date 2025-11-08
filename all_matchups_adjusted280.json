@@ -1,0 +1,47 @@
+[
+    {
+        "Team1": "Florida",
+        "Team2": "Houston",
+        "OriginalTotal": 141.5,
+        "spread": "-1",
+        "AdjTotal": 154.57022380800004,
+        "Difference": 13.070223808000037,
+        "Favorite": "Florida",
+        "team1_adjusted_offense": 80.13014380800001,
+        "team2_adjusted_offense": 74.44008000000001,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ]
+    }
+]

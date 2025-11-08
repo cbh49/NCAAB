@@ -1,0 +1,110 @@
+[
+    {
+        "Team1": "Dartmouth",
+        "Team2": "Cornell",
+        "OriginalTotal": 164.5,
+        "Spread": -10.5,
+        "AdjTotal": 198.1827030857143,
+        "Difference": 33.68270308571431,
+        "Favorite": "Cornell",
+        "team1_adjusted_offense": 90.74011885714286,
+        "team2_adjusted_offense": 107.44258422857143,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Indiana",
+        "Team2": "Purdue",
+        "OriginalTotal": 146.0,
+        "Spread": -12,
+        "AdjTotal": 160.7473362528,
+        "Difference": 14.747336252800011,
+        "Favorite": "Purdue",
+        "team1_adjusted_offense": 60.665351392800005,
+        "team2_adjusted_offense": 100.08198486,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "UC San Diego",
+        "Team2": "Hawaii",
+        "OriginalTotal": 137.0,
+        "Spread": -7,
+        "AdjTotal": 137.2205714730286,
+        "Difference": 0.22057147302859903,
+        "Favorite": "UC San Diego",
+        "team1_adjusted_offense": 81.4093606857143,
+        "team2_adjusted_offense": 55.81121078731428,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Butler",
+        "Team2": "Georgetown",
+        "OriginalTotal": 140.0,
+        "Spread": -3.5,
+        "AdjTotal": 139.82678784,
+        "Difference": -0.1732121599999914,
+        "Favorite": "Georgetown",
+        "team1_adjusted_offense": 77.11718784,
+        "team2_adjusted_offense": 62.709599999999995,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Akron",
+        "Team2": "Kent State",
+        "OriginalTotal": 144.5,
+        "Spread": -2.5,
+        "AdjTotal": 143.20695693759998,
+        "Difference": -1.2930430624000167,
+        "Favorite": "Kent State",
+        "team1_adjusted_offense": 71.46694018239998,
+        "team2_adjusted_offense": 71.7400167552,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Iona",
+        "Team2": "Manhattan",
+        "OriginalTotal": 147.5,
+        "Spread": -1,
+        "AdjTotal": 144.33028993165715,
+        "Difference": -3.1697100683428516,
+        "Favorite": "Iona",
+        "team1_adjusted_offense": 73.99623771428573,
+        "team2_adjusted_offense": 70.33405221737141,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Dayton",
+        "Team2": "Saint Louis",
+        "OriginalTotal": 145.0,
+        "Spread": -1.5,
+        "AdjTotal": 135.14755420479997,
+        "Difference": -9.852445795200026,
+        "Favorite": "Saint Louis",
+        "team1_adjusted_offense": 69.077614144,
+        "team2_adjusted_offense": 66.0699400608,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Siena",
+        "Team2": "Marist",
+        "OriginalTotal": 126.0,
+        "Spread": -5.5,
+        "AdjTotal": 112.85217590857143,
+        "Difference": -13.147824091428575,
+        "Favorite": "Marist",
+        "team1_adjusted_offense": 58.43231222857143,
+        "team2_adjusted_offense": 54.41986367999999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Fairfield",
+        "Team2": "Quinnipiac",
+        "OriginalTotal": 145.0,
+        "Spread": -12,
+        "AdjTotal": 122.58937221708572,
+        "Difference": -22.410627782914275,
+        "Favorite": "Quinnipiac",
+        "team1_adjusted_offense": 53.018968391085714,
+        "team2_adjusted_offense": 69.570403826,
+        "Cover": "Close game brotha!"
+    }
+]

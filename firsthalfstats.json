@@ -1,0 +1,1822 @@
+[
+    {
+        "team": "Duke",
+        "margin": 10.8,
+        "last3": 7.0
+    },
+    {
+        "team": "Houston",
+        "margin": 10.3,
+        "last3": 3.7
+    },
+    {
+        "team": "Gonzaga",
+        "margin": 9.4,
+        "last3": 5.0
+    },
+    {
+        "team": "Maryland",
+        "margin": 8.9,
+        "last3": 1.7
+    },
+    {
+        "team": "High Point",
+        "margin": 7.7,
+        "last3": -6.0
+    },
+    {
+        "team": "Auburn",
+        "margin": 7.4,
+        "last3": 6.0
+    },
+    {
+        "team": "Florida",
+        "margin": 7.2,
+        "last3": -1.0
+    },
+    {
+        "team": "Missouri",
+        "margin": 7.0,
+        "last3": -5.0
+    },
+    {
+        "team": "VCU",
+        "margin": 6.9,
+        "last3": 2.0
+    },
+    {
+        "team": "UCSD",
+        "margin": 6.7,
+        "last3": -5.7
+    },
+    {
+        "team": "Alabama",
+        "margin": 6.6,
+        "last3": 5.0
+    },
+    {
+        "team": "Grand Canyon",
+        "margin": 6.5,
+        "last3": 0.7
+    },
+    {
+        "team": "Louisville",
+        "margin": 6.5,
+        "last3": -1.7
+    },
+    {
+        "team": "BYU",
+        "margin": 6.4,
+        "last3": 3.7
+    },
+    {
+        "team": "Liberty",
+        "margin": 6.3,
+        "last3": -9.7
+    },
+    {
+        "team": "McNeese",
+        "margin": 6.2,
+        "last3": 1.0
+    },
+    {
+        "team": "UCLA",
+        "margin": 6.2,
+        "last3": -4.7
+    },
+    {
+        "team": "Saint Mary's",
+        "margin": 6.1,
+        "last3": -7.3
+    },
+    {
+        "team": "Texas Tech",
+        "margin": 6.1,
+        "last3": -1.0
+    },
+    {
+        "team": "Santa Clara",
+        "margin": 6.1,
+        "last3": 7.3
+    },
+    {
+        "team": "Wisconsin",
+        "margin": 6.0,
+        "last3": -0.3
+    },
+    {
+        "team": "UAB",
+        "margin": 6.0,
+        "last3": -1.0
+    },
+    {
+        "team": "Drake",
+        "margin": 5.7,
+        "last3": 1.3
+    },
+    {
+        "team": "Iowa St",
+        "margin": 5.6,
+        "last3": 3.0
+    },
+    {
+        "team": "Arizona",
+        "margin": 5.5,
+        "last3": 2.7
+    },
+    {
+        "team": "Arkansas St",
+        "margin": 5.5,
+        "last3": 4.7
+    },
+    {
+        "team": "St Thomas",
+        "margin": 5.5,
+        "last3": 3.3
+    },
+    {
+        "team": "Illinois",
+        "margin": 5.5,
+        "last3": -8.7
+    },
+    {
+        "team": "SMU",
+        "margin": 5.2,
+        "last3": 0.3
+    },
+    {
+        "team": "Clemson",
+        "margin": 5.1,
+        "last3": -7.3
+    },
+    {
+        "team": "Georgia",
+        "margin": 5.0,
+        "last3": -8.3
+    },
+    {
+        "team": "Yale",
+        "margin": 4.9,
+        "last3": 0.0
+    },
+    {
+        "team": "St John's",
+        "margin": 4.9,
+        "last3": -0.3
+    },
+    {
+        "team": "St Bonaventure",
+        "margin": 4.8,
+        "last3": -6.7
+    },
+    {
+        "team": "Xavier",
+        "margin": 4.8,
+        "last3": -1.0
+    },
+    {
+        "team": "NC Wilmington",
+        "margin": 4.8,
+        "last3": 4.7
+    },
+    {
+        "team": "Purdue",
+        "margin": 4.7,
+        "last3": 10.0
+    },
+    {
+        "team": "Utah St",
+        "margin": 4.5,
+        "last3": -8.0
+    },
+    {
+        "team": "Vanderbilt",
+        "margin": 4.5,
+        "last3": -2.7
+    },
+    {
+        "team": "Tennessee",
+        "margin": 4.4,
+        "last3": 1.0
+    },
+    {
+        "team": "N Dakota St",
+        "margin": 4.3,
+        "last3": 5.3
+    },
+    {
+        "team": "Villanova",
+        "margin": 4.3,
+        "last3": 2.3
+    },
+    {
+        "team": "Creighton",
+        "margin": 4.3,
+        "last3": 6.7
+    },
+    {
+        "team": "San Francisco",
+        "margin": 4.2,
+        "last3": 1.0
+    },
+    {
+        "team": "Michigan St",
+        "margin": 4.2,
+        "last3": -4.3
+    },
+    {
+        "team": "Akron",
+        "margin": 4.2,
+        "last3": -3.7
+    },
+    {
+        "team": "N Alabama",
+        "margin": 4.2,
+        "last3": -4.0
+    },
+    {
+        "team": "New Mexico",
+        "margin": 4.2,
+        "last3": 3.7
+    },
+    {
+        "team": "Cornell",
+        "margin": 4.1,
+        "last3": 4.7
+    },
+    {
+        "team": "S Carolina St",
+        "margin": 4.1,
+        "last3": 11.3
+    },
+    {
+        "team": "Colorado St",
+        "margin": 4.0,
+        "last3": 4.0
+    },
+    {
+        "team": "Troy",
+        "margin": 4.0,
+        "last3": 2.3
+    },
+    {
+        "team": "Bradley",
+        "margin": 3.9,
+        "last3": 13.3
+    },
+    {
+        "team": "Kent St",
+        "margin": 3.9,
+        "last3": 2.0
+    },
+    {
+        "team": "N Colorado",
+        "margin": 3.9,
+        "last3": 2.3
+    },
+    {
+        "team": "Michigan",
+        "margin": 3.8,
+        "last3": 3.0
+    },
+    {
+        "team": "Miami OH",
+        "margin": 3.7,
+        "last3": 3.7
+    },
+    {
+        "team": "West Virginia",
+        "margin": 3.7,
+        "last3": 9.7
+    },
+    {
+        "team": "Kansas",
+        "margin": 3.7,
+        "last3": -2.7
+    },
+    {
+        "team": "George Mason",
+        "margin": 3.6,
+        "last3": 1.3
+    },
+    {
+        "team": "New Mexico St",
+        "margin": 3.5,
+        "last3": 2.3
+    },
+    {
+        "team": "Wofford",
+        "margin": 3.4,
+        "last3": 1.3
+    },
+    {
+        "team": "Boise St",
+        "margin": 3.3,
+        "last3": 3.3
+    },
+    {
+        "team": "UConn",
+        "margin": 3.3,
+        "last3": -1.7
+    },
+    {
+        "team": "Bryant",
+        "margin": 3.2,
+        "last3": 4.0
+    },
+    {
+        "team": "Marquette",
+        "margin": 3.2,
+        "last3": -3.7
+    },
+    {
+        "team": "Oregon",
+        "margin": 3.1,
+        "last3": 3.3
+    },
+    {
+        "team": "Texas",
+        "margin": 3.1,
+        "last3": 3.7
+    },
+    {
+        "team": "Lipscomb",
+        "margin": 3.0,
+        "last3": -3.0
+    },
+    {
+        "team": "J Madison",
+        "margin": 3.0,
+        "last3": 1.0
+    },
+    {
+        "team": "UC Irvine",
+        "margin": 2.9,
+        "last3": -2.0
+    },
+    {
+        "team": "Radford",
+        "margin": 2.8,
+        "last3": 7.7
+    },
+    {
+        "team": "N Texas",
+        "margin": 2.7,
+        "last3": 2.0
+    },
+    {
+        "team": "Washington St",
+        "margin": 2.7,
+        "last3": 3.0
+    },
+    {
+        "team": "G Washington",
+        "margin": 2.7,
+        "last3": 2.0
+    },
+    {
+        "team": "Furman",
+        "margin": 2.7,
+        "last3": 1.0
+    },
+    {
+        "team": "S Alabama",
+        "margin": 2.7,
+        "last3": 6.0
+    },
+    {
+        "team": "Omaha",
+        "margin": 2.7,
+        "last3": 10.0
+    },
+    {
+        "team": "Texas A&M",
+        "margin": 2.6,
+        "last3": 3.0
+    },
+    {
+        "team": "Stanford",
+        "margin": 2.6,
+        "last3": 3.7
+    },
+    {
+        "team": "Belmont",
+        "margin": 2.6,
+        "last3": 17.0
+    },
+    {
+        "team": "UCSB",
+        "margin": 2.6,
+        "last3": 5.0
+    },
+    {
+        "team": "SE Missouri St",
+        "margin": 2.6,
+        "last3": -1.3
+    },
+    {
+        "team": "Cincinnati",
+        "margin": 2.5,
+        "last3": -0.7
+    },
+    {
+        "team": "Purdue FW",
+        "margin": 2.5,
+        "last3": -2.0
+    },
+    {
+        "team": "Penn St",
+        "margin": 2.5,
+        "last3": 1.0
+    },
+    {
+        "team": "Davidson",
+        "margin": 2.5,
+        "last3": -1.0
+    },
+    {
+        "team": "Southern",
+        "margin": 2.4,
+        "last3": 8.3
+    },
+    {
+        "team": "Loyola Chi",
+        "margin": 2.4,
+        "last3": 4.0
+    },
+    {
+        "team": "Tennessee St",
+        "margin": 2.3,
+        "last3": 2.7
+    },
+    {
+        "team": "Kentucky",
+        "margin": 2.3,
+        "last3": -0.7
+    },
+    {
+        "team": "C Connecticut",
+        "margin": 2.2,
+        "last3": 11.0
+    },
+    {
+        "team": "Saint Joseph's",
+        "margin": 2.2,
+        "last3": 0.3
+    },
+    {
+        "team": "UNLV",
+        "margin": 2.2,
+        "last3": -4.3
+    },
+    {
+        "team": "Ohio",
+        "margin": 2.1,
+        "last3": -3.3
+    },
+    {
+        "team": "Mississippi",
+        "margin": 2.1,
+        "last3": 10.3
+    },
+    {
+        "team": "USC",
+        "margin": 2.1,
+        "last3": 6.3
+    },
+    {
+        "team": "Cleveland St",
+        "margin": 2.1,
+        "last3": 5.0
+    },
+    {
+        "team": "Winthrop",
+        "margin": 2.0,
+        "last3": 15.7
+    },
+    {
+        "team": "Iowa",
+        "margin": 1.9,
+        "last3": 0.3
+    },
+    {
+        "team": "Mississippi St",
+        "margin": 1.9,
+        "last3": 3.3
+    },
+    {
+        "team": "Georgia Tech",
+        "margin": 1.9,
+        "last3": -2.3
+    },
+    {
+        "team": "Middle Tenn",
+        "margin": 1.9,
+        "last3": 4.7
+    },
+    {
+        "team": "Northeastern",
+        "margin": 1.9,
+        "last3": 0.7
+    },
+    {
+        "team": "S Dakota St",
+        "margin": 1.9,
+        "last3": -0.7
+    },
+    {
+        "team": "Illinois St",
+        "margin": 1.9,
+        "last3": 3.0
+    },
+    {
+        "team": "North Carolina",
+        "margin": 1.8,
+        "last3": -5.0
+    },
+    {
+        "team": "Texas A&M-CC",
+        "margin": 1.8,
+        "last3": 6.3
+    },
+    {
+        "team": "Duquesne",
+        "margin": 1.8,
+        "last3": 1.0
+    },
+    {
+        "team": "Utah Valley",
+        "margin": 1.8,
+        "last3": -0.7
+    },
+    {
+        "team": "E Kentucky",
+        "margin": 1.7,
+        "last3": 4.0
+    },
+    {
+        "team": "Ohio St",
+        "margin": 1.7,
+        "last3": 3.3
+    },
+    {
+        "team": "CS Northridge",
+        "margin": 1.7,
+        "last3": -8.3
+    },
+    {
+        "team": "Milwaukee",
+        "margin": 1.7,
+        "last3": 4.0
+    },
+    {
+        "team": "App State",
+        "margin": 1.7,
+        "last3": -4.0
+    },
+    {
+        "team": "Montana",
+        "margin": 1.6,
+        "last3": 4.0
+    },
+    {
+        "team": "SE Louisiana",
+        "margin": 1.5,
+        "last3": -8.7
+    },
+    {
+        "team": "Wright St",
+        "margin": 1.5,
+        "last3": -0.7
+    },
+    {
+        "team": "Utah",
+        "margin": 1.4,
+        "last3": 0.3
+    },
+    {
+        "team": "Kansas St",
+        "margin": 1.4,
+        "last3": -6.0
+    },
+    {
+        "team": "Dayton",
+        "margin": 1.4,
+        "last3": -3.7
+    },
+    {
+        "team": "N Iowa",
+        "margin": 1.3,
+        "last3": -7.7
+    },
+    {
+        "team": "Merrimack",
+        "margin": 1.3,
+        "last3": 2.7
+    },
+    {
+        "team": "NC State",
+        "margin": 1.3,
+        "last3": 1.0
+    },
+    {
+        "team": "Temple",
+        "margin": 1.2,
+        "last3": 10.0
+    },
+    {
+        "team": "Arkansas",
+        "margin": 1.2,
+        "last3": 4.3
+    },
+    {
+        "team": "Norfolk St",
+        "margin": 1.2,
+        "last3": -11.0
+    },
+    {
+        "team": "Cal Baptist",
+        "margin": 1.2,
+        "last3": 2.3
+    },
+    {
+        "team": "Florida Atlantic",
+        "margin": 1.2,
+        "last3": -3.0
+    },
+    {
+        "team": "Samford",
+        "margin": 1.2,
+        "last3": -11.7
+    },
+    {
+        "team": "Baylor",
+        "margin": 1.2,
+        "last3": -8.3
+    },
+    {
+        "team": "Quinnipiac",
+        "margin": 1.2,
+        "last3": 2.0
+    },
+    {
+        "team": "Brown",
+        "margin": 1.2,
+        "last3": -3.0
+    },
+    {
+        "team": "Chattanooga",
+        "margin": 1.1,
+        "last3": -5.3
+    },
+    {
+        "team": "NC Greensboro",
+        "margin": 1.1,
+        "last3": 0.0
+    },
+    {
+        "team": "Charleston",
+        "margin": 1.1,
+        "last3": 2.0
+    },
+    {
+        "team": "Dartmouth",
+        "margin": 1.1,
+        "last3": -6.0
+    },
+    {
+        "team": "Delaware",
+        "margin": 1.1,
+        "last3": -2.0
+    },
+    {
+        "team": "DePaul",
+        "margin": 1.0,
+        "last3": 1.0
+    },
+    {
+        "team": "LSU",
+        "margin": 1.0,
+        "last3": -15.0
+    },
+    {
+        "team": "TCU",
+        "margin": 1.0,
+        "last3": -1.7
+    },
+    {
+        "team": "Iona",
+        "margin": 0.9,
+        "last3": 4.3
+    },
+    {
+        "team": "Drexel",
+        "margin": 0.9,
+        "last3": 4.3
+    },
+    {
+        "team": "Oregon St",
+        "margin": 0.9,
+        "last3": -2.7
+    },
+    {
+        "team": "E Tennessee St",
+        "margin": 0.9,
+        "last3": 4.0
+    },
+    {
+        "team": "San Diego St",
+        "margin": 0.9,
+        "last3": 1.0
+    },
+    {
+        "team": "Nebraska",
+        "margin": 0.9,
+        "last3": 5.3
+    },
+    {
+        "team": "Maine",
+        "margin": 0.8,
+        "last3": 0.7
+    },
+    {
+        "team": "Florida St",
+        "margin": 0.8,
+        "last3": -0.7
+    },
+    {
+        "team": "Sacred Heart",
+        "margin": 0.8,
+        "last3": 2.3
+    },
+    {
+        "team": "Robert Morris",
+        "margin": 0.8,
+        "last3": -1.0
+    },
+    {
+        "team": "UTEP",
+        "margin": 0.7,
+        "last3": -5.3
+    },
+    {
+        "team": "Rhode Island",
+        "margin": 0.7,
+        "last3": -1.7
+    },
+    {
+        "team": "William & Mary",
+        "margin": 0.7,
+        "last3": 8.0
+    },
+    {
+        "team": "Ball St",
+        "margin": 0.7,
+        "last3": -0.7
+    },
+    {
+        "team": "Seattle",
+        "margin": 0.7,
+        "last3": -1.0
+    },
+    {
+        "team": "FGCU",
+        "margin": 0.6,
+        "last3": 1.0
+    },
+    {
+        "team": "Memphis",
+        "margin": 0.6,
+        "last3": 3.0
+    },
+    {
+        "team": "Saint Louis",
+        "margin": 0.6,
+        "last3": -5.3
+    },
+    {
+        "team": "Marshall",
+        "margin": 0.5,
+        "last3": 1.7
+    },
+    {
+        "team": "Nevada",
+        "margin": 0.5,
+        "last3": -3.7
+    },
+    {
+        "team": "Vermont",
+        "margin": 0.4,
+        "last3": -5.0
+    },
+    {
+        "team": "Saint Peter's",
+        "margin": 0.4,
+        "last3": 10.0
+    },
+    {
+        "team": "Queens",
+        "margin": 0.4,
+        "last3": -4.7
+    },
+    {
+        "team": "Tulane",
+        "margin": 0.3,
+        "last3": -5.7
+    },
+    {
+        "team": "Virginia",
+        "margin": 0.3,
+        "last3": -6.0
+    },
+    {
+        "team": "Notre Dame",
+        "margin": 0.2,
+        "last3": -2.3
+    },
+    {
+        "team": "Pittsburgh",
+        "margin": 0.2,
+        "last3": 7.3
+    },
+    {
+        "team": "SIU Edward",
+        "margin": 0.2,
+        "last3": -2.3
+    },
+    {
+        "team": "Loyola Mymt",
+        "margin": 0.0,
+        "last3": -0.3
+    },
+    {
+        "team": "Incarnate Word",
+        "margin": 0.0,
+        "last3": 5.0
+    },
+    {
+        "team": "Bucknell",
+        "margin": 0.0,
+        "last3": 2.3
+    },
+    {
+        "team": "Rutgers",
+        "margin": 0.0,
+        "last3": -3.7
+    },
+    {
+        "team": "Rice",
+        "margin": 0.0,
+        "last3": 0.0
+    },
+    {
+        "team": "UCF",
+        "margin": 0.0,
+        "last3": 2.3
+    },
+    {
+        "team": "Georgetown",
+        "margin": 0.0,
+        "last3": -3.7
+    },
+    {
+        "team": "Wichita St",
+        "margin": 0.0,
+        "last3": 1.7
+    },
+    {
+        "team": "Oakland",
+        "margin": 0.0,
+        "last3": 8.3
+    },
+    {
+        "team": "Northwestern",
+        "margin": 0.0,
+        "last3": -2.3
+    },
+    {
+        "team": "Georgia So",
+        "margin": -0.1,
+        "last3": -0.7
+    },
+    {
+        "team": "Nicholls",
+        "margin": -0.1,
+        "last3": 2.3
+    },
+    {
+        "team": "Wake Forest",
+        "margin": -0.1,
+        "last3": 1.3
+    },
+    {
+        "team": "Mercyhurst",
+        "margin": -0.2,
+        "last3": 2.3
+    },
+    {
+        "team": "C Michigan",
+        "margin": -0.3,
+        "last3": -10.0
+    },
+    {
+        "team": "Oklahoma",
+        "margin": -0.3,
+        "last3": -1.3
+    },
+    {
+        "team": "Youngstown St",
+        "margin": -0.3,
+        "last3": -1.3
+    },
+    {
+        "team": "Idaho",
+        "margin": -0.3,
+        "last3": -2.3
+    },
+    {
+        "team": "Jacksonville St",
+        "margin": -0.3,
+        "last3": 2.3
+    },
+    {
+        "team": "Jacksonville",
+        "margin": -0.4,
+        "last3": -10.3
+    },
+    {
+        "team": "Abl Christian",
+        "margin": -0.5,
+        "last3": -4.0
+    },
+    {
+        "team": "Montana St",
+        "margin": -0.5,
+        "last3": 3.3
+    },
+    {
+        "team": "Marist",
+        "margin": -0.5,
+        "last3": -2.3
+    },
+    {
+        "team": "LIU",
+        "margin": -0.5,
+        "last3": 7.3
+    },
+    {
+        "team": "Portland St",
+        "margin": -0.5,
+        "last3": -5.3
+    },
+    {
+        "team": "UT Rio Grande",
+        "margin": -0.6,
+        "last3": 3.0
+    },
+    {
+        "team": "Hou Christian",
+        "margin": -0.6,
+        "last3": -6.3
+    },
+    {
+        "team": "American",
+        "margin": -0.6,
+        "last3": -1.3
+    },
+    {
+        "team": "San Jose St",
+        "margin": -0.6,
+        "last3": 0.0
+    },
+    {
+        "team": "Navy",
+        "margin": -0.6,
+        "last3": 0.0
+    },
+    {
+        "team": "Hofstra",
+        "margin": -0.7,
+        "last3": 7.7
+    },
+    {
+        "team": "Idaho St",
+        "margin": -0.7,
+        "last3": -1.0
+    },
+    {
+        "team": "Arizona St",
+        "margin": -0.8,
+        "last3": -1.0
+    },
+    {
+        "team": "UMass Lowell",
+        "margin": -0.8,
+        "last3": 2.3
+    },
+    {
+        "team": "Butler",
+        "margin": -0.8,
+        "last3": -8.3
+    },
+    {
+        "team": "Tulsa",
+        "margin": -0.8,
+        "last3": -2.3
+    },
+    {
+        "team": "Harvard",
+        "margin": -0.8,
+        "last3": 8.7
+    },
+    {
+        "team": "Indiana",
+        "margin": -0.8,
+        "last3": -5.0
+    },
+    {
+        "team": "Louisiana Tech",
+        "margin": -0.8,
+        "last3": -3.7
+    },
+    {
+        "team": "Syracuse",
+        "margin": -0.8,
+        "last3": 6.0
+    },
+    {
+        "team": "Georgia St",
+        "margin": -0.9,
+        "last3": 5.3
+    },
+    {
+        "team": "Tenn Tech",
+        "margin": -1.0,
+        "last3": 0.7
+    },
+    {
+        "team": "Lafayette",
+        "margin": -1.0,
+        "last3": 1.3
+    },
+    {
+        "team": "Towson",
+        "margin": -1.0,
+        "last3": 2.7
+    },
+    {
+        "team": "Albany",
+        "margin": -1.0,
+        "last3": 0.7
+    },
+    {
+        "team": "Virginia Tech",
+        "margin": -1.0,
+        "last3": -9.7
+    },
+    {
+        "team": "Texas St",
+        "margin": -1.0,
+        "last3": -1.7
+    },
+    {
+        "team": "Manhattan",
+        "margin": -1.0,
+        "last3": 1.0
+    },
+    {
+        "team": "Providence",
+        "margin": -1.1,
+        "last3": -0.3
+    },
+    {
+        "team": "Murray St",
+        "margin": -1.2,
+        "last3": -4.0
+    },
+    {
+        "team": "UC Riverside",
+        "margin": -1.2,
+        "last3": -6.7
+    },
+    {
+        "team": "S Florida",
+        "margin": -1.2,
+        "last3": -6.3
+    },
+    {
+        "team": "Sam Houston",
+        "margin": -1.2,
+        "last3": -0.3
+    },
+    {
+        "team": "Jackson St",
+        "margin": -1.3,
+        "last3": 9.0
+    },
+    {
+        "team": "UT Martin",
+        "margin": -1.3,
+        "last3": -5.7
+    },
+    {
+        "team": "UTSA",
+        "margin": -1.3,
+        "last3": -3.3
+    },
+    {
+        "team": "Elon",
+        "margin": -1.3,
+        "last3": -7.7
+    },
+    {
+        "team": "NW State",
+        "margin": -1.3,
+        "last3": 1.3
+    },
+    {
+        "team": "Hampton",
+        "margin": -1.4,
+        "last3": -9.3
+    },
+    {
+        "team": "Binghamton",
+        "margin": -1.4,
+        "last3": -8.3
+    },
+    {
+        "team": "Colgate",
+        "margin": -1.4,
+        "last3": 6.0
+    },
+    {
+        "team": "Hawai'i",
+        "margin": -1.4,
+        "last3": 3.7
+    },
+    {
+        "team": "Oklahoma St",
+        "margin": -1.5,
+        "last3": -0.3
+    },
+    {
+        "team": "Alabama St",
+        "margin": -1.5,
+        "last3": -5.3
+    },
+    {
+        "team": "Wagner",
+        "margin": -1.5,
+        "last3": -3.7
+    },
+    {
+        "team": "Howard",
+        "margin": -1.5,
+        "last3": -1.3
+    },
+    {
+        "team": "Mercer",
+        "margin": -1.6,
+        "last3": 4.7
+    },
+    {
+        "team": "Lamar",
+        "margin": -1.6,
+        "last3": -3.0
+    },
+    {
+        "team": "Kennesaw St",
+        "margin": -1.6,
+        "last3": -1.0
+    },
+    {
+        "team": "Campbell",
+        "margin": -1.7,
+        "last3": -10.3
+    },
+    {
+        "team": "La Salle",
+        "margin": -1.7,
+        "last3": 3.7
+    },
+    {
+        "team": "Illinois Chicago",
+        "margin": -1.7,
+        "last3": -8.0
+    },
+    {
+        "team": "Little Rock",
+        "margin": -1.7,
+        "last3": -6.3
+    },
+    {
+        "team": "Mt St Mary's",
+        "margin": -1.8,
+        "last3": -5.7
+    },
+    {
+        "team": "Gardner-Webb",
+        "margin": -1.8,
+        "last3": -8.7
+    },
+    {
+        "team": "Boston U",
+        "margin": -1.8,
+        "last3": 1.3
+    },
+    {
+        "team": "Valparaiso",
+        "margin": -1.8,
+        "last3": 10.7
+    },
+    {
+        "team": "Loyola MD",
+        "margin": -1.9,
+        "last3": 2.0
+    },
+    {
+        "team": "Cal Poly",
+        "margin": -1.9,
+        "last3": 0.3
+    },
+    {
+        "team": "Richmond",
+        "margin": -1.9,
+        "last3": 2.7
+    },
+    {
+        "team": "Kansas City",
+        "margin": -1.9,
+        "last3": -3.7
+    },
+    {
+        "team": "S Illinois",
+        "margin": -1.9,
+        "last3": -9.3
+    },
+    {
+        "team": "South Carolina",
+        "margin": -1.9,
+        "last3": -9.3
+    },
+    {
+        "team": "Princeton",
+        "margin": -2.0,
+        "last3": -1.3
+    },
+    {
+        "team": "F Dickinson",
+        "margin": -2.0,
+        "last3": -2.0
+    },
+    {
+        "team": "E Carolina",
+        "margin": -2.0,
+        "last3": -9.3
+    },
+    {
+        "team": "N Florida",
+        "margin": -2.0,
+        "last3": 0.0
+    },
+    {
+        "team": "Morehead St",
+        "margin": -2.0,
+        "last3": 2.0
+    },
+    {
+        "team": "Missouri St",
+        "margin": -2.0,
+        "last3": -8.7
+    },
+    {
+        "team": "N Arizona",
+        "margin": -2.1,
+        "last3": 0.3
+    },
+    {
+        "team": "Stonehill",
+        "margin": -2.1,
+        "last3": -9.0
+    },
+    {
+        "team": "UC Davis",
+        "margin": -2.1,
+        "last3": -8.3
+    },
+    {
+        "team": "Coastal Car",
+        "margin": -2.1,
+        "last3": -0.7
+    },
+    {
+        "team": "NC Asheville",
+        "margin": -2.1,
+        "last3": -5.7
+    },
+    {
+        "team": "Toledo",
+        "margin": -2.2,
+        "last3": -0.3
+    },
+    {
+        "team": "Longwood",
+        "margin": -2.2,
+        "last3": -10.3
+    },
+    {
+        "team": "Army",
+        "margin": -2.2,
+        "last3": -13.0
+    },
+    {
+        "team": "E Washington",
+        "margin": -2.2,
+        "last3": -2.7
+    },
+    {
+        "team": "Siena",
+        "margin": -2.2,
+        "last3": -1.0
+    },
+    {
+        "team": "Fordham",
+        "margin": -2.3,
+        "last3": -1.7
+    },
+    {
+        "team": "E Illinois",
+        "margin": -2.3,
+        "last3": 3.3
+    },
+    {
+        "team": "Wyoming",
+        "margin": -2.4,
+        "last3": -6.0
+    },
+    {
+        "team": "Bowling Green",
+        "margin": -2.4,
+        "last3": -2.7
+    },
+    {
+        "team": "W Kentucky",
+        "margin": -2.4,
+        "last3": -7.0
+    },
+    {
+        "team": "California",
+        "margin": -2.4,
+        "last3": -4.3
+    },
+    {
+        "team": "NC Central",
+        "margin": -2.4,
+        "last3": -13.7
+    },
+    {
+        "team": "St Francis PA",
+        "margin": -2.5,
+        "last3": -3.3
+    },
+    {
+        "team": "Minnesota",
+        "margin": -2.5,
+        "last3": -6.0
+    },
+    {
+        "team": "Bethune",
+        "margin": -2.5,
+        "last3": -6.3
+    },
+    {
+        "team": "Lindenwood",
+        "margin": -2.6,
+        "last3": -6.3
+    },
+    {
+        "team": "Indiana St",
+        "margin": -2.7,
+        "last3": 6.0
+    },
+    {
+        "team": "Delaware St",
+        "margin": -2.7,
+        "last3": -3.0
+    },
+    {
+        "team": "SF Austin",
+        "margin": -2.8,
+        "last3": -8.3
+    },
+    {
+        "team": "Holy Cross",
+        "margin": -2.8,
+        "last3": -1.0
+    },
+    {
+        "team": "Washington",
+        "margin": -2.9,
+        "last3": -9.7
+    },
+    {
+        "team": "Grambling",
+        "margin": -2.9,
+        "last3": 2.0
+    },
+    {
+        "team": "Monmouth",
+        "margin": -2.9,
+        "last3": 0.0
+    },
+    {
+        "team": "Texas So",
+        "margin": -2.9,
+        "last3": 2.3
+    },
+    {
+        "team": "South Dakota",
+        "margin": -2.9,
+        "last3": -8.7
+    },
+    {
+        "team": "UMass",
+        "margin": -3.0,
+        "last3": -7.0
+    },
+    {
+        "team": "UMBC",
+        "margin": -3.0,
+        "last3": -6.3
+    },
+    {
+        "team": "Charlotte",
+        "margin": -3.0,
+        "last3": -4.7
+    },
+    {
+        "team": "W Michigan",
+        "margin": -3.0,
+        "last3": -6.7
+    },
+    {
+        "team": "N Kentucky",
+        "margin": -3.1,
+        "last3": 4.7
+    },
+    {
+        "team": "Pepperdine",
+        "margin": -3.1,
+        "last3": -5.3
+    },
+    {
+        "team": "Weber St",
+        "margin": -3.1,
+        "last3": -5.7
+    },
+    {
+        "team": "S Indiana",
+        "margin": -3.1,
+        "last3": -2.0
+    },
+    {
+        "team": "CS Bakersfield",
+        "margin": -3.3,
+        "last3": -5.0
+    },
+    {
+        "team": "UT Arlington",
+        "margin": -3.3,
+        "last3": -10.0
+    },
+    {
+        "team": "Niagara",
+        "margin": -3.3,
+        "last3": -4.7
+    },
+    {
+        "team": "Presbyterian",
+        "margin": -3.3,
+        "last3": -1.0
+    },
+    {
+        "team": "Columbia",
+        "margin": -3.3,
+        "last3": -7.3
+    },
+    {
+        "team": "E Michigan",
+        "margin": -3.4,
+        "last3": 1.7
+    },
+    {
+        "team": "Rider",
+        "margin": -3.4,
+        "last3": -6.7
+    },
+    {
+        "team": "North Dakota",
+        "margin": -3.5,
+        "last3": -4.7
+    },
+    {
+        "team": "Florida Intl",
+        "margin": -3.5,
+        "last3": -10.0
+    },
+    {
+        "team": "Fairfield",
+        "margin": -3.5,
+        "last3": -4.7
+    },
+    {
+        "team": "Louisiana",
+        "margin": -3.6,
+        "last3": -5.0
+    },
+    {
+        "team": "Boston College",
+        "margin": -3.6,
+        "last3": -16.7
+    },
+    {
+        "team": "Colorado",
+        "margin": -3.7,
+        "last3": -8.7
+    },
+    {
+        "team": "IU Indy",
+        "margin": -3.9,
+        "last3": -3.7
+    },
+    {
+        "team": "Denver",
+        "margin": -4.1,
+        "last3": -6.3
+    },
+    {
+        "team": "Tarleton St",
+        "margin": -4.1,
+        "last3": -5.3
+    },
+    {
+        "team": "Southern Miss",
+        "margin": -4.1,
+        "last3": -5.0
+    },
+    {
+        "team": "Miami",
+        "margin": -4.2,
+        "last3": -13.7
+    },
+    {
+        "team": "Le Moyne",
+        "margin": -4.3,
+        "last3": -1.0
+    },
+    {
+        "team": "Lehigh",
+        "margin": -4.4,
+        "last3": 0.0
+    },
+    {
+        "team": "Evansville",
+        "margin": -4.4,
+        "last3": -9.3
+    },
+    {
+        "team": "Bellarmine",
+        "margin": -4.6,
+        "last3": 1.3
+    },
+    {
+        "team": "Austin Peay",
+        "margin": -4.6,
+        "last3": -7.3
+    },
+    {
+        "team": "Green Bay",
+        "margin": -4.7,
+        "last3": -4.0
+    },
+    {
+        "team": "VMI",
+        "margin": -4.7,
+        "last3": 1.0
+    },
+    {
+        "team": "Alabama A&M",
+        "margin": -4.8,
+        "last3": -15.7
+    },
+    {
+        "team": "Alcorn St",
+        "margin": -4.8,
+        "last3": -1.7
+    },
+    {
+        "team": "NJIT",
+        "margin": -4.8,
+        "last3": -5.0
+    },
+    {
+        "team": "W Illinois",
+        "margin": -4.8,
+        "last3": 5.0
+    },
+    {
+        "team": "Oral Roberts",
+        "margin": -4.8,
+        "last3": -3.7
+    },
+    {
+        "team": "Portland",
+        "margin": -4.9,
+        "last3": 3.3
+    },
+    {
+        "team": "Charleston So",
+        "margin": -5.0,
+        "last3": -9.7
+    },
+    {
+        "team": "Morgan St",
+        "margin": -5.1,
+        "last3": 3.0
+    },
+    {
+        "team": "W Georgia",
+        "margin": -5.2,
+        "last3": -4.0
+    },
+    {
+        "team": "Pacific",
+        "margin": -5.2,
+        "last3": -7.0
+    },
+    {
+        "team": "Old Dominion",
+        "margin": -5.3,
+        "last3": -8.7
+    },
+    {
+        "team": "SC Upstate",
+        "margin": -5.3,
+        "last3": -11.0
+    },
+    {
+        "team": "San Diego",
+        "margin": -5.5,
+        "last3": -7.7
+    },
+    {
+        "team": "Utah Tech",
+        "margin": -5.5,
+        "last3": 0.0
+    },
+    {
+        "team": "Long Beach St",
+        "margin": -5.6,
+        "last3": -8.3
+    },
+    {
+        "team": "Stony Brook",
+        "margin": -5.6,
+        "last3": -0.7
+    },
+    {
+        "team": "Florida A&M",
+        "margin": -5.8,
+        "last3": -4.3
+    },
+    {
+        "team": "Prairie View",
+        "margin": -5.8,
+        "last3": -1.7
+    },
+    {
+        "team": "New Hampshire",
+        "margin": -6.0,
+        "last3": -1.3
+    },
+    {
+        "team": "Air Force",
+        "margin": -6.0,
+        "last3": -13.3
+    },
+    {
+        "team": "Penn",
+        "margin": -6.1,
+        "last3": -13.0
+    },
+    {
+        "team": "NC A&T",
+        "margin": -6.1,
+        "last3": -9.0
+    },
+    {
+        "team": "E Texas A&M",
+        "margin": -6.1,
+        "last3": 4.0
+    },
+    {
+        "team": "Seton Hall",
+        "margin": -6.4,
+        "last3": -17.3
+    },
+    {
+        "team": "Detroit Mercy",
+        "margin": -6.6,
+        "last3": -7.0
+    },
+    {
+        "team": "Fresno St",
+        "margin": -6.7,
+        "last3": -6.3
+    },
+    {
+        "team": "UL Monroe",
+        "margin": -6.8,
+        "last3": -9.0
+    },
+    {
+        "team": "S Utah",
+        "margin": -6.8,
+        "last3": -18.7
+    },
+    {
+        "team": "Stetson",
+        "margin": -6.9,
+        "last3": -2.7
+    },
+    {
+        "team": "Canisius",
+        "margin": -7.2,
+        "last3": -14.7
+    },
+    {
+        "team": "Buffalo",
+        "margin": -7.3,
+        "last3": -11.7
+    },
+    {
+        "team": "N Illinois",
+        "margin": -7.4,
+        "last3": -3.0
+    },
+    {
+        "team": "W Carolina",
+        "margin": -7.4,
+        "last3": -7.7
+    },
+    {
+        "team": "Sacramento St",
+        "margin": -7.7,
+        "last3": -4.7
+    },
+    {
+        "team": "C Arkansas",
+        "margin": -7.9,
+        "last3": -12.0
+    },
+    {
+        "team": "AR-Pine Bluff",
+        "margin": -8.2,
+        "last3": -4.3
+    },
+    {
+        "team": "Chicago St",
+        "margin": -8.3,
+        "last3": -4.3
+    },
+    {
+        "team": "CS Fullerton",
+        "margin": -9.1,
+        "last3": -18.0
+    },
+    {
+        "team": "Maryland ES",
+        "margin": -9.4,
+        "last3": -3.0
+    },
+    {
+        "team": "New Orleans",
+        "margin": -9.6,
+        "last3": -6.7
+    },
+    {
+        "team": "The Citadel",
+        "margin": -9.8,
+        "last3": -19.0
+    },
+    {
+        "team": "Coppin St",
+        "margin": -10.9,
+        "last3": -4.0
+    },
+    {
+        "team": "Miss Valley St",
+        "margin": -14.9,
+        "last3": -0.7
+    }
+]

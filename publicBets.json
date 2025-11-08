@@ -1,0 +1,17 @@
+[
+    {
+        "Team1": "Florida",
+        "Team2": "Houston",
+        "Team1Spread": "-1",
+        "Team2Spread": "+1",
+        "Team1SpreadHandle": "73%",
+        "Team1SpreadBets": "69%",
+        "Team2SpreadHandle": "27%",
+        "Team2SpreadBets": "31%",
+        "Total": "141.5",
+        "Team1TotalHandle": "42%",
+        "Team1TotalBets": "53%",
+        "Team2TotalHandle": "58%",
+        "Team2TotalBets": "47%"
+    }
+]

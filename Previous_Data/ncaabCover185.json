@@ -1,0 +1,14 @@
+[
+    {
+        "Team1": "Northwestern",
+        "Team2": "Ohio State",
+        "OriginalTotal": 142.5,
+        "Spread": "-9.5",
+        "AdjTotal": 176.66338510857145,
+        "Difference": 34.16338510857145,
+        "Favorite": "Ohio State",
+        "team1_adjusted_offense": 80.96312223999999,
+        "team2_adjusted_offense": 95.70026286857144,
+        "Cover": "Close game brotha!"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "Team1": "Weber State",
+        "Team2": "Utah Tech",
+        "OriginalTotal": 144.0,
+        "Spread": -3,
+        "AdjTotal": 154.359007008,
+        "Difference": 10.359007007999992,
+        "Favorite": "Weber State",
+        "team1_adjusted_offense": 90.08170704,
+        "team2_adjusted_offense": 64.277299968,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Georgia Southern",
+        "Team2": "Louisiana Tech",
+        "OriginalTotal": 144.5,
+        "Spread": -11.5,
+        "AdjTotal": 149.41185687771429,
+        "Difference": 4.9118568777142855,
+        "Favorite": "Louisiana Tech",
+        "team1_adjusted_offense": 56.72484732342858,
+        "team2_adjusted_offense": 92.68700955428572,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "South Dakota State",
+        "Team2": "Colorado",
+        "OriginalTotal": 143.5,
+        "Spread": -9,
+        "AdjTotal": 138.84643989942856,
+        "Difference": -4.65356010057144,
+        "Favorite": "Colorado",
+        "team1_adjusted_offense": 69.48454677942857,
+        "team2_adjusted_offense": 69.36189311999999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Indiana",
+        "Team2": "Nebraska",
+        "OriginalTotal": 155.0,
+        "Spread": -4.5,
+        "AdjTotal": 139.0428915108,
+        "Difference": -15.95710848920001,
+        "Favorite": "Nebraska",
+        "team1_adjusted_offense": 75.3446751108,
+        "team2_adjusted_offense": 63.6982164,
+        "Cover": "no"
+    }
+]

@@ -1,0 +1,119 @@
+[
+    {
+        "Team1": "Colorado",
+        "Team2": "Florida",
+        "Total": 158.5,
+        "AdjTotal": 178.65714285714287,
+        "team1_offense_b": 78.68,
+        "team2_offense_b": 99.97714285714287,
+        "Difference": 20.157142857142873
+    },
+    {
+        "Team1": "Yale",
+        "Team2": "Auburn",
+        "Total": 140.5,
+        "AdjTotal": 159.38777142857143,
+        "team1_offense_b": 64.86,
+        "team2_offense_b": 94.52777142857143,
+        "Difference": 18.887771428571426
+    },
+    {
+        "Team1": "Western Kentucky",
+        "Team2": "Marquette",
+        "Total": 157.0,
+        "AdjTotal": 175.55200000000002,
+        "team1_offense_b": 88.25142857142858,
+        "team2_offense_b": 87.30057142857143,
+        "Difference": 18.55200000000002
+    },
+    {
+        "Team1": "Charleston",
+        "Team2": "Alabama",
+        "Total": 173.0,
+        "AdjTotal": 188.8503428571429,
+        "team1_offense_b": 80.70840000000001,
+        "team2_offense_b": 108.14194285714287,
+        "Difference": 15.850342857142891
+    },
+    {
+        "Team1": "Longwood",
+        "Team2": "Houston",
+        "Total": 128.0,
+        "AdjTotal": 140.73188571428574,
+        "team1_offense_b": 76.16365714285715,
+        "team2_offense_b": 64.56822857142858,
+        "Difference": 12.731885714285738
+    },
+    {
+        "Team1": "James Madison",
+        "Team2": "Wisconsin",
+        "Total": 145.0,
+        "AdjTotal": 156.92000000000002,
+        "team1_offense_b": 83.87931428571429,
+        "team2_offense_b": 73.04068571428571,
+        "Difference": 11.920000000000016
+    },
+    {
+        "Team1": "TCU",
+        "Team2": "Utah State",
+        "Total": 151.0,
+        "AdjTotal": 161.13314285714284,
+        "team1_offense_b": 83.46742857142857,
+        "team2_offense_b": 77.66571428571429,
+        "Difference": 10.133142857142843
+    },
+    {
+        "Team1": "Northwestern",
+        "Team2": "Florida Atlantic",
+        "Total": 142.5,
+        "AdjTotal": 149.84291428571427,
+        "team1_offense_b": 61.647885714285714,
+        "team2_offense_b": 88.19502857142857,
+        "Difference": 7.342914285714272
+    },
+    {
+        "Team1": "New Mexico",
+        "Team2": "Clemson",
+        "Total": 152.0,
+        "AdjTotal": 158.1233142857143,
+        "team1_offense_b": 88.47668571428574,
+        "team2_offense_b": 69.64662857142856,
+        "Difference": 6.123314285714287
+    },
+    {
+        "Team1": "UAB",
+        "Team2": "San Diego State",
+        "Total": 139.5,
+        "AdjTotal": 145.548,
+        "team1_offense_b": 84.39428571428572,
+        "team2_offense_b": 61.15371428571427,
+        "Difference": 6.048000000000002
+    },
+    {
+        "Team1": "Grand Canyon",
+        "Team2": "Saint Mary's",
+        "Total": 131.5,
+        "AdjTotal": 137.4085714285714,
+        "team1_offense_b": 69.57565714285714,
+        "team2_offense_b": 67.83291428571428,
+        "Difference": 5.908571428571406
+    },
+    {
+        "Team1": "Colgate",
+        "Team2": "Baylor",
+        "Total": 138.0,
+        "AdjTotal": 140.0478857142857,
+        "team1_offense_b": 62.32868571428572,
+        "team2_offense_b": 77.7192,
+        "Difference": 2.0478857142857123
+    },
+    {
+        "Team1": "Vermont",
+        "Team2": "Duke",
+        "Total": 132.0,
+        "AdjTotal": 133.20571428571427,
+        "team1_offense_b": 61.7872,
+        "team2_offense_b": 71.41851428571427,
+        "Difference": 1.205714285714265
+    }
+]

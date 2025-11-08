@@ -1,0 +1,86 @@
+[
+    {
+        "Team1": "Illinois",
+        "Team2": "Northwestern",
+        "OriginalTotal": 143.0,
+        "Spread": -3.5,
+        "AdjTotal": 148.72402834285714,
+        "Difference": 5.724028342857139,
+        "Favorite": "Illinois",
+        "team1_adjusted_offense": 79.45977490285713,
+        "team2_adjusted_offense": 69.26425344,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Brown",
+        "Team2": "Bryant",
+        "OriginalTotal": 152.0,
+        "Spread": -6,
+        "AdjTotal": 153.2811686146286,
+        "Difference": 1.2811686146285979,
+        "Favorite": "Bryant",
+        "team1_adjusted_offense": 82.90289982857145,
+        "team2_adjusted_offense": 70.37826878605715,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Georgetown",
+        "Team2": "West Virginia",
+        "OriginalTotal": 143.5,
+        "Spread": -8,
+        "AdjTotal": 139.26057492342858,
+        "Difference": -4.239425076571422,
+        "Favorite": "West Virginia",
+        "team1_adjusted_offense": 61.836284489142855,
+        "team2_adjusted_offense": 77.42429043428572,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Iona",
+        "Team2": "Sacred Heart",
+        "OriginalTotal": 143.0,
+        "Spread": -1,
+        "AdjTotal": 135.60321894308572,
+        "Difference": -7.3967810569142785,
+        "Favorite": "Sacred Heart",
+        "team1_adjusted_offense": 68.52313371428573,
+        "team2_adjusted_offense": 67.08008522879999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Saint Mary's",
+        "Team2": "Marist",
+        "OriginalTotal": 135.0,
+        "Spread": -6,
+        "AdjTotal": 122.761479904,
+        "Difference": -12.238520096000002,
+        "Favorite": "Marist",
+        "team1_adjusted_offense": 74.0745544,
+        "team2_adjusted_offense": 48.686925503999994,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Siena",
+        "Team2": "Niagara",
+        "OriginalTotal": 127.5,
+        "Spread": -2,
+        "AdjTotal": 114.7807013942857,
+        "Difference": -12.7192986057143,
+        "Favorite": "Niagara",
+        "team1_adjusted_offense": 57.51246367999999,
+        "team2_adjusted_offense": 57.26823771428571,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "North Texas",
+        "Team2": "High Point",
+        "OriginalTotal": 129.0,
+        "Spread": -1.5,
+        "AdjTotal": 115.47532109514285,
+        "Difference": -13.524678904857154,
+        "Favorite": "North Texas",
+        "team1_adjusted_offense": 62.64441828919999,
+        "team2_adjusted_offense": 52.830902805942856,
+        "Cover": "Close game brotha!"
+    }
+]

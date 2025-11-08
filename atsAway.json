@@ -1,0 +1,1822 @@
+[
+    {
+        "Team": "Louisville",
+        "Record": "9-2-0",
+        "atsAway": 81.81818181818183
+    },
+    {
+        "Team": "Liberty",
+        "Record": "9-2-0",
+        "atsAway": 81.81818181818183
+    },
+    {
+        "Team": "Duke",
+        "Record": "9-2-0",
+        "atsAway": 81.81818181818183
+    },
+    {
+        "Team": "C Connecticut",
+        "Record": "12-3-0",
+        "atsAway": 80.0
+    },
+    {
+        "Team": "Lamar",
+        "Record": "12-3-1",
+        "atsAway": 80.0
+    },
+    {
+        "Team": "Bucknell",
+        "Record": "12-3-1",
+        "atsAway": 80.0
+    },
+    {
+        "Team": "Robert Morris",
+        "Record": "11-3-0",
+        "atsAway": 78.57142857142857
+    },
+    {
+        "Team": "Nicholls",
+        "Record": "11-3-2",
+        "atsAway": 78.57142857142857
+    },
+    {
+        "Team": "UCSD",
+        "Record": "11-3-0",
+        "atsAway": 78.57142857142857
+    },
+    {
+        "Team": "Michigan St",
+        "Record": "7-2-1",
+        "atsAway": 77.77777777777779
+    },
+    {
+        "Team": "California",
+        "Record": "10-3-0",
+        "atsAway": 76.92307692307693
+    },
+    {
+        "Team": "Arkansas St",
+        "Record": "10-3-1",
+        "atsAway": 76.92307692307693
+    },
+    {
+        "Team": "Chattanooga",
+        "Record": "13-4-0",
+        "atsAway": 76.47058823529412
+    },
+    {
+        "Team": "SE Louisiana",
+        "Record": "12-4-1",
+        "atsAway": 75.0
+    },
+    {
+        "Team": "Creighton",
+        "Record": "9-3-0",
+        "atsAway": 75.0
+    },
+    {
+        "Team": "Jacksonville St",
+        "Record": "12-4-0",
+        "atsAway": 75.0
+    },
+    {
+        "Team": "Omaha",
+        "Record": "12-4-0",
+        "atsAway": 75.0
+    },
+    {
+        "Team": "St John's",
+        "Record": "6-2-2",
+        "atsAway": 75.0
+    },
+    {
+        "Team": "Middle Tenn",
+        "Record": "9-3-1",
+        "atsAway": 75.0
+    },
+    {
+        "Team": "VMI",
+        "Record": "11-4-0",
+        "atsAway": 73.33333333333333
+    },
+    {
+        "Team": "UMass",
+        "Record": "8-3-0",
+        "atsAway": 72.72727272727273
+    },
+    {
+        "Team": "Wisconsin",
+        "Record": "8-3-0",
+        "atsAway": 72.72727272727273
+    },
+    {
+        "Team": "UC Irvine",
+        "Record": "12-5-0",
+        "atsAway": 70.58823529411765
+    },
+    {
+        "Team": "Florida A&M",
+        "Record": "12-5-0",
+        "atsAway": 70.58823529411765
+    },
+    {
+        "Team": "Texas Tech",
+        "Record": "7-3-0",
+        "atsAway": 70.0
+    },
+    {
+        "Team": "Saint Mary's",
+        "Record": "7-3-0",
+        "atsAway": 70.0
+    },
+    {
+        "Team": "Houston",
+        "Record": "7-3-0",
+        "atsAway": 70.0
+    },
+    {
+        "Team": "Kennesaw St",
+        "Record": "9-4-0",
+        "atsAway": 69.23076923076923
+    },
+    {
+        "Team": "Illinois Chicago",
+        "Record": "9-4-0",
+        "atsAway": 69.23076923076923
+    },
+    {
+        "Team": "Cornell",
+        "Record": "9-4-0",
+        "atsAway": 69.23076923076923
+    },
+    {
+        "Team": "Norfolk St",
+        "Record": "11-5-1",
+        "atsAway": 68.75
+    },
+    {
+        "Team": "F Dickinson",
+        "Record": "13-6-0",
+        "atsAway": 68.42105263157895
+    },
+    {
+        "Team": "Manhattan",
+        "Record": "10-5-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Clemson",
+        "Record": "8-4-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Troy",
+        "Record": "10-5-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Alabama",
+        "Record": "8-4-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Navy",
+        "Record": "12-6-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Denver",
+        "Record": "10-5-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Loyola Chi",
+        "Record": "8-4-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "LIU",
+        "Record": "10-5-1",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Idaho St",
+        "Record": "10-5-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Portland",
+        "Record": "8-4-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "Illinois St",
+        "Record": "8-4-0",
+        "atsAway": 66.66666666666666
+    },
+    {
+        "Team": "NW State",
+        "Record": "11-6-0",
+        "atsAway": 64.70588235294117
+    },
+    {
+        "Team": "Lafayette",
+        "Record": "11-6-0",
+        "atsAway": 64.70588235294117
+    },
+    {
+        "Team": "Mt St Mary's",
+        "Record": "11-6-0",
+        "atsAway": 64.70588235294117
+    },
+    {
+        "Team": "Siena",
+        "Record": "9-5-0",
+        "atsAway": 64.28571428571429
+    },
+    {
+        "Team": "S Alabama",
+        "Record": "9-5-0",
+        "atsAway": 64.28571428571429
+    },
+    {
+        "Team": "New Mexico St",
+        "Record": "9-5-0",
+        "atsAway": 64.28571428571429
+    },
+    {
+        "Team": "N Dakota St",
+        "Record": "9-5-0",
+        "atsAway": 64.28571428571429
+    },
+    {
+        "Team": "NC Greensboro",
+        "Record": "9-5-0",
+        "atsAway": 64.28571428571429
+    },
+    {
+        "Team": "Iona",
+        "Record": "9-5-0",
+        "atsAway": 64.28571428571429
+    },
+    {
+        "Team": "Dartmouth",
+        "Record": "9-5-0",
+        "atsAway": 64.28571428571429
+    },
+    {
+        "Team": "Drexel",
+        "Record": "9-5-0",
+        "atsAway": 64.28571428571429
+    },
+    {
+        "Team": "Davidson",
+        "Record": "7-4-0",
+        "atsAway": 63.63636363636363
+    },
+    {
+        "Team": "N Texas",
+        "Record": "7-4-2",
+        "atsAway": 63.63636363636363
+    },
+    {
+        "Team": "Louisiana",
+        "Record": "7-4-0",
+        "atsAway": 63.63636363636363
+    },
+    {
+        "Team": "Arizona St",
+        "Record": "7-4-0",
+        "atsAway": 63.63636363636363
+    },
+    {
+        "Team": "Iowa St",
+        "Record": "7-4-0",
+        "atsAway": 63.63636363636363
+    },
+    {
+        "Team": "Santa Clara",
+        "Record": "7-4-0",
+        "atsAway": 63.63636363636363
+    },
+    {
+        "Team": "San Jose St",
+        "Record": "7-4-1",
+        "atsAway": 63.63636363636363
+    },
+    {
+        "Team": "IU Indy",
+        "Record": "10-6-0",
+        "atsAway": 62.5
+    },
+    {
+        "Team": "Hou Christian",
+        "Record": "10-6-0",
+        "atsAway": 62.5
+    },
+    {
+        "Team": "Saint Peter's",
+        "Record": "10-6-0",
+        "atsAway": 62.5
+    },
+    {
+        "Team": "Merrimack",
+        "Record": "10-6-1",
+        "atsAway": 62.5
+    },
+    {
+        "Team": "Little Rock",
+        "Record": "10-6-0",
+        "atsAway": 62.5
+    },
+    {
+        "Team": "Winthrop",
+        "Record": "8-5-0",
+        "atsAway": 61.53846153846154
+    },
+    {
+        "Team": "NC Wilmington",
+        "Record": "8-5-0",
+        "atsAway": 61.53846153846154
+    },
+    {
+        "Team": "Belmont",
+        "Record": "8-5-0",
+        "atsAway": 61.53846153846154
+    },
+    {
+        "Team": "Queens",
+        "Record": "11-7-0",
+        "atsAway": 61.111111111111114
+    },
+    {
+        "Team": "Kent St",
+        "Record": "9-6-1",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Long Beach St",
+        "Record": "9-6-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Virginia Tech",
+        "Record": "6-4-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Stony Brook",
+        "Record": "9-6-1",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Toledo",
+        "Record": "9-6-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Florida",
+        "Record": "6-4-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "UTSA",
+        "Record": "9-6-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "UMBC",
+        "Record": "9-6-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "W Michigan",
+        "Record": "9-6-1",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "SE Missouri St",
+        "Record": "9-6-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Youngstown St",
+        "Record": "9-6-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Syracuse",
+        "Record": "6-4-1",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Drake",
+        "Record": "6-4-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "Minnesota",
+        "Record": "6-4-0",
+        "atsAway": 60.0
+    },
+    {
+        "Team": "UC Davis",
+        "Record": "10-7-0",
+        "atsAway": 58.82352941176471
+    },
+    {
+        "Team": "NJIT",
+        "Record": "10-7-0",
+        "atsAway": 58.82352941176471
+    },
+    {
+        "Team": "Binghamton",
+        "Record": "10-7-0",
+        "atsAway": 58.82352941176471
+    },
+    {
+        "Team": "E Texas A&M",
+        "Record": "10-7-0",
+        "atsAway": 58.82352941176471
+    },
+    {
+        "Team": "Holy Cross",
+        "Record": "10-7-0",
+        "atsAway": 58.82352941176471
+    },
+    {
+        "Team": "Campbell",
+        "Record": "10-7-0",
+        "atsAway": 58.82352941176471
+    },
+    {
+        "Team": "NC A&T",
+        "Record": "10-7-0",
+        "atsAway": 58.82352941176471
+    },
+    {
+        "Team": "Georgetown",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Charleston",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Missouri St",
+        "Record": "7-5-1",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "San Diego",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Bradley",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Nebraska",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Kansas St",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Yale",
+        "Record": "7-5-1",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Wichita St",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Rice",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "S Illinois",
+        "Record": "7-5-0",
+        "atsAway": 58.333333333333336
+    },
+    {
+        "Team": "Alcorn St",
+        "Record": "11-8-2",
+        "atsAway": 57.89473684210527
+    },
+    {
+        "Team": "St Francis PA",
+        "Record": "11-8-0",
+        "atsAway": 57.89473684210527
+    },
+    {
+        "Team": "Stetson",
+        "Record": "8-6-0",
+        "atsAway": 57.14285714285714
+    },
+    {
+        "Team": "S Indiana",
+        "Record": "8-6-1",
+        "atsAway": 57.14285714285714
+    },
+    {
+        "Team": "Towson",
+        "Record": "8-6-0",
+        "atsAway": 57.14285714285714
+    },
+    {
+        "Team": "Tennessee St",
+        "Record": "8-6-0",
+        "atsAway": 57.14285714285714
+    },
+    {
+        "Team": "Cleveland St",
+        "Record": "8-6-0",
+        "atsAway": 57.14285714285714
+    },
+    {
+        "Team": "Furman",
+        "Record": "8-6-1",
+        "atsAway": 57.14285714285714
+    },
+    {
+        "Team": "Incarnate Word",
+        "Record": "8-6-0",
+        "atsAway": 57.14285714285714
+    },
+    {
+        "Team": "Sacramento St",
+        "Record": "8-6-1",
+        "atsAway": 57.14285714285714
+    },
+    {
+        "Team": "Buffalo",
+        "Record": "9-7-0",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "S Carolina St",
+        "Record": "9-7-1",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "Purdue FW",
+        "Record": "9-7-0",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "C Arkansas",
+        "Record": "9-7-1",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "Morehead St",
+        "Record": "9-7-0",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "UT Martin",
+        "Record": "9-7-1",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "Presbyterian",
+        "Record": "9-7-0",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "FGCU",
+        "Record": "9-7-0",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "Wofford",
+        "Record": "9-7-0",
+        "atsAway": 56.25
+    },
+    {
+        "Team": "Rider",
+        "Record": "10-8-1",
+        "atsAway": 55.55555555555556
+    },
+    {
+        "Team": "Bethune",
+        "Record": "10-8-1",
+        "atsAway": 55.55555555555556
+    },
+    {
+        "Team": "New Orleans",
+        "Record": "10-8-0",
+        "atsAway": 55.55555555555556
+    },
+    {
+        "Team": "Gonzaga",
+        "Record": "5-4-0",
+        "atsAway": 55.55555555555556
+    },
+    {
+        "Team": "E Carolina",
+        "Record": "5-4-1",
+        "atsAway": 55.55555555555556
+    },
+    {
+        "Team": "San Francisco",
+        "Record": "5-4-1",
+        "atsAway": 55.55555555555556
+    },
+    {
+        "Team": "UC Riverside",
+        "Record": "10-8-0",
+        "atsAway": 55.55555555555556
+    },
+    {
+        "Team": "BYU",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Louisiana Tech",
+        "Record": "6-5-1",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Arizona",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "UConn",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Penn St",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Dayton",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Colorado St",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "SMU",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Purdue",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "UTEP",
+        "Record": "6-5-1",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "N Iowa",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Tulsa",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Northwestern",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "West Virginia",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Providence",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "Mississippi St",
+        "Record": "6-5-0",
+        "atsAway": 54.54545454545454
+    },
+    {
+        "Team": "UAB",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "Oklahoma St",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "Hampton",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "Montana",
+        "Record": "7-6-2",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "Bowling Green",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "Ball St",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "Charlotte",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "W Kentucky",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "St Bonaventure",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "Indiana St",
+        "Record": "7-6-0",
+        "atsAway": 53.84615384615385
+    },
+    {
+        "Team": "Lipscomb",
+        "Record": "8-7-1",
+        "atsAway": 53.333333333333336
+    },
+    {
+        "Team": "N Arizona",
+        "Record": "8-7-0",
+        "atsAway": 53.333333333333336
+    },
+    {
+        "Team": "Tenn Tech",
+        "Record": "8-7-0",
+        "atsAway": 53.333333333333336
+    },
+    {
+        "Team": "Pacific",
+        "Record": "8-7-0",
+        "atsAway": 53.333333333333336
+    },
+    {
+        "Team": "Radford",
+        "Record": "8-7-1",
+        "atsAway": 53.333333333333336
+    },
+    {
+        "Team": "N Colorado",
+        "Record": "8-7-1",
+        "atsAway": 53.333333333333336
+    },
+    {
+        "Team": "Elon",
+        "Record": "8-7-0",
+        "atsAway": 53.333333333333336
+    },
+    {
+        "Team": "Portland St",
+        "Record": "8-7-0",
+        "atsAway": 53.333333333333336
+    },
+    {
+        "Team": "Loyola MD",
+        "Record": "9-8-0",
+        "atsAway": 52.94117647058824
+    },
+    {
+        "Team": "N Florida",
+        "Record": "9-8-0",
+        "atsAway": 52.94117647058824
+    },
+    {
+        "Team": "Charleston So",
+        "Record": "9-8-0",
+        "atsAway": 52.94117647058824
+    },
+    {
+        "Team": "Monmouth",
+        "Record": "9-8-1",
+        "atsAway": 52.94117647058824
+    },
+    {
+        "Team": "Mercyhurst",
+        "Record": "9-8-1",
+        "atsAway": 52.94117647058824
+    },
+    {
+        "Team": "Jackson St",
+        "Record": "11-10-0",
+        "atsAway": 52.38095238095239
+    },
+    {
+        "Team": "High Point",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Auburn",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Cal Baptist",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "E Kentucky",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Missouri",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Texas A&M-CC",
+        "Record": "7-7-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Cincinnati",
+        "Record": "6-6-1",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Saint Joseph's",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Marist",
+        "Record": "7-7-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Texas",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "The Citadel",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Xavier",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "McNeese",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Coastal Car",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Indiana",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "UCLA",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Green Bay",
+        "Record": "8-8-2",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Wyoming",
+        "Record": "6-6-1",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Fordham",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Chicago St",
+        "Record": "10-10-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "North Dakota",
+        "Record": "7-7-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Old Dominion",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "VCU",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Albany",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Wake Forest",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Georgia St",
+        "Record": "7-7-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Cal Poly",
+        "Record": "9-9-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Duquesne",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "C Michigan",
+        "Record": "7-7-1",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Gardner-Webb",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "N Illinois",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Butler",
+        "Record": "5-5-1",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "UNLV",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "UT Rio Grande",
+        "Record": "6-6-1",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "E Illinois",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Murray St",
+        "Record": "6-6-1",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Jacksonville",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Delaware St",
+        "Record": "7-7-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Memphis",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Utah St",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Sacred Heart",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Valparaiso",
+        "Record": "6-6-1",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Michigan",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "UT Arlington",
+        "Record": "7-7-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Temple",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Georgia So",
+        "Record": "7-7-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "SIU Edward",
+        "Record": "7-7-1",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "SC Upstate",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Grambling",
+        "Record": "8-8-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Akron",
+        "Record": "6-6-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "UCF",
+        "Record": "5-5-0",
+        "atsAway": 50.0
+    },
+    {
+        "Team": "Prairie View",
+        "Record": "10-11-0",
+        "atsAway": 47.61904761904761
+    },
+    {
+        "Team": "Southern",
+        "Record": "9-10-0",
+        "atsAway": 47.368421052631575
+    },
+    {
+        "Team": "CS Northridge",
+        "Record": "8-9-0",
+        "atsAway": 47.05882352941176
+    },
+    {
+        "Team": "Oakland",
+        "Record": "8-9-0",
+        "atsAway": 47.05882352941176
+    },
+    {
+        "Team": "Detroit Mercy",
+        "Record": "8-9-0",
+        "atsAway": 47.05882352941176
+    },
+    {
+        "Team": "Morgan St",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Evansville",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Northeastern",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "American",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Weber St",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "NC Asheville",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "South Dakota",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Air Force",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Idaho",
+        "Record": "7-8-1",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "S Utah",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Alabama St",
+        "Record": "7-8-1",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "E Michigan",
+        "Record": "7-8-1",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Harvard",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Vermont",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "St Thomas",
+        "Record": "7-8-0",
+        "atsAway": 46.666666666666664
+    },
+    {
+        "Team": "Penn",
+        "Record": "6-7-0",
+        "atsAway": 46.15384615384615
+    },
+    {
+        "Team": "Miami OH",
+        "Record": "6-7-0",
+        "atsAway": 46.15384615384615
+    },
+    {
+        "Team": "Texas St",
+        "Record": "6-7-1",
+        "atsAway": 46.15384615384615
+    },
+    {
+        "Team": "George Mason",
+        "Record": "6-7-0",
+        "atsAway": 46.15384615384615
+    },
+    {
+        "Team": "Brown",
+        "Record": "6-7-0",
+        "atsAway": 46.15384615384615
+    },
+    {
+        "Team": "Florida Intl",
+        "Record": "6-7-1",
+        "atsAway": 46.15384615384615
+    },
+    {
+        "Team": "Hofstra",
+        "Record": "6-7-1",
+        "atsAway": 46.15384615384615
+    },
+    {
+        "Team": "G Washington",
+        "Record": "5-6-0",
+        "atsAway": 45.45454545454545
+    },
+    {
+        "Team": "Tennessee",
+        "Record": "5-6-0",
+        "atsAway": 45.45454545454545
+    },
+    {
+        "Team": "Boise St",
+        "Record": "5-6-0",
+        "atsAway": 45.45454545454545
+    },
+    {
+        "Team": "New Mexico",
+        "Record": "5-6-0",
+        "atsAway": 45.45454545454545
+    },
+    {
+        "Team": "Mississippi",
+        "Record": "5-6-0",
+        "atsAway": 45.45454545454545
+    },
+    {
+        "Team": "Virginia",
+        "Record": "5-6-0",
+        "atsAway": 45.45454545454545
+    },
+    {
+        "Team": "Washington",
+        "Record": "5-6-0",
+        "atsAway": 45.45454545454545
+    },
+    {
+        "Team": "Maryland ES",
+        "Record": "8-10-0",
+        "atsAway": 44.44444444444444
+    },
+    {
+        "Team": "Texas A&M",
+        "Record": "4-5-1",
+        "atsAway": 44.44444444444444
+    },
+    {
+        "Team": "Oklahoma",
+        "Record": "4-5-0",
+        "atsAway": 44.44444444444444
+    },
+    {
+        "Team": "Coppin St",
+        "Record": "8-10-0",
+        "atsAway": 44.44444444444444
+    },
+    {
+        "Team": "Niagara",
+        "Record": "7-9-0",
+        "atsAway": 43.75
+    },
+    {
+        "Team": "Mercer",
+        "Record": "7-9-0",
+        "atsAway": 43.75
+    },
+    {
+        "Team": "Delaware",
+        "Record": "6-8-0",
+        "atsAway": 42.857142857142854
+    },
+    {
+        "Team": "UMass Lowell",
+        "Record": "6-8-0",
+        "atsAway": 42.857142857142854
+    },
+    {
+        "Team": "Kansas City",
+        "Record": "6-8-0",
+        "atsAway": 42.857142857142854
+    },
+    {
+        "Team": "Southern Miss",
+        "Record": "6-8-0",
+        "atsAway": 42.857142857142854
+    },
+    {
+        "Team": "W Carolina",
+        "Record": "6-8-1",
+        "atsAway": 42.857142857142854
+    },
+    {
+        "Team": "E Tennessee St",
+        "Record": "6-8-1",
+        "atsAway": 42.857142857142854
+    },
+    {
+        "Team": "Maine",
+        "Record": "8-11-0",
+        "atsAway": 42.10526315789473
+    },
+    {
+        "Team": "Marshall",
+        "Record": "5-7-2",
+        "atsAway": 41.66666666666667
+    },
+    {
+        "Team": "Longwood",
+        "Record": "5-7-0",
+        "atsAway": 41.66666666666667
+    },
+    {
+        "Team": "Notre Dame",
+        "Record": "5-7-0",
+        "atsAway": 41.66666666666667
+    },
+    {
+        "Team": "DePaul",
+        "Record": "5-7-0",
+        "atsAway": 41.66666666666667
+    },
+    {
+        "Team": "S Florida",
+        "Record": "5-7-0",
+        "atsAway": 41.66666666666667
+    },
+    {
+        "Team": "Kansas",
+        "Record": "5-7-0",
+        "atsAway": 41.66666666666667
+    },
+    {
+        "Team": "Bryant",
+        "Record": "7-10-0",
+        "atsAway": 41.17647058823529
+    },
+    {
+        "Team": "Lehigh",
+        "Record": "7-10-0",
+        "atsAway": 41.17647058823529
+    },
+    {
+        "Team": "Canisius",
+        "Record": "7-10-0",
+        "atsAway": 41.17647058823529
+    },
+    {
+        "Team": "N Alabama",
+        "Record": "7-10-0",
+        "atsAway": 41.17647058823529
+    },
+    {
+        "Team": "Colgate",
+        "Record": "7-10-0",
+        "atsAway": 41.17647058823529
+    },
+    {
+        "Team": "Utah Valley",
+        "Record": "7-10-0",
+        "atsAway": 41.17647058823529
+    },
+    {
+        "Team": "W Georgia",
+        "Record": "7-10-0",
+        "atsAway": 41.17647058823529
+    },
+    {
+        "Team": "Hawai'i",
+        "Record": "4-6-1",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Illinois",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Vanderbilt",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Oregon St",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Georgia",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Miami",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Tulane",
+        "Record": "4-6-1",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Seattle",
+        "Record": "6-9-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Milwaukee",
+        "Record": "6-9-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Maryland",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Oregon",
+        "Record": "4-6-1",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "USC",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Arkansas",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "SF Austin",
+        "Record": "6-9-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Colorado",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Army",
+        "Record": "6-9-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Abl Christian",
+        "Record": "6-9-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Fresno St",
+        "Record": "6-9-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Kentucky",
+        "Record": "4-6-0",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Rutgers",
+        "Record": "4-6-1",
+        "atsAway": 40.0
+    },
+    {
+        "Team": "Texas So",
+        "Record": "7-11-0",
+        "atsAway": 38.88888888888889
+    },
+    {
+        "Team": "UCSB",
+        "Record": "5-8-1",
+        "atsAway": 38.46153846153847
+    },
+    {
+        "Team": "Marquette",
+        "Record": "5-8-0",
+        "atsAway": 38.46153846153847
+    },
+    {
+        "Team": "Florida Atlantic",
+        "Record": "5-8-0",
+        "atsAway": 38.46153846153847
+    },
+    {
+        "Team": "App State",
+        "Record": "5-8-0",
+        "atsAway": 38.46153846153847
+    },
+    {
+        "Team": "Samford",
+        "Record": "6-10-0",
+        "atsAway": 37.5
+    },
+    {
+        "Team": "Sam Houston",
+        "Record": "6-10-0",
+        "atsAway": 37.5
+    },
+    {
+        "Team": "Utah Tech",
+        "Record": "6-10-0",
+        "atsAway": 37.5
+    },
+    {
+        "Team": "Wagner",
+        "Record": "6-10-0",
+        "atsAway": 37.5
+    },
+    {
+        "Team": "Bellarmine",
+        "Record": "6-10-0",
+        "atsAway": 37.5
+    },
+    {
+        "Team": "AR-Pine Bluff",
+        "Record": "7-12-0",
+        "atsAway": 36.84210526315789
+    },
+    {
+        "Team": "Seton Hall",
+        "Record": "4-7-0",
+        "atsAway": 36.36363636363637
+    },
+    {
+        "Team": "Loyola Mymt",
+        "Record": "4-7-0",
+        "atsAway": 36.36363636363637
+    },
+    {
+        "Team": "Ohio St",
+        "Record": "4-7-0",
+        "atsAway": 36.36363636363637
+    },
+    {
+        "Team": "Georgia Tech",
+        "Record": "4-7-0",
+        "atsAway": 36.36363636363637
+    },
+    {
+        "Team": "Washington St",
+        "Record": "4-7-0",
+        "atsAway": 36.36363636363637
+    },
+    {
+        "Team": "Florida St",
+        "Record": "4-7-0",
+        "atsAway": 36.36363636363637
+    },
+    {
+        "Team": "North Carolina",
+        "Record": "4-7-1",
+        "atsAway": 36.36363636363637
+    },
+    {
+        "Team": "UL Monroe",
+        "Record": "5-9-0",
+        "atsAway": 35.714285714285715
+    },
+    {
+        "Team": "Fairfield",
+        "Record": "5-9-1",
+        "atsAway": 35.714285714285715
+    },
+    {
+        "Team": "Howard",
+        "Record": "5-9-0",
+        "atsAway": 35.714285714285715
+    },
+    {
+        "Team": "NC Central",
+        "Record": "5-9-0",
+        "atsAway": 35.714285714285715
+    },
+    {
+        "Team": "Austin Peay",
+        "Record": "6-11-0",
+        "atsAway": 35.294117647058826
+    },
+    {
+        "Team": "Stonehill",
+        "Record": "5-10-1",
+        "atsAway": 33.33333333333333
+    },
+    {
+        "Team": "Pepperdine",
+        "Record": "4-8-1",
+        "atsAway": 33.33333333333333
+    },
+    {
+        "Team": "W Illinois",
+        "Record": "5-10-0",
+        "atsAway": 33.33333333333333
+    },
+    {
+        "Team": "LSU",
+        "Record": "3-6-1",
+        "atsAway": 33.33333333333333
+    },
+    {
+        "Team": "Tarleton St",
+        "Record": "5-10-0",
+        "atsAway": 33.33333333333333
+    },
+    {
+        "Team": "Richmond",
+        "Record": "4-9-0",
+        "atsAway": 30.76923076923077
+    },
+    {
+        "Team": "Saint Louis",
+        "Record": "4-9-0",
+        "atsAway": 30.76923076923077
+    },
+    {
+        "Team": "Boston College",
+        "Record": "3-7-0",
+        "atsAway": 30.0
+    },
+    {
+        "Team": "San Diego St",
+        "Record": "3-7-0",
+        "atsAway": 30.0
+    },
+    {
+        "Team": "Iowa",
+        "Record": "3-7-0",
+        "atsAway": 30.0
+    },
+    {
+        "Team": "Miss Valley St",
+        "Record": "6-14-0",
+        "atsAway": 30.0
+    },
+    {
+        "Team": "Quinnipiac",
+        "Record": "5-12-0",
+        "atsAway": 29.411764705882355
+    },
+    {
+        "Team": "New Hampshire",
+        "Record": "5-12-0",
+        "atsAway": 29.411764705882355
+    },
+    {
+        "Team": "Montana St",
+        "Record": "5-12-0",
+        "atsAway": 29.411764705882355
+    },
+    {
+        "Team": "William & Mary",
+        "Record": "4-10-0",
+        "atsAway": 28.57142857142857
+    },
+    {
+        "Team": "Boston U",
+        "Record": "4-10-1",
+        "atsAway": 28.57142857142857
+    },
+    {
+        "Team": "Le Moyne",
+        "Record": "5-13-0",
+        "atsAway": 27.77777777777778
+    },
+    {
+        "Team": "Nevada",
+        "Record": "3-8-0",
+        "atsAway": 27.27272727272727
+    },
+    {
+        "Team": "Villanova",
+        "Record": "3-8-0",
+        "atsAway": 27.27272727272727
+    },
+    {
+        "Team": "TCU",
+        "Record": "3-8-0",
+        "atsAway": 27.27272727272727
+    },
+    {
+        "Team": "Stanford",
+        "Record": "3-8-0",
+        "atsAway": 27.27272727272727
+    },
+    {
+        "Team": "South Carolina",
+        "Record": "3-8-0",
+        "atsAway": 27.27272727272727
+    },
+    {
+        "Team": "Oral Roberts",
+        "Record": "4-11-0",
+        "atsAway": 26.666666666666668
+    },
+    {
+        "Team": "N Kentucky",
+        "Record": "4-11-0",
+        "atsAway": 26.666666666666668
+    },
+    {
+        "Team": "Lindenwood",
+        "Record": "4-11-0",
+        "atsAway": 26.666666666666668
+    },
+    {
+        "Team": "La Salle",
+        "Record": "3-9-0",
+        "atsAway": 25.0
+    },
+    {
+        "Team": "Pittsburgh",
+        "Record": "3-9-0",
+        "atsAway": 25.0
+    },
+    {
+        "Team": "S Dakota St",
+        "Record": "3-9-0",
+        "atsAway": 25.0
+    },
+    {
+        "Team": "E Washington",
+        "Record": "4-12-0",
+        "atsAway": 25.0
+    },
+    {
+        "Team": "CS Fullerton",
+        "Record": "4-13-0",
+        "atsAway": 23.52941176470588
+    },
+    {
+        "Team": "Ohio",
+        "Record": "3-10-0",
+        "atsAway": 23.076923076923077
+    },
+    {
+        "Team": "Grand Canyon",
+        "Record": "2-7-0",
+        "atsAway": 22.22222222222222
+    },
+    {
+        "Team": "Wright St",
+        "Record": "3-11-1",
+        "atsAway": 21.428571428571427
+    },
+    {
+        "Team": "CS Bakersfield",
+        "Record": "3-11-1",
+        "atsAway": 21.428571428571427
+    },
+    {
+        "Team": "Rhode Island",
+        "Record": "2-8-0",
+        "atsAway": 20.0
+    },
+    {
+        "Team": "Utah",
+        "Record": "2-8-0",
+        "atsAway": 20.0
+    },
+    {
+        "Team": "Princeton",
+        "Record": "2-8-1",
+        "atsAway": 20.0
+    },
+    {
+        "Team": "NC State",
+        "Record": "2-9-0",
+        "atsAway": 18.181818181818183
+    },
+    {
+        "Team": "Columbia",
+        "Record": "2-10-0",
+        "atsAway": 16.666666666666664
+    },
+    {
+        "Team": "J Madison",
+        "Record": "2-11-0",
+        "atsAway": 15.384615384615385
+    },
+    {
+        "Team": "Baylor",
+        "Record": "1-9-2",
+        "atsAway": 10.0
+    },
+    {
+        "Team": "Alabama A&M",
+        "Record": "1-13-0",
+        "atsAway": 7.142857142857142
+    }
+]

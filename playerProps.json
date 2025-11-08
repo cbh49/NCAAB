@@ -1,0 +1,19 @@
+[
+    {
+        "name": "Alex Condon",
+        "team": "Florida",
+        "position": "F",
+        "opponent": "Houston",
+        "points": [
+            1,
+            7,
+            6,
+            5,
+            12
+        ],
+        "line": 8.5,
+        "overUnder": "under",
+        "hitRate": "4/5",
+        "odds": null
+    }
+]

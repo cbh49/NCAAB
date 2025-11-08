@@ -1,0 +1,82 @@
+[
+    {
+        "name": "Walter Clayton",
+        "team": "Florida",
+        "opponent": "Houston",
+        "line": 3.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "Milos Uzan",
+        "team": "Houston",
+        "opponent": "Florida",
+        "line": 3.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "Thomas Haugh",
+        "team": "Florida",
+        "opponent": "Houston",
+        "line": 2.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "Alex Condon",
+        "team": "Florida",
+        "opponent": "Houston",
+        "line": 1.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "L.J. Cryer",
+        "team": "Houston",
+        "opponent": "Florida",
+        "line": 1.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "Alijah Martin",
+        "team": "Florida",
+        "opponent": "Houston",
+        "line": 1.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "Will Richard",
+        "team": "Florida",
+        "opponent": "Houston",
+        "line": 1.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "J'Wan Roberts",
+        "team": "Houston",
+        "opponent": "Florida",
+        "line": 1.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "Emanuel Sharp",
+        "team": "Houston",
+        "opponent": "Florida",
+        "line": 0.5,
+        "overOdds": null,
+        "underOdds": null
+    },
+    {
+        "name": "Joseph Tugler",
+        "team": "Houston",
+        "opponent": "Florida",
+        "line": 0.5,
+        "overOdds": null,
+        "underOdds": null
+    }
+]

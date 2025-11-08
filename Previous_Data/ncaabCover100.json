@@ -1,0 +1,122 @@
+[
+    {
+        "Team1": "Iowa",
+        "Team2": "UCLA",
+        "OriginalTotal": 152.5,
+        "Spread": -7,
+        "AdjTotal": 193.99210207817143,
+        "Difference": 41.49210207817143,
+        "Favorite": "UCLA",
+        "team1_adjusted_offense": 98.49146112,
+        "team2_adjusted_offense": 95.50064095817143,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Indiana",
+        "Team2": "Ohio State",
+        "OriginalTotal": 148.0,
+        "Spread": -7,
+        "AdjTotal": 178.76120023542856,
+        "Difference": 30.76120023542856,
+        "Favorite": "Ohio State",
+        "team1_adjusted_offense": 76.29698556479998,
+        "team2_adjusted_offense": 102.46421467062858,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Providence",
+        "Team2": "Villanova",
+        "OriginalTotal": 141.5,
+        "Spread": -8.5,
+        "AdjTotal": 163.84300193931432,
+        "Difference": 22.34300193931432,
+        "Favorite": "Villanova",
+        "team1_adjusted_offense": 74.1611729993143,
+        "team2_adjusted_offense": 89.68182894,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Ohio",
+        "Team2": "Akron",
+        "OriginalTotal": 159.0,
+        "Spread": -3.5,
+        "AdjTotal": 169.1377333338857,
+        "Difference": 10.137733333885706,
+        "Favorite": "Akron",
+        "team1_adjusted_offense": 89.99303040000001,
+        "team2_adjusted_offense": 79.14470293388571,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Robert Morris",
+        "Team2": "Green Bay",
+        "OriginalTotal": 146.0,
+        "Spread": -5.5,
+        "AdjTotal": 155.00953833422858,
+        "Difference": 9.00953833422858,
+        "Favorite": "Robert Morris",
+        "team1_adjusted_offense": 85.96784964851429,
+        "team2_adjusted_offense": 69.0416886857143,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "VCU",
+        "Team2": "Saint Joseph's",
+        "OriginalTotal": 141.5,
+        "Spread": -1.5,
+        "AdjTotal": 149.7646667893714,
+        "Difference": 8.264666789371404,
+        "Favorite": "VCU",
+        "team1_adjusted_offense": 80.20531926754285,
+        "team2_adjusted_offense": 69.55934752182857,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Boise State",
+        "Team2": "New Mexico",
+        "OriginalTotal": 152.0,
+        "Spread": -3.5,
+        "AdjTotal": 158.09447784960003,
+        "Difference": 6.094477849600025,
+        "Favorite": "New Mexico",
+        "team1_adjusted_offense": 87.1225984512,
+        "team2_adjusted_offense": 70.9718793984,
+        "Cover": "no"
+    },
+    {
+        "Team1": "DePaul",
+        "Team2": "Georgetown",
+        "OriginalTotal": 142.0,
+        "Spread": -9,
+        "AdjTotal": 140.22868795097145,
+        "Difference": -1.7713120490285519,
+        "Favorite": "Georgetown",
+        "team1_adjusted_offense": 64.65159444239998,
+        "team2_adjusted_offense": 75.57709350857145,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Air Force",
+        "Team2": "Fresno State",
+        "OriginalTotal": 143.0,
+        "Spread": -4,
+        "AdjTotal": 139.59028096080004,
+        "Difference": -3.409719039199956,
+        "Favorite": "Fresno State",
+        "team1_adjusted_offense": 70.14748262400002,
+        "team2_adjusted_offense": 69.44279833680001,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Youngstown State",
+        "Team2": "Milwaukee",
+        "OriginalTotal": 146.0,
+        "Spread": -6,
+        "AdjTotal": 135.52886790582858,
+        "Difference": -10.471132094171423,
+        "Favorite": "Milwaukee",
+        "team1_adjusted_offense": 64.05898907794285,
+        "team2_adjusted_offense": 71.46987882788571,
+        "Cover": "Close game brotha!"
+    }
+]

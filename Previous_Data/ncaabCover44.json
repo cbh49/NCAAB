@@ -1,0 +1,122 @@
+[
+    {
+        "Team1": "Air Force",
+        "Team2": "Northern Colorado",
+        "OriginalTotal": 141.5,
+        "Spread": -9.5,
+        "AdjTotal": 157.204673748,
+        "Difference": 15.704673748000005,
+        "Favorite": "Northern Colorado",
+        "team1_adjusted_offense": 77.52782963519999,
+        "team2_adjusted_offense": 79.6768441128,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Oral Roberts",
+        "Team2": "Texas Tech",
+        "OriginalTotal": 148.5,
+        "Spread": -27,
+        "AdjTotal": 160.55531976685714,
+        "Difference": 12.055319766857139,
+        "Favorite": "Texas Tech",
+        "team1_adjusted_offense": 59.82370559999998,
+        "team2_adjusted_offense": 100.73161416685716,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Montana",
+        "Team2": "Northern Iowa",
+        "OriginalTotal": 145.5,
+        "Spread": -11,
+        "AdjTotal": 157.0100196169143,
+        "Difference": 11.510019616914292,
+        "Favorite": "Northern Iowa",
+        "team1_adjusted_offense": 65.79735054285715,
+        "team2_adjusted_offense": 91.21266907405716,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Wofford",
+        "Team2": "Charleston",
+        "OriginalTotal": 148.0,
+        "Spread": -7,
+        "AdjTotal": 159.0348543264,
+        "Difference": 11.034854326399994,
+        "Favorite": "Charleston",
+        "team1_adjusted_offense": 85.7067891264,
+        "team2_adjusted_offense": 73.3280652,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Grand Canyon",
+        "Team2": "Louisiana Tech",
+        "OriginalTotal": 145.0,
+        "Spread": -3,
+        "AdjTotal": 151.00183781794286,
+        "Difference": 6.001837817942857,
+        "Favorite": "Grand Canyon",
+        "team1_adjusted_offense": 72.3687052608,
+        "team2_adjusted_offense": 78.63313255714286,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "The Citadel",
+        "Team2": "Central Arkansas",
+        "OriginalTotal": 139.5,
+        "Spread": -3.5,
+        "AdjTotal": 144.9701246672,
+        "Difference": 5.470124667199997,
+        "Favorite": "Central Arkansas",
+        "team1_adjusted_offense": 78.1056517472,
+        "team2_adjusted_offense": 66.86447292,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Southern Utah",
+        "Team2": "New Mexico State",
+        "OriginalTotal": 146.0,
+        "Spread": -5,
+        "AdjTotal": 145.93088846125715,
+        "Difference": -0.06911153874284537,
+        "Favorite": "New Mexico State",
+        "team1_adjusted_offense": 71.29355571428573,
+        "team2_adjusted_offense": 74.63733274697142,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Southeastern Louisiana",
+        "Team2": "Grambling State",
+        "OriginalTotal": 134.5,
+        "Spread": -1.5,
+        "AdjTotal": 133.8813930794286,
+        "Difference": -0.62,
+        "Favorite": "Grambling State",
+        "team1_adjusted_offense": 68.16338237714287,
+        "team2_adjusted_offense": 65.71801070228572,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "South Alabama",
+        "Team2": "TCU",
+        "OriginalTotal": 137.0,
+        "Spread": -12.5,
+        "AdjTotal": 135.25300010079997,
+        "Difference": -1.7469998992000342,
+        "Favorite": "TCU",
+        "team1_adjusted_offense": 68.68952119679999,
+        "team2_adjusted_offense": 66.563478904,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Tarleton State",
+        "Team2": "UTEP",
+        "OriginalTotal": 130.0,
+        "Spread": -15,
+        "AdjTotal": 125.19327422674286,
+        "Difference": -4.806725773257142,
+        "Favorite": "UTEP",
+        "team1_adjusted_offense": 54.19766783314287,
+        "team2_adjusted_offense": 70.99560639359999,
+        "Cover": "Close game brotha!"
+    }
+]

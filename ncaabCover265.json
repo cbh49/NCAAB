@@ -1,0 +1,26 @@
+[
+    {
+        "Team1": "Brigham Young",
+        "Team2": "Alabama",
+        "OriginalTotal": 175.5,
+        "Spread": "-5.5",
+        "AdjTotal": 198.79504684800003,
+        "Difference": 23.295046848000027,
+        "Favorite": "Alabama",
+        "team1_adjusted_offense": 101.04878284800002,
+        "team2_adjusted_offense": 97.746264,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Mississippi",
+        "Team2": "Michigan ST",
+        "OriginalTotal": 143.5,
+        "Spread": "-3.5",
+        "AdjTotal": 157.011648,
+        "Difference": 13.511648000000008,
+        "Favorite": "Michigan ST",
+        "team1_adjusted_offense": 75.12912,
+        "team2_adjusted_offense": 81.88252800000001,
+        "Cover": "Close game brotha!"
+    }
+]

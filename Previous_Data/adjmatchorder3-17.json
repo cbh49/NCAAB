@@ -1,0 +1,47 @@
+[
+    {
+        "Team1": "Florida",
+        "Team2": "Auburn",
+        "Total": 158.5,
+        "AdjTotal": 194.50491428571428,
+        "team1_offense_b": 99.97714285714287,
+        "team2_offense_b": 94.52777142857143,
+        "Difference": 36.00491428571428
+    },
+    {
+        "Team1": "Wisconsin",
+        "Team2": "Illinois",
+        "Total": 148.0,
+        "AdjTotal": 172.63828571428573,
+        "team1_offense_b": 73.04068571428571,
+        "team2_offense_b": 99.59760000000001,
+        "Difference": 24.63828571428573
+    },
+    {
+        "Team1": "Temple",
+        "Team2": "UAB",
+        "Total": 138.5,
+        "AdjTotal": 157.27748571428572,
+        "team1_offense_b": 72.8832,
+        "team2_offense_b": 84.39428571428572,
+        "Difference": 18.777485714285717
+    },
+    {
+        "Team1": "Duquesne",
+        "Team2": "VCU",
+        "Total": 128.0,
+        "AdjTotal": 136.36634285714285,
+        "team1_offense_b": 61.06697142857142,
+        "team2_offense_b": 75.29937142857142,
+        "Difference": 8.366342857142854
+    },
+    {
+        "Team1": "Brown",
+        "Team2": "Yale",
+        "Total": 136.5,
+        "AdjTotal": 135.0168,
+        "team1_offense_b": 70.1568,
+        "team2_offense_b": 64.86,
+        "Difference": -1.4832000000000107
+    }
+]

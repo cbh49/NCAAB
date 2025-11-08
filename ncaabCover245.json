@@ -1,0 +1,86 @@
+[
+    {
+        "Team1": "Creighton",
+        "Team2": "Auburn",
+        "OriginalTotal": 151.5,
+        "Spread": "-9.5",
+        "AdjTotal": 165.42782584868573,
+        "Difference": 13.927825848685728,
+        "Favorite": "Auburn",
+        "team1_adjusted_offense": 76.53111640868572,
+        "team2_adjusted_offense": 88.89670944000001,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Gonzaga",
+        "Team2": "Houston",
+        "OriginalTotal": 139.5,
+        "Spread": "-4.5",
+        "AdjTotal": 149.71896417911427,
+        "Difference": 10.218964179114266,
+        "Favorite": "Houston",
+        "team1_adjusted_offense": 78.00563168411428,
+        "team2_adjusted_offense": 71.713332495,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Baylor",
+        "Team2": "Duke",
+        "OriginalTotal": 143.5,
+        "Spread": "-11.5",
+        "AdjTotal": 149.85626475600003,
+        "Difference": 6.35626475600003,
+        "Favorite": "Duke",
+        "team1_adjusted_offense": 61.21360530000001,
+        "team2_adjusted_offense": 88.64265945600002,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Drake",
+        "Team2": "Texas Tech",
+        "OriginalTotal": 127.5,
+        "Spread": "-6.5",
+        "AdjTotal": 132.62067725257145,
+        "Difference": 5.120677252571454,
+        "Favorite": "Texas Tech",
+        "team1_adjusted_offense": 60.03454742857144,
+        "team2_adjusted_offense": 72.58612982400001,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "UCLA",
+        "Team2": "Tennessee",
+        "OriginalTotal": 131.5,
+        "Spread": "-5.5",
+        "AdjTotal": 134.815484814,
+        "Difference": 3.3154848140000013,
+        "Favorite": "Tennessee",
+        "team1_adjusted_offense": 66.0836736,
+        "team2_adjusted_offense": 68.73181121400002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Colorado ST",
+        "Team2": "Maryland",
+        "OriginalTotal": 142.5,
+        "Spread": "-7.5",
+        "AdjTotal": 145.04906081828568,
+        "Difference": 2.5490608182856818,
+        "Favorite": "Maryland",
+        "team1_adjusted_offense": 74.07427103999999,
+        "team2_adjusted_offense": 70.97478977828571,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Michigan",
+        "Team2": "Texas A&M",
+        "OriginalTotal": 141.5,
+        "Spread": "-2.5",
+        "AdjTotal": 140.82393629999996,
+        "Difference": -0.6760637000000429,
+        "Favorite": "Texas A&M",
+        "team1_adjusted_offense": 65.46761129999999,
+        "team2_adjusted_offense": 75.35632499999998,
+        "Cover": "yes"
+    }
+]

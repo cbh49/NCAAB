@@ -1,0 +1,128 @@
+[
+    {
+        "Team1": "Texas Southern",
+        "Team2": "Samford",
+        "Total": 160.5,
+        "AdjTotal": 198.52992,
+        "team1_offense_b": 84.68928000000001,
+        "team2_offense_b": 113.84064000000001,
+        "Difference": 38.029920000000004
+    },
+    {
+        "Team1": "Utah",
+        "Team2": "Mississippi State",
+        "Total": 148.0,
+        "AdjTotal": 179.3198,
+        "team1_offense_b": 89.4746,
+        "team2_offense_b": 89.8452,
+        "Difference": 31.319799999999987
+    },
+    {
+        "Team1": "California",
+        "Team2": "USC",
+        "Total": 153.0,
+        "AdjTotal": 183.96,
+        "team1_offense_b": 88.56,
+        "team2_offense_b": 95.4,
+        "Difference": 30.960000000000008
+    },
+    {
+        "Team1": "Austin Peay",
+        "Team2": "Tennessee",
+        "Total": 140.5,
+        "AdjTotal": 167.798,
+        "team1_offense_b": 72.65240000000001,
+        "team2_offense_b": 95.1456,
+        "Difference": 27.298000000000002
+    },
+    {
+        "Team1": "Tarleton State",
+        "Team2": "Baylor",
+        "Total": 143.0,
+        "AdjTotal": 163.90800000000002,
+        "team1_offense_b": 72.7056,
+        "team2_offense_b": 91.20240000000001,
+        "Difference": 20.908000000000015
+    },
+    {
+        "Team1": "Montana State",
+        "Team2": "Denver",
+        "Total": 148.5,
+        "AdjTotal": 168.68204000000003,
+        "team1_offense_b": 87.86340000000001,
+        "team2_offense_b": 80.81864,
+        "Difference": 20.18204000000003
+    },
+    {
+        "Team1": "Liberty",
+        "Team2": "Charleston",
+        "Total": 142.5,
+        "AdjTotal": 162.5868,
+        "team1_offense_b": 88.64640000000001,
+        "team2_offense_b": 73.9404,
+        "Difference": 20.08680000000001
+    },
+    {
+        "Team1": "Clemson",
+        "Team2": "Boise State",
+        "Total": 145.5,
+        "AdjTotal": 163.5036,
+        "team1_offense_b": 79.43,
+        "team2_offense_b": 84.07359999999998,
+        "Difference": 18.003600000000006
+    },
+    {
+        "Team1": "Saint Mary's",
+        "Team2": "Nebraska",
+        "Total": 140.0,
+        "AdjTotal": 157.1544,
+        "team1_offense_b": 95.06160000000001,
+        "team2_offense_b": 62.09279999999999,
+        "Difference": 17.15440000000001
+    },
+    {
+        "Team1": "Weber State",
+        "Team2": "Hawaii",
+        "Total": 134.5,
+        "AdjTotal": 150.6064,
+        "team1_offense_b": 70.06720000000001,
+        "team2_offense_b": 80.5392,
+        "Difference": 16.106400000000008
+    },
+    {
+        "Team1": "UC Davis",
+        "Team2": "Stanford",
+        "Total": 148.0,
+        "AdjTotal": 163.9008,
+        "team1_offense_b": 68.31,
+        "team2_offense_b": 95.59080000000002,
+        "Difference": 15.900800000000004
+    },
+    {
+        "Team1": "New Mexico",
+        "Team2": "Saint Joseph's",
+        "Total": 162.5,
+        "AdjTotal": 177.606,
+        "team1_offense_b": 88.3764,
+        "team2_offense_b": 89.2296,
+        "Difference": 15.105999999999995
+    },
+    {
+        "Team1": "UMass Lowell",
+        "Team2": "Washington",
+        "Total": 155.0,
+        "AdjTotal": 165.85920000000002,
+        "team1_offense_b": 84.6,
+        "team2_offense_b": 81.25920000000002,
+        "Difference": 10.859200000000016
+    },
+    {
+        "Team1": "Sacred Heart",
+        "Team2": "Brown",
+        "Total": 146.0,
+        "AdjTotal": 151.15704,
+        "team1_offense_b": 69.80064,
+        "team2_offense_b": 81.35640000000001,
+        "Difference": 5.157039999999995
+    }
+]

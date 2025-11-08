@@ -1,0 +1,183 @@
+[
+    {
+        "Team1": "Weber State",
+        "Team2": "Utah Tech",
+        "OriginalTotal": 144.0,
+        "spread": -3,
+        "AdjTotal": 154.359007008,
+        "Difference": 10.359007007999992,
+        "Favorite": "Weber State",
+        "team1_adjusted_offense": 90.08170704,
+        "team2_adjusted_offense": 64.277299968,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 4 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Georgia Southern",
+        "Team2": "Louisiana Tech",
+        "OriginalTotal": 144.5,
+        "spread": -11.5,
+        "AdjTotal": 149.41185687771429,
+        "Difference": 4.9118568777142855,
+        "Favorite": "Louisiana Tech",
+        "team1_adjusted_offense": 56.72484732342858,
+        "team2_adjusted_offense": 92.68700955428572,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 11 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "South Dakota State",
+        "Team2": "Colorado",
+        "OriginalTotal": 143.5,
+        "spread": -9,
+        "AdjTotal": 138.84643989942856,
+        "Difference": -4.65356010057144,
+        "Favorite": "Colorado",
+        "team1_adjusted_offense": 69.48454677942857,
+        "team2_adjusted_offense": 69.36189311999999,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 3 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Indiana",
+        "Team2": "Nebraska",
+        "OriginalTotal": 155.0,
+        "spread": -4.5,
+        "AdjTotal": 139.0428915108,
+        "Difference": -15.95710848920001,
+        "Favorite": "Nebraska",
+        "Result": "W",
+        "team1_adjusted_offense": 75.3446751108,
+        "team2_adjusted_offense": 63.6982164,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ]
+    }
+]

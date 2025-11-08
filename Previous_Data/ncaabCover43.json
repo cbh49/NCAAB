@@ -1,0 +1,38 @@
+[
+    {
+        "Team1": "Montana",
+        "Team2": "Northern Iowa",
+        "OriginalTotal": 145.5,
+        "Spread": -11,
+        "AdjTotal": 157.0100196169143,
+        "Difference": 11.510019616914292,
+        "Favorite": "Northern Iowa",
+        "team1_adjusted_offense": 65.79735054285715,
+        "team2_adjusted_offense": 91.21266907405716,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Grand Canyon",
+        "Team2": "Louisiana Tech",
+        "OriginalTotal": 145.0,
+        "Spread": -3,
+        "AdjTotal": 151.00183781794286,
+        "Difference": 6.001837817942857,
+        "Favorite": "Grand Canyon",
+        "team1_adjusted_offense": 72.3687052608,
+        "team2_adjusted_offense": 78.63313255714286,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Tarleton State",
+        "Team2": "UTEP",
+        "OriginalTotal": 130.0,
+        "Spread": -15,
+        "AdjTotal": 125.19327422674286,
+        "Difference": -4.806725773257142,
+        "Favorite": "UTEP",
+        "team1_adjusted_offense": 54.19766783314287,
+        "team2_adjusted_offense": 70.99560639359999,
+        "Cover": "Close game brotha!"
+    }
+]

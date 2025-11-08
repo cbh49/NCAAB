@@ -1,0 +1,117 @@
+[
+    {
+        "Team1": "Idaho",
+        "Team2": "Portland State",
+        "Total": 140
+    },
+    {
+        "Team1": "Texas",
+        "Team2": "Baylor",
+        "Total": 145.5
+    },
+    {
+        "Team1": "Idaho State",
+        "Team2": "Montana",
+        "Total": 140
+    },
+    {
+        "Team1": "Eastern Washington",
+        "Team2": "Sacramento State",
+        "Total": 145
+    },
+    {
+        "Team1": "Weber State",
+        "Team2": "Montana State",
+        "Total": 144
+    },
+    {
+        "Team1": "Alcorn State",
+        "Team2": "Texas Southern",
+        "Total": "Not Found"
+    },
+    {
+        "Team1": "Bethune-Cookman",
+        "Team2": "Grambling State",
+        "Total": 135.5
+    },
+    {
+        "Team1": "Florida A&M",
+        "Team2": "Southern",
+        "Total": 139
+    },
+    {
+        "Team1": "Jackson State",
+        "Team2": "Prairie View A&M",
+        "Total": 144
+    },
+    {
+        "Team1": "New Orleans",
+        "Team2": "Texas A&M Commerce",
+        "Total": "Not Found"
+    },
+    {
+        "Team1": "Houston Christian",
+        "Team2": "McNeese State",
+        "Total": 154
+    },
+    {
+        "Team1": "New Orleans",
+        "Team2": "Texas A&M-CC",
+        "Total": 155
+    },
+    {
+        "Team1": "Lamar",
+        "Team2": "Texas A&M Commerce",
+        "Total": 145.5
+    },
+    {
+        "Team1": "Northern Colorado",
+        "Team2": "Northern Arizona",
+        "Total": 155
+    },
+    {
+        "Team1": "Delaware State",
+        "Team2": "Howard",
+        "Total": 143.5
+    },
+    {
+        "Team1": "North Carolina Central",
+        "Team2": "Morgan State",
+        "Total": 148.5
+    },
+    {
+        "Team1": "Nicholls State",
+        "Team2": "Northwestern State",
+        "Total": 142
+    },
+    {
+        "Team1": "South Carolina State",
+        "Team2": "Coppin State",
+        "Total": 135.5
+    },
+    {
+        "Team1": "Maryland-Eastern Shore",
+        "Team2": "Norfolk State",
+        "Total": 135
+    },
+    {
+        "Team1": "Southeastern Louisiana",
+        "Team2": "Incarnate Word",
+        "Total": 142.5
+    },
+    {
+        "Team1": "Duke",
+        "Team2": "NC State",
+        "Total": 149.5
+    },
+    {
+        "Team1": "Jacksonville",
+        "Team2": "Kennesaw State",
+        "Total": 148.5
+    },
+    {
+        "Team1": "Queens University",
+        "Team2": "Florida Gulf Coast",
+        "Total": 154.5
+    }
+]

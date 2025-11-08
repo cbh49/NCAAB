@@ -1,0 +1,98 @@
+[
+    {
+        "Team1": "Northwestern",
+        "Team2": "Illinois",
+        "OriginalTotal": 151.5,
+        "Spread": -8,
+        "AdjTotal": 176.335853096,
+        "Difference": 24.835853095999994,
+        "Favorite": "Illinois",
+        "team1_adjusted_offense": 83.99018627999999,
+        "team2_adjusted_offense": 92.34566681600002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Maryland",
+        "Team2": "Indiana",
+        "OriginalTotal": 150.5,
+        "Spread": -2.5,
+        "AdjTotal": 167.9370697830857,
+        "Difference": 17.43706978308569,
+        "Favorite": "Maryland",
+        "team1_adjusted_offense": 93.82472390880001,
+        "team2_adjusted_offense": 74.1123458742857,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Nebraska",
+        "Team2": "Wisconsin",
+        "OriginalTotal": 151.0,
+        "Spread": -7.5,
+        "AdjTotal": 166.6940297188571,
+        "Difference": 15.69402971885711,
+        "Favorite": "Wisconsin",
+        "team1_adjusted_offense": 75.73761586285713,
+        "team2_adjusted_offense": 90.956413856,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "UAB",
+        "Team2": "Memphis",
+        "OriginalTotal": 158.0,
+        "Spread": -7,
+        "AdjTotal": 173.58992584182857,
+        "Difference": 15.589925841828574,
+        "Favorite": "Memphis",
+        "team1_adjusted_offense": 85.94818746925715,
+        "team2_adjusted_offense": 87.64173837257144,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Florida Atlantic",
+        "Team2": "North Texas",
+        "OriginalTotal": 136.0,
+        "Spread": -8.5,
+        "AdjTotal": 151.02183136,
+        "Difference": 15.021831359999993,
+        "Favorite": "North Texas",
+        "team1_adjusted_offense": 61.02544000000001,
+        "team2_adjusted_offense": 89.99639135999999,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Duquesne",
+        "Team2": "Fordham",
+        "OriginalTotal": 138.5,
+        "Spread": -3.5,
+        "AdjTotal": 153.48003510857143,
+        "Difference": 14.980035108571428,
+        "Favorite": "Duquesne",
+        "team1_adjusted_offense": 92.14841910857145,
+        "team2_adjusted_offense": 61.331616,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Oklahoma State",
+        "Team2": "Texas Tech",
+        "OriginalTotal": 146.5,
+        "Spread": -18.5,
+        "AdjTotal": 155.76336584045717,
+        "Difference": 9.263365840457169,
+        "Favorite": "Texas Tech",
+        "team1_adjusted_offense": 55.784731819885714,
+        "team2_adjusted_offense": 99.97863402057145,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Wichita State",
+        "Team2": "Tulsa",
+        "OriginalTotal": 145.0,
+        "Spread": -5,
+        "AdjTotal": 146.58274376222857,
+        "Difference": 1.5827437622285743,
+        "Favorite": "Wichita State",
+        "team1_adjusted_offense": 72.19726628571428,
+        "team2_adjusted_offense": 74.3854774765143,
+        "Cover": "Close game brotha!"
+    }
+]

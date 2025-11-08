@@ -1,0 +1,38 @@
+[
+    {
+        "Team1": "Utah",
+        "Team2": "Butler",
+        "OriginalTotal": 156.5,
+        "Spread": "-2.5",
+        "AdjTotal": 166.64932128,
+        "Difference": 10.14932128000001,
+        "Favorite": "Utah",
+        "team1_adjusted_offense": 83.05857331200002,
+        "team2_adjusted_offense": 83.59074796799999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Georgetown",
+        "Team2": "Washington ST",
+        "OriginalTotal": 159.5,
+        "Spread": "-2.5",
+        "AdjTotal": 168.1769233961143,
+        "Difference": 8.67692339611429,
+        "Favorite": "Georgetown",
+        "team1_adjusted_offense": 88.09796094171429,
+        "team2_adjusted_offense": 80.0789624544,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Nebraska",
+        "Team2": "Arizona ST",
+        "OriginalTotal": 154.5,
+        "Spread": "-5.5",
+        "AdjTotal": 154.278583872,
+        "Difference": -0.2214161279999871,
+        "Favorite": "Nebraska",
+        "team1_adjusted_offense": 80.93772960000001,
+        "team2_adjusted_offense": 73.340854272,
+        "Cover": "Close game brotha!"
+    }
+]

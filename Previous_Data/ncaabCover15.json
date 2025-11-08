@@ -1,0 +1,38 @@
+[
+    {
+        "Team1": "Yale",
+        "Team2": "Rhode Island",
+        "OriginalTotal": 156.0,
+        "Spread": -2.5,
+        "AdjTotal": 186.20931332571428,
+        "Difference": 30.209313325714277,
+        "Favorite": "Rhode Island",
+        "team1_adjusted_offense": 98.18851474285715,
+        "team2_adjusted_offense": 88.02079858285713,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Washington State",
+        "Team2": "Nevada",
+        "OriginalTotal": 146.5,
+        "Spread": -12.5,
+        "AdjTotal": 160.32170420845716,
+        "Difference": 13.821704208457163,
+        "Favorite": "Nevada",
+        "team1_adjusted_offense": 62.239100214857146,
+        "team2_adjusted_offense": 98.08260399360002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Jackson State",
+        "Team2": "Saint Louis",
+        "OriginalTotal": 154.5,
+        "Spread": -22,
+        "AdjTotal": 163.6862602731429,
+        "Difference": 9.186260273142892,
+        "Favorite": "Saint Louis",
+        "team1_adjusted_offense": 69.14056727314286,
+        "team2_adjusted_offense": 94.54569300000003,
+        "Cover": "Close game brotha!"
+    }
+]

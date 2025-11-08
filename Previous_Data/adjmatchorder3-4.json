@@ -1,0 +1,114 @@
+[
+    {
+        "Team1": "Jacksonville",
+        "Team2": "Kennesaw State",
+        "Total": 148.5,
+        "AdjTotal": 162.72144,
+        "Difference": 14.221440000000001
+    },
+    {
+        "Team1": "Jackson State",
+        "Team2": "Prairie View A&M",
+        "Total": 144.0,
+        "AdjTotal": 156.4772,
+        "Difference": 12.47720000000001
+    },
+    {
+        "Team1": "Lamar",
+        "Team2": "Texas A&M Commerce",
+        "Total": 145.5,
+        "AdjTotal": 157.93023999999997,
+        "Difference": 12.43023999999997
+    },
+    {
+        "Team1": "Delaware State",
+        "Team2": "Howard",
+        "Total": 143.5,
+        "AdjTotal": 155.6276,
+        "Difference": 12.127600000000001
+    },
+    {
+        "Team1": "Northern Colorado",
+        "Team2": "Northern Arizona",
+        "Total": 155.0,
+        "AdjTotal": 165.90500000000003,
+        "Difference": 10.90500000000003
+    },
+    {
+        "Team1": "Florida A&M",
+        "Team2": "Southern",
+        "Total": 139.0,
+        "AdjTotal": 148.26924,
+        "Difference": 9.269239999999996
+    },
+    {
+        "Team1": "Nicholls State",
+        "Team2": "Northwestern State",
+        "Total": 142.0,
+        "AdjTotal": 149.83736,
+        "Difference": 7.83735999999999
+    },
+    {
+        "Team1": "North Carolina Central",
+        "Team2": "Morgan State",
+        "Total": 148.5,
+        "AdjTotal": 152.99328000000003,
+        "Difference": 4.493280000000027
+    },
+    {
+        "Team1": "Southeastern Louisiana",
+        "Team2": "Incarnate Word",
+        "Total": 142.5,
+        "AdjTotal": 145.407,
+        "Difference": 2.9070000000000107
+    },
+    {
+        "Team1": "Eastern Washington",
+        "Team2": "Sacramento State",
+        "Total": 145.0,
+        "AdjTotal": 147.09204000000003,
+        "Difference": 2.0920400000000257
+    },
+    {
+        "Team1": "Weber State",
+        "Team2": "Montana State",
+        "Total": 144.0,
+        "AdjTotal": 145.1454,
+        "Difference": 1.145399999999995
+    },
+    {
+        "Team1": "Texas",
+        "Team2": "Baylor",
+        "Total": 145.5,
+        "AdjTotal": 146.33812,
+        "Difference": 0.8381200000000035
+    },
+    {
+        "Team1": "Houston Christian",
+        "Team2": "McNeese State",
+        "Total": 154.0,
+        "AdjTotal": 154.08144000000001,
+        "Difference": 0.08144000000001483
+    },
+    {
+        "Team1": "South Carolina State",
+        "Team2": "Coppin State",
+        "Total": 135.5,
+        "AdjTotal": 134.3376,
+        "Difference": -1.162399999999991
+    },
+    {
+        "Team1": "Idaho",
+        "Team2": "Portland State",
+        "Total": 140.0,
+        "AdjTotal": 138.666,
+        "Difference": -1.3340000000000032
+    },
+    {
+        "Team1": "Idaho State",
+        "Team2": "Montana",
+        "Total": 140.0,
+        "AdjTotal": 137.76576,
+        "Difference": -2.23424
+    }
+]

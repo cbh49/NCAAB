@@ -1,0 +1,135 @@
+[
+    {
+        "Team1": "Air Force",
+        "Team2": "Utah St.",
+        "Total": 137.5,
+        "AdjTotal": 218.45664,
+        "Difference": 80.95664
+    },
+    {
+        "Team1": "Fresno St.",
+        "Team2": "Nevada",
+        "Total": 135,
+        "AdjTotal": 212.90866,
+        "Difference": 77.90866
+    },
+    {
+        "Team1": "Eastern Kentucky",
+        "Team2": "Lipscomb",
+        "Total": 160.5,
+        "AdjTotal": 234.65916,
+        "Difference": 74.15916000000001
+    },
+    {
+        "Team1": "Stetson",
+        "Team2": "North Florida",
+        "Total": 149,
+        "AdjTotal": 220.8903,
+        "Difference": 71.8903
+    },
+    {
+        "Team1": "Arkansas St.",
+        "Team2": "Appalachian St.",
+        "Total": 150,
+        "AdjTotal": 221.55806,
+        "Difference": 71.55806000000001
+    },
+    {
+        "Team1": "Florida Gulf Coast",
+        "Team2": "Jacksonville",
+        "Total": 131.5,
+        "AdjTotal": 201.11435999999998,
+        "Difference": 69.61435999999998
+    },
+    {
+        "Team1": "Saint Mary's",
+        "Team2": "Canisius",
+        "Total": 142,
+        "AdjTotal": 210.62592,
+        "Difference": 68.62592000000001
+    },
+    {
+        "Team1": "Bellarmine",
+        "Team2": "Austin Peay",
+        "Total": 138,
+        "AdjTotal": 206.60447999999997,
+        "Difference": 68.60447999999997
+    },
+    {
+        "Team1": "Bowling Green",
+        "Team2": "Ohio",
+        "Total": 147.5,
+        "AdjTotal": 214.70782000000003,
+        "Difference": 67.20782000000003
+    },
+    {
+        "Team1": "Fairfield",
+        "Team2": "Marist",
+        "Total": 139,
+        "AdjTotal": 205.2452,
+        "Difference": 66.24520000000001
+    },
+    {
+        "Team1": "Dartmouth",
+        "Team2": "Yale",
+        "Total": 133,
+        "AdjTotal": 198.91789999999997,
+        "Difference": 65.91789999999997
+    },
+    {
+        "Team1": "Harvard",
+        "Team2": "Brown",
+        "Total": 141.5,
+        "AdjTotal": 207.32371,
+        "Difference": 65.82371
+    },
+    {
+        "Team1": "James Madison",
+        "Team2": "Coastal Carolina",
+        "Total": 154.5,
+        "AdjTotal": 220.20988,
+        "Difference": 65.70988
+    },
+    {
+        "Team1": "Troy",
+        "Team2": "Texas St.",
+        "Total": 141.5,
+        "AdjTotal": 205.28545000000003,
+        "Difference": 63.785450000000026
+    },
+    {
+        "Team1": "Quinnipiac",
+        "Team2": "Iona",
+        "Total": 155,
+        "AdjTotal": 216.56824,
+        "Difference": 61.56824
+    },
+    {
+        "Team1": "Old Dominion",
+        "Team2": "Georgia Southern",
+        "Total": 152.5,
+        "AdjTotal": 213.48066,
+        "Difference": 60.98066
+    },
+    {
+        "Team1": "Marshall",
+        "Team2": "Georgia St.",
+        "Total": 153,
+        "AdjTotal": 212.75848000000002,
+        "Difference": 59.75848000000002
+    },
+    {
+        "Team1": "North Alabama",
+        "Team2": "Central Arkansas",
+        "Total": 155,
+        "AdjTotal": 214.67511000000002,
+        "Difference": 59.67511000000002
+    },
+    {
+        "Team1": "Manhattan",
+        "Team2": "Siena",
+        "Total": 135.5,
+        "AdjTotal": 191.38912,
+        "Difference": 55.88911999999999
+    }
+]

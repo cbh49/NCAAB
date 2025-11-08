@@ -1,0 +1,50 @@
+[
+    {
+        "Team1": "Tennessee",
+        "Team2": "Florida",
+        "OriginalTotal": 142.5,
+        "Spread": "-5.5",
+        "AdjTotal": 170.22810108150003,
+        "Difference": 27.72810108150003,
+        "Favorite": "Florida",
+        "team1_adjusted_offense": 80.66719747350001,
+        "team2_adjusted_offense": 89.560903608,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "UAB",
+        "Team2": "Memphis",
+        "OriginalTotal": 158.5,
+        "Spread": "-3.5",
+        "AdjTotal": 176.85438949457142,
+        "Difference": 18.35438949457142,
+        "Favorite": "Memphis",
+        "team1_adjusted_offense": 85.56481875857143,
+        "team2_adjusted_offense": 91.289570736,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Wisconsin",
+        "Team2": "Michigan",
+        "OriginalTotal": 150.5,
+        "Spread": "-4.5",
+        "AdjTotal": 166.523949072,
+        "Difference": 16.023949071999994,
+        "Favorite": "Wisconsin",
+        "team1_adjusted_offense": 93.309953022,
+        "team2_adjusted_offense": 73.21399605,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Cornell",
+        "Team2": "Yale",
+        "OriginalTotal": 158.5,
+        "Spread": "-4.5",
+        "AdjTotal": 172.43661434670003,
+        "Difference": 13.936614346700026,
+        "Favorite": "Yale",
+        "team1_adjusted_offense": 83.37576132270001,
+        "team2_adjusted_offense": 89.06085302400001,
+        "Cover": "Close game brotha!"
+    }
+]

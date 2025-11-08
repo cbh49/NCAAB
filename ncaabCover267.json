@@ -1,0 +1,50 @@
+[
+    {
+        "Team1": "Arizona",
+        "Team2": "Duke",
+        "OriginalTotal": 155.5,
+        "Spread": "-9.5",
+        "AdjTotal": 183.670413552,
+        "Difference": 28.170413552000014,
+        "Favorite": "Duke",
+        "team1_adjusted_offense": 73.663029936,
+        "team2_adjusted_offense": 110.00738361600001,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Brigham Young",
+        "Team2": "Alabama",
+        "OriginalTotal": 175.5,
+        "Spread": "-4.5",
+        "AdjTotal": 198.79504684800003,
+        "Difference": 23.295046848000027,
+        "Favorite": "Alabama",
+        "team1_adjusted_offense": 101.04878284800002,
+        "team2_adjusted_offense": 97.746264,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Maryland",
+        "Team2": "Florida",
+        "OriginalTotal": 156.5,
+        "Spread": "-6.5",
+        "AdjTotal": 170.62189007142854,
+        "Difference": 14.121890071428538,
+        "Favorite": "Florida",
+        "team1_adjusted_offense": 82.24230857142855,
+        "team2_adjusted_offense": 88.3795815,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Arkansas",
+        "Team2": "Texas Tech",
+        "OriginalTotal": 147.5,
+        "Spread": "-5.5",
+        "AdjTotal": 156.59124162,
+        "Difference": 9.091241620000005,
+        "Favorite": "Texas Tech",
+        "team1_adjusted_offense": 68.25982182000001,
+        "team2_adjusted_offense": 88.33141979999999,
+        "Cover": "yes"
+    }
+]

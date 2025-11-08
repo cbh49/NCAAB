@@ -1,0 +1,62 @@
+[
+    {
+        "Team1": "Xavier",
+        "Team2": "Texas",
+        "OriginalTotal": 151.5,
+        "Spread": "-2.5",
+        "AdjTotal": 173.2688694411429,
+        "Difference": 21.768869441142897,
+        "Favorite": "Xavier",
+        "team1_adjusted_offense": 90.16498429714287,
+        "team2_adjusted_offense": 83.10388514400002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Dayton",
+        "Team2": "FL Atlantic",
+        "OriginalTotal": 151.5,
+        "Spread": "-1",
+        "AdjTotal": 159.94255280097855,
+        "Difference": 8.442552800978547,
+        "Favorite": "FL Atlantic",
+        "team1_adjusted_offense": 85.75557358500001,
+        "team2_adjusted_offense": 74.18697921597855,
+        "Cover": "no"
+    },
+    {
+        "Team1": "N Iowa",
+        "Team2": "SMU",
+        "OriginalTotal": 146.5,
+        "Spread": "-9.5",
+        "AdjTotal": 150.342202296,
+        "Difference": 3.8422022960000106,
+        "Favorite": "SMU",
+        "team1_adjusted_offense": 74.9016,
+        "team2_adjusted_offense": 75.44060229600001,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Utah Valley",
+        "Team2": "San Francisco",
+        "OriginalTotal": 146.5,
+        "Spread": "-7.5",
+        "AdjTotal": 144.01409688,
+        "Difference": -2.485903119999989,
+        "Favorite": "San Francisco",
+        "team1_adjusted_offense": 71.92647000000001,
+        "team2_adjusted_offense": 72.08762688,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Samford",
+        "Team2": "George Mason",
+        "OriginalTotal": 148.5,
+        "Spread": "-6.5",
+        "AdjTotal": 143.52498973531428,
+        "Difference": -4.9750102646857215,
+        "Favorite": "George Mason",
+        "team1_adjusted_offense": 73.03765014102858,
+        "team2_adjusted_offense": 70.4873395942857,
+        "Cover": "Close game brotha!"
+    }
+]

@@ -1,0 +1,137 @@
+[
+    {
+        "Team1": "Florida",
+        "Team2": "Auburn",
+        "OriginalTotal": 160.5,
+        "spread": "-2.5",
+        "AdjTotal": 191.45832126750003,
+        "Difference": 30.958321267500025,
+        "Favorite": "Florida",
+        "team1_adjusted_offense": 96.96777126750001,
+        "team2_adjusted_offense": 94.49055,
+        "Comparisons Team1": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 6 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Duke",
+        "Team2": "Houston",
+        "OriginalTotal": 136.5,
+        "spread": "-5.5",
+        "AdjTotal": 149.76189145828573,
+        "Difference": 13.261891458285731,
+        "Favorite": "Duke",
+        "team1_adjusted_offense": 87.36163547428573,
+        "team2_adjusted_offense": 62.400255984000005,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 6 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Colorado",
+        "Team2": "Villanova",
+        "OriginalTotal": 141.5,
+        "spread": "-3.5",
+        "AdjTotal": 134.26125695177143,
+        "Difference": -7.238743048228571,
+        "Favorite": "Villanova",
+        "team1_adjusted_offense": 64.89227433599999,
+        "team2_adjusted_offense": 69.36898261577143,
+        "Comparisons Team1": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 3 SOS"
+            ]
+        ]
+    }
+]

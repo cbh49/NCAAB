@@ -1,0 +1,122 @@
+[
+    {
+        "Team1": "Air Force",
+        "Team2": "Utah State",
+        "Total": 137.5
+    },
+    {
+        "Team1": "Fresno State",
+        "Team2": "Nevada",
+        "Total": 135
+    },
+    {
+        "Team1": "Dayton",
+        "Team2": "Loyola (IL)",
+        "Total": 138.5
+    },
+    {
+        "Team1": "Southern Mississippi",
+        "Team2": "Lafayette",
+        "Total": 149
+    },
+    {
+        "Team1": "Troy",
+        "Team2": "Texas State",
+        "Total": 141.5
+    },
+    {
+        "Team1": "Eastern Kentucky",
+        "Team2": "Lipscomb",
+        "Total": 160.5
+    },
+    {
+        "Team1": "Cornell",
+        "Team2": "Pennsylvania",
+        "Total": 158
+    },
+    {
+        "Team1": "Bellarmine",
+        "Team2": "Austin Peay",
+        "Total": 138
+    },
+    {
+        "Team1": "Louisiana-Monroe",
+        "Team2": "South Alabama",
+        "Total": 144
+    },
+    {
+        "Team1": "North Alabama",
+        "Team2": "Central Arkansas",
+        "Total": 155
+    },
+    {
+        "Team1": "James Madison",
+        "Team2": "Coastal Carolina",
+        "Total": 154.5
+    },
+    {
+        "Team1": "Quinnipiac",
+        "Team2": "Iona",
+        "Total": 155
+    },
+    {
+        "Team1": "Stetson",
+        "Team2": "North Florida",
+        "Total": 149
+    },
+    {
+        "Team1": "Dartmouth",
+        "Team2": "Yale",
+        "Total": 133
+    },
+    {
+        "Team1": "Kennesaw State",
+        "Team2": "Queens University",
+        "Total": 173.5
+    },
+    {
+        "Team1": "Fairfield",
+        "Team2": "Marist",
+        "Total": 139
+    },
+    {
+        "Team1": "Manhattan",
+        "Team2": "Siena",
+        "Total": 135.5
+    },
+    {
+        "Team1": "Old Dominion",
+        "Team2": "Georgia Southern",
+        "Total": 152.5
+    },
+    {
+        "Team1": "Marshall",
+        "Team2": "Georgia State",
+        "Total": 153
+    },
+    {
+        "Team1": "Saint Mary's",
+        "Team2": "Canisius",
+        "Total": 142
+    },
+    {
+        "Team1": "Harvard",
+        "Team2": "Brown",
+        "Total": 141.5
+    },
+    {
+        "Team1": "Florida Gulf Coast",
+        "Team2": "Jacksonville",
+        "Total": 131.5
+    },
+    {
+        "Team1": "Arkansas State",
+        "Team2": "Appalachian State",
+        "Total": 150
+    },
+    {
+        "Team1": "Bowling Green",
+        "Team2": "Ohio",
+        "Total": 147.5
+    }
+]

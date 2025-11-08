@@ -1,0 +1,38 @@
+[
+    {
+        "Team1": "Arizona",
+        "Team2": "Baylor",
+        "OriginalTotal": 152.5,
+        "Spread": "-1.5",
+        "AdjTotal": 182.32287362857147,
+        "Difference": 29.82287362857147,
+        "Favorite": "Baylor",
+        "team1_adjusted_offense": 91.85341062857144,
+        "team2_adjusted_offense": 90.46946300000002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Duke",
+        "Team2": "Virginia",
+        "OriginalTotal": 131.5,
+        "Spread": "-13.5",
+        "AdjTotal": 138.48840919257145,
+        "Difference": 6.988409192571453,
+        "Favorite": "Duke",
+        "team1_adjusted_offense": 81.00819852400001,
+        "team2_adjusted_offense": 57.48021066857144,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Lehigh",
+        "Team2": "Bucknell",
+        "OriginalTotal": 139.5,
+        "Spread": "-6.5",
+        "AdjTotal": 146.0252152548,
+        "Difference": 6.525215254800003,
+        "Favorite": "Bucknell",
+        "team1_adjusted_offense": 73.04191440000001,
+        "team2_adjusted_offense": 72.98330085479999,
+        "Cover": "Close game brotha!"
+    }
+]

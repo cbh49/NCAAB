@@ -1,0 +1,110 @@
+[
+    {
+        "Team1": "Penn State",
+        "Team2": "Iowa",
+        "OriginalTotal": 167.5,
+        "Spread": -3.5,
+        "AdjTotal": 215.60361332400004,
+        "Difference": 48.10361332400004,
+        "Favorite": "Iowa",
+        "team1_adjusted_offense": 101.78013106800002,
+        "team2_adjusted_offense": 113.82348225600003,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Michigan",
+        "Team2": "Purdue",
+        "OriginalTotal": 152.0,
+        "Spread": -4,
+        "AdjTotal": 178.28847602697147,
+        "Difference": 26.288476026971466,
+        "Favorite": "Purdue",
+        "team1_adjusted_offense": 87.1874695698286,
+        "team2_adjusted_offense": 91.10100645714286,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "UCLA",
+        "Team2": "Washington",
+        "OriginalTotal": 138.0,
+        "Spread": -5,
+        "AdjTotal": 152.9206172253143,
+        "Difference": 14.920617225314288,
+        "Favorite": "UCLA",
+        "team1_adjusted_offense": 84.5553357396,
+        "team2_adjusted_offense": 68.3652814857143,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Toledo",
+        "Team2": "Bowling Green",
+        "OriginalTotal": 159.5,
+        "Spread": -2.5,
+        "AdjTotal": 169.35924652251433,
+        "Difference": 9.859246522514326,
+        "Favorite": "Toledo",
+        "team1_adjusted_offense": 83.67529782857146,
+        "team2_adjusted_offense": 85.68394869394287,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Saint Joseph's",
+        "Team2": "Dayton",
+        "OriginalTotal": 144.5,
+        "Spread": -6.5,
+        "AdjTotal": 153.1421894454857,
+        "Difference": 8.642189445485712,
+        "Favorite": "Dayton",
+        "team1_adjusted_offense": 75.47810571428572,
+        "team2_adjusted_offense": 77.6640837312,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Kent State",
+        "Team2": "Ohio",
+        "OriginalTotal": 144.0,
+        "Spread": -1,
+        "AdjTotal": 149.98365414994288,
+        "Difference": 5.983654149942879,
+        "Favorite": "Kent State",
+        "team1_adjusted_offense": 74.69896501714288,
+        "team2_adjusted_offense": 75.28468913279998,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Villanova",
+        "Team2": "Marquette",
+        "OriginalTotal": 142.5,
+        "Spread": -9.5,
+        "AdjTotal": 146.73839063085717,
+        "Difference": 4.238390630857168,
+        "Favorite": "Marquette",
+        "team1_adjusted_offense": 73.9393512,
+        "team2_adjusted_offense": 72.79903943085716,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "St. Bonaventure",
+        "Team2": "VCU",
+        "OriginalTotal": 134.5,
+        "Spread": -12,
+        "AdjTotal": 137.33279044571427,
+        "Difference": 2.8327904457142665,
+        "Favorite": "VCU",
+        "team1_adjusted_offense": 59.08405988571427,
+        "team2_adjusted_offense": 78.24873056,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Milwaukee",
+        "Team2": "Northern Kentucky",
+        "OriginalTotal": 141.0,
+        "Spread": -1.5,
+        "AdjTotal": 129.95197880434287,
+        "Difference": -11.048021195657128,
+        "Favorite": "Milwaukee",
+        "team1_adjusted_offense": 68.85152147862857,
+        "team2_adjusted_offense": 61.100457325714295,
+        "Cover": "Close game brotha!"
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "Team1": "Florida",
+        "Team2": "Houston",
+        "OriginalTotal": 141.5,
+        "Spread": "-1",
+        "AdjTotal": 154.57022380800004,
+        "Difference": 13.070223808000037,
+        "Favorite": "Florida",
+        "team1_adjusted_offense": 80.13014380800001,
+        "team2_adjusted_offense": 74.44008000000001,
+        "Cover": "Close game brotha!"
+    }
+]

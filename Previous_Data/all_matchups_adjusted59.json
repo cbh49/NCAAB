@@ -1,0 +1,183 @@
+[
+    {
+        "Team1": "Oakland",
+        "Team2": "Hawaii",
+        "OriginalTotal": 133.5,
+        "spread": -2.5,
+        "AdjTotal": 133.48288555885713,
+        "Difference": -0.017114441142865644,
+        "Favorite": "Hawaii",
+        "team1_adjusted_offense": 70.796630016,
+        "team2_adjusted_offense": 62.68625554285714,
+        "Comparisons Team1": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Charleston",
+        "Team2": "Charlotte",
+        "OriginalTotal": 145.5,
+        "spread": -5.5,
+        "AdjTotal": 145.13389501885712,
+        "Difference": -0.3661049811428825,
+        "Favorite": "Charleston",
+        "team1_adjusted_offense": 71.09240043599999,
+        "team2_adjusted_offense": 74.04149458285714,
+        "Comparisons Team1": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 11 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Murray State",
+        "Team2": "Loyola Chicago",
+        "OriginalTotal": 139.5,
+        "spread": -1.5,
+        "AdjTotal": 138.6033029485714,
+        "Difference": -0.896697051428589,
+        "Favorite": "Loyola Chicago",
+        "team1_adjusted_offense": 72.08353151999998,
+        "team2_adjusted_offense": 66.51977142857142,
+        "Comparisons Team1": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 3 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 6 Luck"
+            ],
+            [
+                "Tier 10 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Oregon State",
+        "Team2": "Nebraska",
+        "OriginalTotal": 137.5,
+        "spread": -3.5,
+        "AdjTotal": 122.75418545005715,
+        "Difference": -14.74581454994285,
+        "Favorite": "Nebraska",
+        "Result": "L",
+        "team1_adjusted_offense": 68.95869954925716,
+        "team2_adjusted_offense": 53.79548590079999,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 3 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    }
+]

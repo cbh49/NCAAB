@@ -1,0 +1,86 @@
+[
+    {
+        "Team1": "Minnesota",
+        "Team2": "Wisconsin",
+        "OriginalTotal": 141.5,
+        "Spread": -14,
+        "AdjTotal": 169.22630814399997,
+        "Difference": 27.726308143999972,
+        "Favorite": "Wisconsin",
+        "team1_adjusted_offense": 76.90137408,
+        "team2_adjusted_offense": 92.32493406399999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "UCLA",
+        "Team2": "Maryland",
+        "OriginalTotal": 138.0,
+        "Spread": -4.5,
+        "AdjTotal": 154.564180416,
+        "Difference": 16.564180416,
+        "Favorite": "Maryland",
+        "team1_adjusted_offense": 74.8464012288,
+        "team2_adjusted_offense": 79.71777918719998,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Central Michigan",
+        "Team2": "Toledo",
+        "OriginalTotal": 153.0,
+        "Spread": -3,
+        "AdjTotal": 165.07609103588572,
+        "Difference": 12.076091035885725,
+        "Favorite": "Toledo",
+        "team1_adjusted_offense": 87.9562341216,
+        "team2_adjusted_offense": 77.11985691428572,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Iona",
+        "Team2": "Fairfield",
+        "OriginalTotal": 146.0,
+        "Spread": -1.5,
+        "AdjTotal": 143.83549377000003,
+        "Difference": -2.164506229999972,
+        "Favorite": "Iona",
+        "team1_adjusted_offense": 72.22265856,
+        "team2_adjusted_offense": 71.61283521000001,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Saint Mary's",
+        "Team2": "Manhattan",
+        "OriginalTotal": 152.0,
+        "Spread": -3,
+        "AdjTotal": 149.16300132982857,
+        "Difference": -2.8369986701714254,
+        "Favorite": "Manhattan",
+        "team1_adjusted_offense": 92.9411604,
+        "team2_adjusted_offense": 56.22184092982858,
+        "Cover": "no"
+    },
+    {
+        "Team1": "Kent State",
+        "Team2": "Buffalo",
+        "OriginalTotal": 144.0,
+        "Spread": -10.5,
+        "AdjTotal": 135.4610470134857,
+        "Difference": -8.538952986514289,
+        "Favorite": "Kent State",
+        "team1_adjusted_offense": 78.68858592548573,
+        "team2_adjusted_offense": 56.772461087999986,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Siena",
+        "Team2": "Quinnipiac",
+        "OriginalTotal": 140.5,
+        "Spread": -6.5,
+        "AdjTotal": 131.0943604772571,
+        "Difference": -9.405639522742888,
+        "Favorite": "Quinnipiac",
+        "team1_adjusted_offense": 66.94053373439999,
+        "team2_adjusted_offense": 64.15382674285713,
+        "Cover": "Close game brotha!"
+    }
+]

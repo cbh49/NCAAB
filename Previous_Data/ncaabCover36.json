@@ -1,0 +1,50 @@
+[
+    {
+        "Team1": "Iowa State",
+        "Team2": "Iowa",
+        "OriginalTotal": 160.5,
+        "Spread": -5.5,
+        "AdjTotal": 197.02374970817147,
+        "Difference": 36.523749708171465,
+        "Favorite": "Iowa State",
+        "team1_adjusted_offense": 112.53292662857145,
+        "team2_adjusted_offense": 84.4908230796,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Chattanooga",
+        "Team2": "Evansville",
+        "OriginalTotal": 148.0,
+        "Spread": -2,
+        "AdjTotal": 146.2943769266286,
+        "Difference": -1.705623073371413,
+        "Favorite": "Chattanooga",
+        "team1_adjusted_offense": 78.38194492662858,
+        "team2_adjusted_offense": 67.91243200000001,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "North Carolina A&T",
+        "Team2": "Virginia Tech",
+        "OriginalTotal": 146.0,
+        "Spread": -14.5,
+        "AdjTotal": 142.03081296091432,
+        "Difference": -3.969187039085682,
+        "Favorite": "Virginia Tech",
+        "team1_adjusted_offense": 63.76541028571429,
+        "team2_adjusted_offense": 78.26540267520002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "New Mexico State",
+        "Team2": "Texas",
+        "OriginalTotal": 142.0,
+        "Spread": -19.5,
+        "AdjTotal": 135.61057006354287,
+        "Difference": -6.389429936457134,
+        "Favorite": "Texas",
+        "team1_adjusted_offense": 54.781937279999994,
+        "team2_adjusted_offense": 80.82863278354287,
+        "Cover": "Close game brotha!"
+    }
+]

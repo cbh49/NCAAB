@@ -1,0 +1,2207 @@
+[
+    {
+        "Team1": "Memphis",
+        "Team2": "Florida Atlantic",
+        "OriginalTotal": 163.5,
+        "spread": -3.5,
+        "AdjTotal": 190.7639398481143,
+        "Difference": 27.26393984811429,
+        "Favorite": "Memphis",
+        "team1_adjusted_offense": 95.06382109714286,
+        "team2_adjusted_offense": 95.70011875097143,
+        "Comparisons Team1": [
+            [
+                "Tier 3 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 4 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Portland",
+        "Team2": "Gonzaga",
+        "OriginalTotal": 160.0,
+        "spread": -34.5,
+        "AdjTotal": 186.48719796971432,
+        "Difference": 26.487197969714316,
+        "Favorite": "Gonzaga",
+        "team1_adjusted_offense": 71.28949320000001,
+        "team2_adjusted_offense": 115.1977047697143,
+        "Comparisons Team1": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 11 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Montana",
+        "Team2": "Eastern Washington",
+        "OriginalTotal": 154.5,
+        "spread": -2,
+        "AdjTotal": 179.72645538194286,
+        "Difference": 25.226455381942856,
+        "Favorite": "Montana",
+        "team1_adjusted_offense": 89.02800976457144,
+        "team2_adjusted_offense": 90.69844561737143,
+        "Comparisons Team1": [
+            [
+                "Tier 3 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 3 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 3 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Santa Clara",
+        "Team2": "San Diego",
+        "OriginalTotal": 152.0,
+        "spread": -13.5,
+        "AdjTotal": 176.91057649131432,
+        "Difference": 24.910576491314316,
+        "Favorite": "Santa Clara",
+        "team1_adjusted_offense": 111.60066677760001,
+        "team2_adjusted_offense": 65.30990971371429,
+        "Comparisons Team1": [
+            [
+                "Tier 3 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 4 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 11 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Denver",
+        "Team2": "South Dakota State",
+        "OriginalTotal": 151.5,
+        "spread": -15.5,
+        "AdjTotal": 173.91706899,
+        "Difference": 22.41706898999999,
+        "Favorite": "South Dakota State",
+        "team1_adjusted_offense": 84.645270528,
+        "team2_adjusted_offense": 89.27179846199999,
+        "Comparisons Team1": [
+            [
+                "Tier 3 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 6 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Weber State",
+        "Team2": "Northern Colorado",
+        "OriginalTotal": 152.0,
+        "spread": -6.5,
+        "AdjTotal": 173.7761485824,
+        "Difference": 21.776148582399998,
+        "Favorite": "Northern Colorado",
+        "team1_adjusted_offense": 92.4518593152,
+        "team2_adjusted_offense": 81.3242892672,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Sam Houston State",
+        "Team2": "New Mexico State",
+        "OriginalTotal": 149.5,
+        "spread": -1,
+        "AdjTotal": 170.84125251942856,
+        "Difference": 21.341252519428565,
+        "Favorite": "New Mexico State",
+        "team1_adjusted_offense": 85.14199961142856,
+        "team2_adjusted_offense": 85.699252908,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 3 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Lipscomb",
+        "Team2": "Jacksonville",
+        "OriginalTotal": 140.5,
+        "spread": -5.5,
+        "AdjTotal": 161.36140568,
+        "Difference": 20.86140567999999,
+        "Favorite": "Lipscomb",
+        "team1_adjusted_offense": 101.38869684,
+        "team2_adjusted_offense": 59.97270884,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 3 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Eastern Kentucky",
+        "Team2": "Central Arkansas",
+        "OriginalTotal": 151.5,
+        "spread": -5,
+        "AdjTotal": 172.33135197120004,
+        "Difference": 20.831351971200036,
+        "Favorite": "Eastern Kentucky",
+        "team1_adjusted_offense": 94.8842582112,
+        "team2_adjusted_offense": 77.44709376000002,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 4 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 6 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Rutgers",
+        "Team2": "Indiana",
+        "OriginalTotal": 156.5,
+        "spread": -5.5,
+        "AdjTotal": 176.7124140336,
+        "Difference": 20.212414033599998,
+        "Favorite": "Indiana",
+        "team1_adjusted_offense": 83.89216512,
+        "team2_adjusted_offense": 92.8202489136,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Green Bay",
+        "Team2": "Wright State",
+        "OriginalTotal": 153.0,
+        "spread": -13,
+        "AdjTotal": 172.30402203428577,
+        "Difference": 19.304022034285765,
+        "Favorite": "Wright State",
+        "team1_adjusted_offense": 74.51071323428573,
+        "team2_adjusted_offense": 97.79330880000002,
+        "Comparisons Team1": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Milwaukee",
+        "Team2": "Oakland",
+        "OriginalTotal": 145.5,
+        "spread": -1,
+        "AdjTotal": 163.8650203378286,
+        "Difference": 18.36502033782861,
+        "Favorite": "Milwaukee",
+        "team1_adjusted_offense": 86.12368208640001,
+        "team2_adjusted_offense": 77.7413382514286,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Florida Gulf Coast",
+        "Team2": "West Georgia",
+        "OriginalTotal": 138.0,
+        "spread": -8.5,
+        "AdjTotal": 156.0951836324,
+        "Difference": 18.095183632399994,
+        "Favorite": "Florida Gulf Coast",
+        "team1_adjusted_offense": 90.36173520000001,
+        "team2_adjusted_offense": 65.7334484324,
+        "Comparisons Team1": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 4 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Idaho State",
+        "Team2": "Northern Arizona",
+        "OriginalTotal": 141.5,
+        "spread": -3.5,
+        "AdjTotal": 158.37026041234287,
+        "Difference": 16.870260412342873,
+        "Favorite": "Northern Arizona",
+        "team1_adjusted_offense": 90.07606944,
+        "team2_adjusted_offense": 68.29419097234286,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 2 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Illinois State",
+        "Team2": "Murray State",
+        "OriginalTotal": 137.0,
+        "spread": -6,
+        "AdjTotal": 153.03904772571428,
+        "Difference": 16.039047725714283,
+        "Favorite": "Murray State",
+        "team1_adjusted_offense": 75.80099808,
+        "team2_adjusted_offense": 77.2380496457143,
+        "Comparisons Team1": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 3 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Longwood",
+        "Team2": "Presbyterian",
+        "OriginalTotal": 143.5,
+        "spread": -3.5,
+        "AdjTotal": 158.7865150541714,
+        "Difference": 15.286515054171389,
+        "Favorite": "Longwood",
+        "team1_adjusted_offense": 78.64745801417142,
+        "team2_adjusted_offense": 80.13905703999998,
+        "Comparisons Team1": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Montana State",
+        "Team2": "Idaho",
+        "OriginalTotal": 145.5,
+        "spread": -1.5,
+        "AdjTotal": 160.32135191999998,
+        "Difference": 14.821351919999984,
+        "Favorite": "Montana State",
+        "team1_adjusted_offense": 80.78925095999998,
+        "team2_adjusted_offense": 79.53210096,
+        "Comparisons Team1": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Bellarmine",
+        "Team2": "North Alabama",
+        "OriginalTotal": 148.0,
+        "spread": -14,
+        "AdjTotal": 161.7363679114286,
+        "Difference": 13.736367911428601,
+        "Favorite": "North Alabama",
+        "team1_adjusted_offense": 76.93007994000001,
+        "team2_adjusted_offense": 84.80628797142859,
+        "Comparisons Team1": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Pepperdine",
+        "Team2": "Saint Mary's",
+        "OriginalTotal": 142.5,
+        "spread": -17,
+        "AdjTotal": 154.65869345142858,
+        "Difference": 12.158693451428576,
+        "Favorite": "Saint Mary's",
+        "team1_adjusted_offense": 72.80852505142857,
+        "team2_adjusted_offense": 81.8501684,
+        "Comparisons Team1": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 6 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Illinois",
+        "Team2": "Oregon",
+        "OriginalTotal": 154.5,
+        "spread": -4.5,
+        "AdjTotal": 166.5962739574857,
+        "Difference": 12.096273957485693,
+        "Favorite": "Oregon",
+        "team1_adjusted_offense": 85.0243576,
+        "team2_adjusted_offense": 81.57191635748569,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 3 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 3 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Texas State",
+        "Team2": "Marshall",
+        "OriginalTotal": 143.0,
+        "spread": -1,
+        "AdjTotal": 155.05001274,
+        "Difference": 12.05001274,
+        "Favorite": "Marshall",
+        "team1_adjusted_offense": 90.16386288,
+        "team2_adjusted_offense": 64.88614986,
+        "Comparisons Team1": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Maryland",
+        "Team2": "Washington",
+        "OriginalTotal": 147.5,
+        "spread": -6,
+        "AdjTotal": 159.18641854602856,
+        "Difference": 11.686418546028563,
+        "Favorite": "Maryland",
+        "team1_adjusted_offense": 95.6041447746,
+        "team2_adjusted_offense": 63.582273771428575,
+        "Comparisons Team1": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 9 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 11 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "USC Upstate",
+        "Team2": "Winthrop",
+        "OriginalTotal": 165.0,
+        "spread": -15,
+        "AdjTotal": 174.41960913874289,
+        "Difference": 9.419609138742885,
+        "Favorite": "Winthrop",
+        "team1_adjusted_offense": 73.3038336,
+        "team2_adjusted_offense": 101.11577553874288,
+        "Comparisons Team1": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 6 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Western Kentucky",
+        "Team2": "Liberty",
+        "OriginalTotal": 146.0,
+        "spread": -9,
+        "AdjTotal": 153.41128036000003,
+        "Difference": 7.411280360000035,
+        "Favorite": "Liberty",
+        "team1_adjusted_offense": 60.125837714285716,
+        "team2_adjusted_offense": 93.28544264571431,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Delaware",
+        "Team2": "Northeastern",
+        "OriginalTotal": 152.0,
+        "spread": -5.5,
+        "AdjTotal": 158.39586111051432,
+        "Difference": 6.395861110514318,
+        "Favorite": "Northeastern",
+        "team1_adjusted_offense": 79.83865773428572,
+        "team2_adjusted_offense": 78.55720337622859,
+        "Comparisons Team1": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 3 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Lindenwood",
+        "Team2": "Eastern Illinois",
+        "OriginalTotal": 137.5,
+        "spread": -3,
+        "AdjTotal": 143.17663898346666,
+        "Difference": 5.67663898346666,
+        "Favorite": "Eastern Illinois",
+        "team1_adjusted_offense": 65.18217484799997,
+        "team2_adjusted_offense": 77.99446413546667,
+        "Comparisons Team1": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 6 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 3 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Purdue",
+        "Team2": "Minnesota",
+        "OriginalTotal": 135.5,
+        "spread": -5.5,
+        "AdjTotal": 139.38497455542858,
+        "Difference": 3.8849745554285846,
+        "Favorite": "Purdue",
+        "team1_adjusted_offense": 74.49065757257144,
+        "team2_adjusted_offense": 64.89431698285715,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 3 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 6 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "William & Mary",
+        "Team2": "Hofstra",
+        "OriginalTotal": 150.0,
+        "spread": -6,
+        "AdjTotal": 153.29596088,
+        "Difference": 3.2959608799999955,
+        "Favorite": "Hofstra",
+        "team1_adjusted_offense": 71.94539287999999,
+        "team2_adjusted_offense": 81.35056800000001,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 11 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Hampton",
+        "Team2": "Charleston",
+        "OriginalTotal": 146.0,
+        "spread": -10,
+        "AdjTotal": 149.24074642285711,
+        "Difference": 3.2407464228571143,
+        "Favorite": "Charleston",
+        "team1_adjusted_offense": 80.53613568,
+        "team2_adjusted_offense": 68.70461074285713,
+        "Comparisons Team1": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 11 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Northwestern",
+        "Team2": "Penn State",
+        "OriginalTotal": 144.5,
+        "spread": -4.5,
+        "AdjTotal": 147.62414432834282,
+        "Difference": 3.1241443283428225,
+        "Favorite": "Penn State",
+        "team1_adjusted_offense": 76.72608105119998,
+        "team2_adjusted_offense": 70.89806327714285,
+        "Comparisons Team1": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 9 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Arkansas State",
+        "Team2": "Old Dominion",
+        "OriginalTotal": 152.5,
+        "spread": -12,
+        "AdjTotal": 155.2861109462857,
+        "Difference": 2.786110946285703,
+        "Favorite": "Arkansas State",
+        "team1_adjusted_offense": 85.999978064,
+        "team2_adjusted_offense": 69.28613288228571,
+        "Comparisons Team1": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 3 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 11 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "San Francisco",
+        "Team2": "Pacific",
+        "OriginalTotal": 141.0,
+        "spread": -14,
+        "AdjTotal": 143.72298866262858,
+        "Difference": 2.7229886626285804,
+        "Favorite": "San Francisco",
+        "team1_adjusted_offense": 84.80774203405716,
+        "team2_adjusted_offense": 58.91524662857143,
+        "Comparisons Team1": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 11 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Elon",
+        "Team2": "North Carolina A&T",
+        "OriginalTotal": 150.5,
+        "spread": -6.5,
+        "AdjTotal": 150.7912565513143,
+        "Difference": 0.29125655131429085,
+        "Favorite": "Elon",
+        "team1_adjusted_offense": 91.81686249051431,
+        "team2_adjusted_offense": 58.974394060799995,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 2 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Bucknell",
+        "Team2": "Lehigh",
+        "OriginalTotal": 141.0,
+        "spread": -3,
+        "AdjTotal": 141.0089641296,
+        "Difference": 0.00896412960000248,
+        "Favorite": "Lehigh",
+        "team1_adjusted_offense": 57.988224,
+        "team2_adjusted_offense": 83.0207401296,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 6 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 3 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 4 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "South Alabama",
+        "Team2": "Georgia State",
+        "OriginalTotal": 140.0,
+        "spread": -4.5,
+        "AdjTotal": 139.78661211291427,
+        "Difference": -0.2133878870857302,
+        "Favorite": "South Alabama",
+        "team1_adjusted_offense": 86.7201615072,
+        "team2_adjusted_offense": 53.06645060571428,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 9 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 9 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Drexel",
+        "Team2": "Campbell",
+        "OriginalTotal": 134.5,
+        "spread": -4,
+        "AdjTotal": 134.1472314336,
+        "Difference": -0.35276856639998755,
+        "Favorite": "Drexel",
+        "team1_adjusted_offense": 73.98604973760001,
+        "team2_adjusted_offense": 60.161181696,
+        "Comparisons Team1": [
+            [
+                "Tier 4 PPG"
+            ],
+            [
+                "Tier 6 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Austin Peay",
+        "Team2": "North Florida",
+        "OriginalTotal": 147.0,
+        "spread": -7,
+        "AdjTotal": 146.547599338,
+        "Difference": -0.4524006620000023,
+        "Favorite": "North Florida",
+        "team1_adjusted_offense": 68.74797525120002,
+        "team2_adjusted_offense": 77.7996240868,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 4 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 3 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Southern Indiana",
+        "Team2": "Tennessee Tech",
+        "OriginalTotal": 146.5,
+        "spread": -4,
+        "AdjTotal": 144.90676699388573,
+        "Difference": -1.593233006114275,
+        "Favorite": "Tennessee Tech",
+        "team1_adjusted_offense": 79.24704996188572,
+        "team2_adjusted_offense": 65.659717032,
+        "Comparisons Team1": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 9 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 6 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Boston University",
+        "Team2": "Lafayette",
+        "OriginalTotal": 128.0,
+        "spread": -1.5,
+        "AdjTotal": 125.12991805439998,
+        "Difference": -2.8700819456000204,
+        "Favorite": "Boston University",
+        "team1_adjusted_offense": 67.53062399999999,
+        "team2_adjusted_offense": 57.599294054399984,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 6 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 6 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Louisiana Tech",
+        "Team2": "UTEP",
+        "OriginalTotal": 138.0,
+        "spread": -2,
+        "AdjTotal": 134.7248966448857,
+        "Difference": -3.275103355114311,
+        "Favorite": "UTEP",
+        "team1_adjusted_offense": 77.05407972694286,
+        "team2_adjusted_offense": 57.67081691794284,
+        "Comparisons Team1": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 7 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "UC Irvine",
+        "Team2": "Cal Poly",
+        "OriginalTotal": 158.0,
+        "spread": -8,
+        "AdjTotal": 154.1421371088,
+        "Difference": -3.8578628912,
+        "Favorite": "UC Irvine",
+        "team1_adjusted_offense": 80.8103055168,
+        "team2_adjusted_offense": 73.33183159199999,
+        "Comparisons Team1": [
+            [
+                "Tier 1 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 2 Tempo"
+            ],
+            [
+                "Tier 11 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Radford",
+        "Team2": "High Point",
+        "OriginalTotal": 145.0,
+        "spread": -9,
+        "AdjTotal": 139.86315954999998,
+        "Difference": -5.136840450000022,
+        "Favorite": "High Point",
+        "team1_adjusted_offense": 64.82460891428572,
+        "team2_adjusted_offense": 75.03855063571427,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 11 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 9 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Oregon State",
+        "Team2": "Loyola Marymount",
+        "OriginalTotal": 137.0,
+        "spread": -3,
+        "AdjTotal": 131.2614031817143,
+        "Difference": -5.738596818285714,
+        "Favorite": "Oregon State",
+        "team1_adjusted_offense": 77.9077124681143,
+        "team2_adjusted_offense": 53.353690713599995,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 10 Luck"
+            ],
+            [
+                "Tier 5 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "UC Riverside",
+        "Team2": "Long Beach State",
+        "OriginalTotal": 138.0,
+        "spread": -4.5,
+        "AdjTotal": 131.96614417371427,
+        "Difference": -6.0338558262857305,
+        "Favorite": "UC Riverside",
+        "team1_adjusted_offense": 65.8773902537143,
+        "team2_adjusted_offense": 66.08875391999999,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 3 Kenpom analytics"
+            ],
+            [
+                "Tier 11 Luck"
+            ],
+            [
+                "Tier 4 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 6 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 8 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Louisiana",
+        "Team2": "Coastal Carolina",
+        "OriginalTotal": 137.5,
+        "spread": -2,
+        "AdjTotal": 130.69685401714284,
+        "Difference": -6.80314598285716,
+        "Favorite": "Coastal Carolina",
+        "team1_adjusted_offense": 58.39718399999999,
+        "team2_adjusted_offense": 72.29967001714284,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 4 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "UC Santa Barbara",
+        "Team2": "Hawaii",
+        "OriginalTotal": 134.5,
+        "spread": -3,
+        "AdjTotal": 126.10418871222856,
+        "Difference": -8.395811287771437,
+        "Favorite": "Hawaii",
+        "team1_adjusted_offense": 67.41122898651429,
+        "team2_adjusted_offense": 58.692959725714275,
+        "Comparisons Team1": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 5 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 9 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 7 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "UC Davis",
+        "Team2": "Cal State Bakersfield",
+        "OriginalTotal": 134.5,
+        "spread": -1.5,
+        "AdjTotal": 124.41342337142858,
+        "Difference": -10.086576628571422,
+        "Favorite": "Cal State Bakersfield",
+        "team1_adjusted_offense": 58.73099857142857,
+        "team2_adjusted_offense": 65.6824248,
+        "Comparisons Team1": [
+            [
+                "Tier 5 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 9 Kenpom analytics"
+            ],
+            [
+                "Tier 11 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 8 PPG"
+            ],
+            [
+                "Tier 1 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Troy",
+        "Team2": "Appalachian State",
+        "OriginalTotal": 133.0,
+        "spread": -2.5,
+        "AdjTotal": 119.9155984376,
+        "Difference": -13.084401562400004,
+        "Favorite": "Troy",
+        "team1_adjusted_offense": 63.5073550776,
+        "team2_adjusted_offense": 56.40824335999999,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 8 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 7 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 6 Tempo"
+            ],
+            [
+                "Tier 10 Kenpom analytics"
+            ],
+            [
+                "Tier 5 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ]
+    },
+    {
+        "Team1": "Towson",
+        "Team2": "UNC Wilmington",
+        "OriginalTotal": 137.5,
+        "spread": -5.5,
+        "AdjTotal": 122.8935034368,
+        "Difference": -14.606496563199997,
+        "Favorite": "UNC Wilmington",
+        "team1_adjusted_offense": 53.972352,
+        "team2_adjusted_offense": 68.9211514368,
+        "Comparisons Team1": [
+            [
+                "Tier 9 PPG"
+            ],
+            [
+                "Tier 5 Tempo"
+            ],
+            [
+                "Tier 7 Kenpom analytics"
+            ],
+            [
+                "Tier 8 Luck"
+            ],
+            [
+                "Tier 6 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 7 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 4 Kenpom analytics"
+            ],
+            [
+                "Tier 9 Luck"
+            ],
+            [
+                "Tier 8 SOS"
+            ]
+        ]
+    }
+]

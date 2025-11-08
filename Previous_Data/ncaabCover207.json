@@ -1,0 +1,122 @@
+[
+    {
+        "Team1": "Missouri",
+        "Team2": "Oklahoma",
+        "OriginalTotal": 161.5,
+        "Spread": "-4.5",
+        "AdjTotal": 209.20985726400005,
+        "Difference": 47.70985726400005,
+        "Favorite": "Missouri",
+        "team1_adjusted_offense": 115.84595246400002,
+        "team2_adjusted_offense": 93.36390480000001,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Florida",
+        "Team2": "Alabama",
+        "OriginalTotal": 178.5,
+        "Spread": "-3.5",
+        "AdjTotal": 225.0270164571429,
+        "Difference": 46.527016457142906,
+        "Favorite": "Alabama",
+        "team1_adjusted_offense": 115.60190400000005,
+        "team2_adjusted_offense": 109.42511245714286,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Xavier",
+        "Team2": "Butler",
+        "OriginalTotal": 155.5,
+        "Spread": "-3.5",
+        "AdjTotal": 185.31980242285715,
+        "Difference": 29.81980242285715,
+        "Favorite": "Xavier",
+        "team1_adjusted_offense": 94.949712,
+        "team2_adjusted_offense": 90.37009042285713,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Maryland",
+        "Team2": "Michigan",
+        "OriginalTotal": 154.5,
+        "Spread": "-2.5",
+        "AdjTotal": 171.94257381800003,
+        "Difference": 17.442573818000028,
+        "Favorite": "Michigan",
+        "team1_adjusted_offense": 95.91934996800002,
+        "team2_adjusted_offense": 76.02322385,
+        "Cover": "no"
+    },
+    {
+        "Team1": "California",
+        "Team2": "Louisville",
+        "OriginalTotal": 153.5,
+        "Spread": "-13.5",
+        "AdjTotal": 168.79993971657143,
+        "Difference": 15.29993971657143,
+        "Favorite": "Louisville",
+        "team1_adjusted_offense": 73.34178508799998,
+        "team2_adjusted_offense": 95.45815462857144,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Stanford",
+        "Team2": "Notre Dame",
+        "OriginalTotal": 140.5,
+        "Spread": "-1.5",
+        "AdjTotal": 155.52260313462858,
+        "Difference": 15.022603134628582,
+        "Favorite": "Stanford",
+        "team1_adjusted_offense": 74.87799211748573,
+        "team2_adjusted_offense": 80.64461101714285,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Wisconsin",
+        "Team2": "Minnesota",
+        "OriginalTotal": 139.5,
+        "Spread": "-6.5",
+        "AdjTotal": 151.60151453999998,
+        "Difference": 12.101514539999982,
+        "Favorite": "Wisconsin",
+        "team1_adjusted_offense": 86.87991158,
+        "team2_adjusted_offense": 64.72160296,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Colorado",
+        "Team2": "Texas Tech",
+        "OriginalTotal": 142.5,
+        "Spread": "-17.5",
+        "AdjTotal": 153.69056008,
+        "Difference": 11.190560080000012,
+        "Favorite": "Texas Tech",
+        "team1_adjusted_offense": 62.240736999999996,
+        "team2_adjusted_offense": 91.44982308000002,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Clemson",
+        "Team2": "Boston College",
+        "OriginalTotal": 137.5,
+        "Spread": "-15.5",
+        "AdjTotal": 146.6508960822857,
+        "Difference": 9.150896082285698,
+        "Favorite": "Clemson",
+        "team1_adjusted_offense": 91.55099923199998,
+        "team2_adjusted_offense": 55.09989685028572,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "La Salle",
+        "Team2": "George Mason",
+        "OriginalTotal": 133.5,
+        "Spread": "-12.5",
+        "AdjTotal": 120.023948592,
+        "Difference": -13.476051408000004,
+        "Favorite": "George Mason",
+        "team1_adjusted_offense": 47.61975797999999,
+        "team2_adjusted_offense": 72.40419061200001,
+        "Cover": "Close game brotha!"
+    }
+]

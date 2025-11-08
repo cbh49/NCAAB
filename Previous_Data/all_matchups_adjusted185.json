@@ -1,0 +1,47 @@
+[
+    {
+        "Team1": "Northwestern",
+        "Team2": "Ohio State",
+        "OriginalTotal": 142.5,
+        "spread": "-9.5",
+        "AdjTotal": 176.66338510857145,
+        "Difference": 34.16338510857145,
+        "Favorite": "Ohio State",
+        "team1_adjusted_offense": 80.96312223999999,
+        "team2_adjusted_offense": 95.70026286857144,
+        "Comparisons Team1": [
+            [
+                "Tier 3 PPG"
+            ],
+            [
+                "Tier 6 Tempo"
+            ],
+            [
+                "Tier 6 Kenpom analytics"
+            ],
+            [
+                "Tier 3 Luck"
+            ],
+            [
+                "Tier 2 SOS"
+            ]
+        ],
+        "Comparisons Team2": [
+            [
+                "Tier 2 PPG"
+            ],
+            [
+                "Tier 9 Tempo"
+            ],
+            [
+                "Tier 1 Kenpom analytics"
+            ],
+            [
+                "Tier 4 Luck"
+            ],
+            [
+                "Tier 1 SOS"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "Team1": "Cornell",
+        "Team2": "Yale",
+        "OriginalTotal": 161.5,
+        "Spread": "-9.5",
+        "AdjTotal": 183.7414518531429,
+        "Difference": 22.241451853142905,
+        "Favorite": "Yale",
+        "team1_adjusted_offense": 75.51026660571429,
+        "team2_adjusted_offense": 108.2311852474286,
+        "Cover": "yes"
+    },
+    {
+        "Team1": "Bowling Green",
+        "Team2": "Toledo",
+        "OriginalTotal": 155.5,
+        "Spread": "-7.5",
+        "AdjTotal": 169.42252979377145,
+        "Difference": 13.922529793771446,
+        "Favorite": "Toledo",
+        "team1_adjusted_offense": 81.98022872520002,
+        "team2_adjusted_offense": 87.44230106857144,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Marquette",
+        "Team2": "Villanova",
+        "OriginalTotal": 142.5,
+        "Spread": "-1.5",
+        "AdjTotal": 147.07549461942858,
+        "Difference": 4.575494619428582,
+        "Favorite": "Marquette",
+        "team1_adjusted_offense": 74.33839263085717,
+        "team2_adjusted_offense": 72.73710198857142,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Manhattan",
+        "Team2": "Iona",
+        "OriginalTotal": 146.5,
+        "Spread": "-3.5",
+        "AdjTotal": 148.76763707519999,
+        "Difference": 2.2676370751999855,
+        "Favorite": "Iona",
+        "team1_adjusted_offense": 77.2572370752,
+        "team2_adjusted_offense": 71.51039999999999,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Niagara",
+        "Team2": "Siena",
+        "OriginalTotal": 136.5,
+        "Spread": "-6.5",
+        "AdjTotal": 129.60053532822855,
+        "Difference": -6.8994646717714545,
+        "Favorite": "Siena",
+        "team1_adjusted_offense": 61.260068571428555,
+        "team2_adjusted_offense": 68.3404667568,
+        "Cover": "Close game brotha!"
+    },
+    {
+        "Team1": "Fairfield",
+        "Team2": "Rider",
+        "OriginalTotal": 139.5,
+        "Spread": "-3.5",
+        "AdjTotal": 117.30683156845716,
+        "Difference": -22.193168431542844,
+        "Favorite": "Rider",
+        "team1_adjusted_offense": 51.358469617371426,
+        "team2_adjusted_offense": 65.94836195108573,
+        "Cover": "Close game brotha!"
+    }
+]
